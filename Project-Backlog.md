@@ -26,4 +26,32 @@
 6. As a student, I want to see a route option that includes the Concordia Shuttle Service, so that I can rely on a free, time-aware, and location-aware transit option between campuses.
 > Acceptance Criteria: The app must access real-time or scheduled shuttle information. The shuttle route must be offered as a transportation option and show the next expected departure/arrival time.
 
+## EPIC 3: Directions to next class
+1. As a student, I want to connect the app to my Google Calendar, so that the app can access my class schedule.
+> Acceptance Criteria: A secure sign-in process must be implemented for Google Calendar API access. The app must successfully retrieve the user's list of calendars.
+2. As a student, I want to select one or more calendars containing my courses, so that the app uses the correct schedule.
+> Acceptance Criteria: A list of retrieved Google Calendars must be displayed, allowing the user to select which ones to include for class tracking.
+3. As a student, I want the app to find the location of the classroom for my next (upcoming) calendar event, so that I don't have to manually search for it.
+> Acceptance Criteria: The app must parse the event details (e.g., summary, location field) to identify the classroom number and building. It must identify the upcoming class based on the current time.
+4. As a student, I want the app to generate directions to my next class based on my current time and location, so that I can quickly find my way.
+> Acceptance Criteria: When the user is within a reasonable time window of their next class, a prompt/button must be available to generate directions from the user's current location to the classroom's building (or room if indoor mapping is available).
 
+## EPIC 4: Indoor Directions
+1. As a user, I want to be able to locate specific rooms (as start or destination) on indoor maps for a specific floor, so that I can navigate inside a building.
+> Acceptance Criteria: A floor-plan view must be available when viewing a building. Rooms must be searchable and selectable as start or destination points within this view.
+2. As a user, I want the directions to show the shortest path between rooms, so that I can get to my destination as quickly as possible.
+> Acceptance Criteria: The generated indoor route must calculate and display the geometrically shortest path based on the available hallways and corridors.
+3. As a user with disabilities, I want the app to show directions that avoid stairs and use elevators/ramps, so that I can access all areas of the campus.
+> Acceptance Criteria: A toggle or preference setting must exist for "Students with Disabilities" or "Wheelchair Accessible Route." When active, the route calculation must prioritize accessible paths.
+4. As a user, I want points of interest like washrooms, water fountains, stairs, and elevators to be highlighted on the indoor map, so that I can easily find them.
+> Acceptance Criteria: Clearly recognizable icons must be placed on the floor plan for each point of interest type. Tapping the icon must display brief information.
+5. As a user, I want to see directions between rooms on different floors within the same building, so that I can navigate vertically.
+> Acceptance Criteria: The route must include instructions for using stairs or elevators (based on US-5.3 preference) to change floors. The route must be continuous across floor plans.
+6. As a user, I want indoor directions from one building to another, including routes from SGW to Loyola, so that the indoor map integrates with the outdoor navigation.
+> Acceptance Criteria: The directions feature must integrate the indoor route from the start room to the building exit, the outdoor route (using EPIC 2), and the indoor route from the destination building entrance to the destination room.
+
+## EPIC 5: Outdoor points of interest
+1. As a user, I want the map to show the nearest X outdoor points of interest (e.g., restaurants, coffee shops), so that I can find food and services near me.
+> Acceptance Criteria: The user must be able to specify a type of POI (e.g., "coffee"). The app must display a list or markers for the X nearest POIs based on the user's current location or map center.
+2. As a user, I want to show directions to a selected outdoor point of interest, so that I can navigate there.
+> Acceptance Criteria: Selecting a POI marker or list item must allow the user to generate an outdoor route from their current location to the POI.
