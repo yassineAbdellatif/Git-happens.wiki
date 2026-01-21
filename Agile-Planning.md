@@ -1,10 +1,26 @@
-# Sprint 1 Summary
+# Sprint 1
+## Summary
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
 |no US implemented in this Sprint |
 
-# Sprint 2 Summary
+## Retrospective
+**Keep Doing:**
+**Start Doing:**
+**Stop Doing:**
+**Do more of:**
+**Do less of:**
+
+# Sprint 2
+## Summary
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
+
+## Retrospective
+**Keep Doing:**
+**Start Doing:**
+**Stop Doing:**
+**Do more of:**
+**Do less of:**
