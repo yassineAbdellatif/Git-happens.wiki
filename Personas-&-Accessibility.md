@@ -25,99 +25,99 @@ Alex is a second-year student attending classes across two campuses. They often 
 
 ---
 
-### Persona 2: Faculty Member
+### Persona 2: Dr. Priya Sharma 
+> "I have to spend a lot of time guiding visiting professors and guest speakers for conferences; I need a way to share my location in order to guide them."
 
-**Name:** Dr. Priya Sharma  
 **User Type:** Faculty Member  
 
 **Background:**  
-Dr. Sharma teaches at both campuses and frequently hosts guest lectures and meetings.
+Dr. Sharma teaches at both campuses and frequently hosts guest lectures, meetings, and visiting researchers who are unfamiliar with the university.
 
 **Goals:**
-- Locate classrooms and offices quickly
-- Share directions with visitors or students
-- Find accessible routes for guests
+- Locate classrooms and offices quickly.
+- Share precise directions with visitors or students via digital links.
+- Identify accessible routes and entrances for guests with special needs.
 
 **Frustrations:**
-- Visitors getting lost
-- Poor signage inside buildings
+- Visitors and guest speakers getting lost, leading to delayed meetings.
+- Poor or outdated signage inside campus buildings.
 
 **Key Tasks:**
-- Search rooms and buildings
-- Generate shareable directions
-- Identify accessible entrances
+- Location Sharing: Generate and send a shareable link of a location.
+- Building discovery: Search for a specific classroom or offices across campuses.
+- Accessibility Verification: Identify accessible entrances and routes.
 
 ---
 
-### Persona 3: Administrative Staff
+### Persona 3: Michael Chen  
+> "I want to be able to show a student exactly where to go on their own phone, so they feel confident navigating the campus themselves."
 
-**Name:** Michael Chen  
-**User Type:** Administrative Staff  
+**User Type:** Administrative Staff/ Student Services
 
 **Background:**  
-Michael works in student services and assists new students and visitors daily.
+Michael works in student services and assists new students, parents, and visitors every week, especially during orientation and exam seasons.
 
 **Goals:**
-- Provide accurate directions
-- Help visitors navigate the campus
-- Reduce repetitive inquiries
+- Provide accurate directions to any room or service on either campus.
+- Empower students to navigate independently to reduce the volume of walk-in inquiries.
+- Stay updated on temporary path closures or elevator maintenance to provide reliable advice.
 
 **Frustrations:**
-- Answering the same navigation questions repeatedly
+- Answering the same navigation questions repeatedly.
+- Giving inaccurate or inaccessible directions.
 
 **Key Tasks:**
-- Look up locations quickly
-- Guide visitors using the app
-- Verify building accessibility information
+- Accessibility Verification: Identify accessibility services or inaccessible routes like gender-neutral bathrooms, accessible entrances, elevators, ramps, constructions, maintenance, etc.
+
 
 ---
 
-### Persona 4: Campus Visitor
+### Persona 4: Sarah Johnson  
+> "It's a big campus, and I don't want to wander around looking lost. I just want to find the parking lot, public transportation, the event halls and classrooms, and a coffee shop in between."
 
-**Name:** Sarah Johnson  
 **User Type:** Campus Visitor  
 
 **Background:**  
-Sarah is visiting the university for the first time for an event.
+Sarah is visiting Concordia University for the first time to attend a conference on Equity, Diversity, and Inclusion in engineering.
 
 **Goals:**
-- Find event locations easily
-- Navigate the campus without prior knowledge
-- Locate restrooms, cafes, and entrances
+- Find specific event locations easily without needing to read complex and confusing building layouts. 
+- Locate essential amenities like restrooms, accessible public transportation, cafes, restaurants, etc.
+- Understand the logistics of moving between the two campuses.
 
 **Frustrations:**
-- Unfamiliar campus layout
-- Hesitation to ask for directions
-- No campus-specific navigation tools
+- Anxiety caused by the unfamiliar campus and people, leading to hesitation to ask for directions.
+- Confusion regarding the university's shuttle schedule and pickup spots.
 
 **Key Tasks:**
-- Search points of interest
-- Get step-by-step directions
-- Receive guidance on the shuttle service between campuses
+- POI (Point of Interest Search): Use the search bar to find the nearest restaurants, cafes, etc., and how to reach them using public transportation.
+- Step-by-Step Navigation: Follow a visitor-friendly route to avoid the confusing numbering of the indoor rooms.
+- Shuttle Integration: Check the "Campus Shuttle" tab to see the arrival/departure times and how to reach the pickup point from the current location.
 
 ---
 
-### Persona 5: Student with Visual Impairment
-
-**Name:** Daniel Lopez  
+### Persona 5: Daniel Lopez
+> "I want to navigate between my two campuses independently without needing to rely on others for every turn."
+ 
 **User Type:** Student with Visual Impairment  
 
 **Background:**  
-Daniel uses screen readers and relies on accessible navigation tools.
+Daniel uses screen readers and relies on accessible navigation tools. He frequently commutes between campuses and needs high-accuracy routing.
 
 **Goals:**
-- Navigate independently
-- Receive audio-based directions
-- Avoid inaccessible routes
+- Navigate the campus independently.
+- Receive audio-based directions.
+- Avoid inaccessible routes or temporary obstacles like construction.
 
 **Frustrations:**
-- Maps not compatible with screen readers
-- Lack of or delayed auditory/haptic feedback
+- Digital maps that are not compatible with screen readers.
+- Lack of or delayed auditory/haptic feedback when reaching a destination or turn.
+- Small UI targets (buttons/text) that are difficult to interact with.
 
 **Key Tasks:**
-- Use voice navigation
-- Access accessible routes
-- Adjust display settings
+- Voice Navigation: Use voice commands to search for classrooms and specific points of interest.
+- Accessible Routing: Request a route that specifically uses ramps, elevators, and tactile paving.
+- Interface Adjustment: Modify display settings for high contrast or screen reader optimization.
 
 
 # Accessibility: How we plan to support users with different disabilities using our app.
