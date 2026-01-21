@@ -1,27 +1,27 @@
 ## Personas: Potential Users (Students, Faculty, Staff, Visitors, People with Disabilities)
 
-### Persona 1: Undergraduate Student
-
-**Name:** Alex Martin  
-**User Type:** Undergraduate Student  
+### Persona 1: Alex Martin 
+> "I need to find my next lecture fast so I'm not the person walking in late and interrupting everyone."
+ 
+**User Type:** Undergraduate Student  (High Frequency User)
 
 **Background:**  
 Alex is a second-year student attending classes across two campuses. They often move between buildings and have limited time between lectures.
 
 **Goals:**
-- Quickly find classrooms and lecture halls
-- Locate nearby cafes and rest areas
-- Navigate efficiently between campuses
+- Quickly find classrooms and lecture halls.
+- Locate nearby cafes and quiet study/rest spots.
+- Navigate efficiently between campuses using the fastest route.
 
 **Frustrations:**
-- Confusing building layouts
-- Lack of clear indoor navigation
-- Time wasted asking for directions
+- Confusing building layouts and indoor numbering systems.
+- Inaccurate "estimated walking times" on generic map apps.
+- Time wasted asking for directions and wandering around large buildings.
 
 **Key Tasks:**
-- Search for a class location
-- View walking routes between buildings
-- Find nearby food options
+- Class Search: Input a room code and receive a door-to-door route.
+- POI (Point of Interest) Discovery: Filter the map on food options near their current building.
+- Schedule Sync: View the best option to reach their next class.
 
 ---
 
