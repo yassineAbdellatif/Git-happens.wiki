@@ -1,4 +1,5 @@
 # User Stories and Acceptance Criteria
+Link to the issues: https://github.com/yassineAbdellatif/Git-happens/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22user%20story%22
 
 ## EPIC 1: Explore the Campus Map
 1. As a student, I want to view maps for both SGW and Loyola campuses, so that I can navigate both locations.
