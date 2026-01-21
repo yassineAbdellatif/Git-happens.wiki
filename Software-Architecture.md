@@ -39,13 +39,13 @@ If the application becomes very large, costs can increase if an upgrade is neede
 ## Mappedin
 Pros
 
-1.Built for indoor navigation:
+1. Built for indoor navigation:
 Mappedin is specifically designed for indoor mapping, making it very suitable for building layouts such as a university campus.
 
-2.Built-in indoor routing:
+2. Built-in indoor routing:
 Directly provides shortest-path navigation, and accessibility-friendly paths.
 
-3.Interactive maps:
+3. Interactive maps:
 Supports clickable rooms, and points of interest.
 
 4. Cross-platform SDK support:
@@ -53,8 +53,8 @@ Integrates well with mobile applications and can be used alongside React Native.
 
 Cons
 
-1.Cost:
+1. Cost:
 Using advanced Mappedin features may require purchasing a paid plan.
 
-2.Limited customization of core algorithms:
+2. Limited customization of core algorithms:
 Indoor routing and map behavior are controlled by the SDK, offering less flexibility for customizing navigation logic.
