@@ -129,8 +129,8 @@ Daniel uses screen readers and relies on accessible navigation tools. He frequen
 | :--- | :--- | :--- |
 | **Visual Impairment** | Inability to use visual maps or read small UI text. | **Screen Reader Optimization** and **Voice-Guided Navigation** for indoor/outdoor paths . |
 | **Colorblindness** | Difficulty distinguishing color-coded building zones or transit lines. | **Redundant Coding:** Using unique patterns (dots vs. solid lines) and icons to differentiate routes, ensuring information is not conveyed by color alone. |
-| **Motor Disabilities** | Difficulty with "pinch-to-zoom" gestures or small buttons. | **Adaptive UI:** Large touch targets (minimum 44x44px) and support for voice-activated commands to search for locations. |
+| **Motor Disabilities** | Difficulty with "pinch-to-zoom" gestures or small buttons. | **Adaptive UI:** Large touch targets and support for voice-activated commands to search for locations. |
 | **Hearing Impairment** | Missing audio alerts for navigation cues or shuttle arrivals. | **Visual & Haptic Feedback:** On-screen banners and vibration patterns to signal turns or arrival at a destination. |
 | **Mobility Challenges** | Physical barriers like stairs, steep inclines, or narrow entrances. | **Accessible Pathfinding:** A dedicated "Wheelchair Friendly" toggle to prioritize routes with ramps and elevators. |
 | **Literacy & Language** | Complex jargon or language barriers for international visitors. | **Icon-Based UI:** Utilizing universal standard symbols and multi-language support. |
-| **Marginalized Groups** | Safety concerns or lack of inclusive facilities. | **Inclusive POI Mapping:** Clearly identifying gender-neutral restrooms, routes that avoid construction |
+| **Marginalized Groups** | Safety concerns or lack of inclusive facilities. | **Inclusive POI Mapping:** Clearly identifying gender-neutral restrooms, routes that avoid construction, etc. |
