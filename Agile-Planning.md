@@ -2,4 +2,4 @@
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
-|no US implemented in this Sprint               |
+|no US implemented in this Sprint --------------|
