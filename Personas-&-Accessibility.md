@@ -121,7 +121,7 @@ Daniel uses screen readers and relies on accessible navigation tools. He frequen
 
 
 ## Equity Research and Accessibility: How we plan to support users with different disabilities using our app.
-- To ensure our campus guide is inclusive to all users, the following features will be integrated in our system:
+To ensure our campus guide is inclusive to all users, the following features will be integrated in our system:
 
 ### Accessibility Implementation Matrix
 
