@@ -36,7 +36,7 @@ If the application becomes very large, costs can increase if an upgrade is neede
 
 4. No offline authentication for new logins 
 
-##Mappedin
+## Mappedin
 Pros
 
 1.Built for indoor navigation:
