@@ -6,10 +6,10 @@
 |no US implemented in this Sprint |
 
 ## Retrospective
-**Keep Doing:**
-**Start Doing:**
-**Stop Doing:**
-**Do more of:**
+**Keep Doing:** Weekly Meetings
+**Start Doing:** temp
+**Stop Doing:** temp
+**Do more of:** 
 **Do less of:**
 
 # Sprint 2
