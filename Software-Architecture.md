@@ -4,8 +4,8 @@ Library Analysis: Document external libraries (like the Google Calendar API or G
 
 Design Patterns: Document the patterns used (e.g., Singleton, Observer) and how they evolved.
 
-# Libraries (Pros and Cons)`
-`
+# Libraries (Pros and Cons)
+
 ## Firebase Authentication
 Pros 
 
