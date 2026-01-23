@@ -13,6 +13,9 @@ Link to mermaid live editor: [Mermaid Live Editor](https://mermaid.ai/play?utm_m
 
 <img width="558" height="900" alt="SOEN 390 Domain Model (w:o methods)" src="https://github.com/user-attachments/assets/11e735e2-11ae-431f-a592-6602e5d15c64" />
 
+## Component Diagram
+
+<img width="773" height="575" alt="Campus Navigation System" src="https://github.com/user-attachments/assets/59b25094-12b4-4a4d-8742-840477384ca4" />
 
 
 # Libraries (Pros and Cons)
