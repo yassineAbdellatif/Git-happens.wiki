@@ -22,4 +22,7 @@
 | US-2.4 | As a user, I want to generate directions between SGW and Loyola campuses, so that I can plan travel across the city | 3 | Planned |
 | US-2.5 | As a user, I want to select different transportation modes (Walk, Car, Public Transportation), so that I can choose the most convenient way to travel | 3 | Planned |
 | US-2.6 | As a student, I want to see a route option that includes the Concordia Shuttle Service, so that I can rely on a free, time-aware, and location-aware transit option between campuses | 8 | Planned |
-
+| US-3.1 | As a student, I want to connect the app to my Google Calendar, so that the app can access my class schedule | 5 | Planned |
+| US-3.2 | As a student, I want to select one or more calendars containing my courses, so that the app uses the correct schedule | 5 | Planned |
+| US-3.3 | As a student, I want the app to find the location of the classroom for my next (upcoming) calendar event, so that I don't have to manually search for it | 5 | Planned |
+| US-3.4 | As a student, I want the app to generate directions to my next class based on my current time and location, so that I can quickly find my way | 5 | Planned |
