@@ -16,3 +16,10 @@
 | US-1.3 | As a user, I want a toggle button, so that I can easily switch the map view focus between the SGW and Loyola campuses | 1 | Planned |
 | US-1.4 | As a user, I want the map to show my current location and highlight the building I am currently in, so that I know exactly where I am on campus | 5 | Planned |
 | US-1.5 | As a user, I want to see additional information for each building via a pop-up, so that I can learn about the building (e.g., name, services) | 3 | Planned |
+| US-2.1 | As a user, I want to select start and destination buildings by clicking on the map or typing their names, so that I can generate a route | 5 | Planned |
+| US-2.2 | As a user, I want to be able to set my current location as the start building, so that I can quickly generate directions from where I am | 1 | Planned |
+| US-2.3 | As a user, I want the directions to be displayed on the map using a recognizable route line, so that I can follow the path | 5 | Planned |
+| US-2.4 | As a user, I want to generate directions between SGW and Loyola campuses, so that I can plan travel across the city | 3 | Planned |
+| US-2.5 | As a user, I want to select different transportation modes (Walk, Car, Public Transportation), so that I can choose the most convenient way to travel | 3 | Planned |
+| US-2.6 | As a student, I want to see a route option that includes the Concordia Shuttle Service, so that I can rely on a free, time-aware, and location-aware transit option between campuses | 8 | Planned |
+
