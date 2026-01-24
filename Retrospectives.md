@@ -1,4 +1,4 @@
-#Sprint 1
+# Sprint 1
 | Category        | Action Item                                           |
 |-----------------|-------------------------------------------------------|
 | Keep Doing      | Weekly meetings (Monday, Thursday)|
