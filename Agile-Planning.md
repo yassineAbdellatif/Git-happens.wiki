@@ -12,11 +12,3 @@
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
 
-## Retrospective
-| Category        | Action Item                                           |
-|-----------------|-------------------------------------------------------|
-| Keep Doing      | temp                     |
-| Start Doing     | temp |
-| Stop Doing      | temp|
-| Do More Of      | temp                                  |
-| Do Less Of      | temp                                  |
