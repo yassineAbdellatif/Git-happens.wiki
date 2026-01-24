@@ -1,3 +1,8 @@
-Lessons learned and measurable action items to improve productivity
-
-Needs to be posted as discussion
+#Sprint 1
+| Category        | Action Item                                           |
+|-----------------|-------------------------------------------------------|
+| Keep Doing      | Weekly meetings (Monday, Thursday)|
+| Start Doing     | More detailed task description|
+| Stop Doing      | N/A|
+| Do More Of      | N/A|
+| Do Less Of      | N/A|
