@@ -8,9 +8,8 @@ Design Patterns: Document the patterns used (e.g., Singleton, Observer) and how 
 
 ## Basic Domain Model
 
-Link to mermaid live editor: [Mermaid Live Editor](https://mermaid.ai/play?utm_medium=toggle&utm_source=mermaid_live_editor#pako:eNqNVctu2zAQ_BVCQIA-kEN7FIwAjt0UBtJEiNubLzS1lghQJEsu3bhp_r2rh2VKkZPoIAjc5exwdpZ6SoTJIUkTobj3S8kLx6uNZvQ0K-yXB8ee2pX6-bxGJ3XBAq2vltH6whiXS80RPBPBOdCYGS9RGh1lzYUA7-VWKomHzJmdVMCsgx3QBgpFqcHmBHZrBK8xPnxsQ88bPaa3FiXkgXAmaHoTnIBo_VZ6ZMEKU1H4255YxjULwDt4xEWN_UblBa9s8FM1RRMZiDOI3PEqZoSmKBS0cGdqXQep8hpgotq2iw3qZUYdCqOZL7mNa10bo4BrJv2xESoO-9L8WemdyYwN9gyXG0WNHhCRGpmCPaiX5HZ1cqa4XlW8gEm8o8wx5Gw233p0XODV1UtQPdRvYLzT97tOPeKy0jkBTDE61nbGVFOdxYOdhrwPWGNm96tpqyAUxh2iCEnGkTlioItJxAcTcNLrJBg14QfN89jvlmO5hqIauX3b6ZJLz9uJvHESdK4Og5HQQGxgKR2IWpZzJl2XAVHBGtxeiiHBJe3_KStgmoZrCZY7DC5mGankOxg0dlTm4oI9gGpa40tpu5M0F9Qm-bJJ2OVl9zG4FVJWcU3uG-Z_ivO7WU4ZPFpl3Guprfopc_A7gD_K2b47mIhMvbUf3pTsqZFL7V9Lj6RImaeL1ASdD8r0gKOd7WSmrORderswyhp5fEyql7rP-N4YQMm__HSX98HZPwIeQk5lnA41FT0eKGbQ6jwSP2LtkUzk5_i-bDJ1n3vqbW-RtyQa_5_6zn2N640GoFFW08xAfn1Inv8D8TBIiw)
+<img width="558" height="900" alt="Basic domain model soen 390" src="https://github.com/user-attachments/assets/ae8f2a42-33e2-4b9a-ac58-addcdb2f07b2" />
 
-![Mermaid Chart - Create complex, visual diagrams with text -2026-01-24-214653](https://github.com/user-attachments/assets/807cb54a-6a4e-49f6-8365-0db158242032)
 
 ## Component Diagram
 
