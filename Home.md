@@ -1,4 +1,4 @@
-# Welcome to the Git-happens wiki!
+# Welcome to the Git-happens wiki!🗺️
 
 ## Project Overview
 The Concordia Campus Guide is a mobile application designed to solve the navigation challenges faced by students, staff, and visitors at Concordia University. The primary goal is to facilitate seamless travel between the Sir George Williams (SGW) and Loyola campuses while providing detailed indoor navigation to specific classrooms and services.
