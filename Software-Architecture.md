@@ -8,7 +8,7 @@ Design Patterns: Document the patterns used (e.g., Singleton, Observer) and how 
 
 ## Basic Domain Model
 
-<img width="558" height="900" alt="Basic domain model soen 390" src="https://github.com/user-attachments/assets/ae8f2a42-33e2-4b9a-ac58-addcdb2f07b2" />
+<img width="558" height="900" alt="SOEN 390 Domain Model" src="https://github.com/user-attachments/assets/c28ae3fb-e654-4272-b725-5b20d5494eea" />
 
 
 ## Component Diagram
