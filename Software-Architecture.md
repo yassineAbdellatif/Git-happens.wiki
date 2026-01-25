@@ -17,7 +17,7 @@ Link to mermaid live editor: [Mermaid Live Editor](https://mermaid.ai/play?utm_m
 <img width="773" height="575" alt="Campus Navigation System" src="https://github.com/user-attachments/assets/59b25094-12b4-4a4d-8742-840477384ca4" />
 
 
-# Libraries (Pros and Cons)
+# Libraries (Pros and Cons) (compare with others and explain choices for the project)
 
 ## Firebase Authentication
 Pros 
