@@ -96,7 +96,30 @@ Sarah is visiting Concordia University for the first time to attend a conference
 
 ---
 
-### Persona 5: Daniel Lopez
+### Persona 5: Maya Lee
+> "I need to know the routes which are wheelchair friendly and involve ramps and elevators to make it to my classes on time."
+ 
+**User Type:** Student with Mobility Issues  
+
+**Background:**  
+Maya is a graduate student who primarily uses a wheelchair to move between her classes and the two campuses.
+
+**Goals:**
+- Generate navigation routes that strictly follow wheelchair accessible paths.
+- Avoid hidden barriers like heavy manual doors, steps etc.
+- Identify the accessible restrooms and elevators on every floor.
+
+**Frustrations:**
+- Buildings with no accessible entrance.
+- Elevators that are out of service without prior notice.
+
+**Key Tasks:**
+- Facility Filtering: Search for accessible restrooms, entrances, and study spots within a specific building.
+- Accessible Pathfinding: Toggle a "wheelchair mode" to filter out all stairs and escalators.
+
+---
+
+### Persona 6: Daniel Lopez
 > "I want to navigate between my two campuses independently without needing to rely on others for every turn."
  
 **User Type:** Student with Visual Impairment  
