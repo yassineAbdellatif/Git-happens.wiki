@@ -70,3 +70,20 @@ Using advanced Mappedin features may require purchasing a paid plan.
 
 2. Limited customization of core algorithms:
 Indoor routing and map behavior are controlled by the SDK, offering less flexibility for customizing navigation logic.
+
+## Google Maps API
+Pros
+
+1. Industry Standard for Navigation
+Provides high-quality, real-time data for estimated duration and distance to meet the outdoor directions feature requirements.
+
+2. Easy React Native Integration
+React Native maps is built to work natively with Google Maps on any platforms. (iOS and Android)
+
+Cons
+
+1. Usage Costs and API limitations
+Costs can increase from the free tier plan if there is a heavy usage on Directions and Places API. 
+
+2. No Native Concordia Shuttle Bus Schedule
+Google Maps API does not support Concordia's Shuttle Bus schedule. We will have to find a way to integrate Shuttle Bus schedules separately from the API.
