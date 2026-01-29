@@ -87,3 +87,46 @@ Costs can increase from the free tier plan if there is a heavy usage on Directio
 
 2. No Native Concordia Shuttle Bus Schedule
 Google Maps API does not support Concordia's Shuttle Bus schedule. We will have to find a way to integrate Shuttle Bus schedules separately from the API.
+
+## Firestore Cloud
+Pros
+
+1. Optimized for Campus Data
+Firestore uses document-collection model. This is ideal for storing campus data by layer. For example, the "Buildings" collection can contain documents for each building. (Hall, JMSB, Loyola, etc.) Then the same collection may contain sub-collections for specific floor plans.
+
+2. Real Time Synchronization
+Firestore provides real-time listeners, which should facilitate the shuttle service integration.
+For example, if the shuttle bus has a change in database, the UI on the student's phone will update without needing a refresh.
+
+3. Easy Authentication
+Firebase simplifies Authentication for connecting to Google Calendars.
+
+Cons
+1. Document Size
+Each document (building's data) is limited to 1 MiB. (Approx. 1048 kb)
+If the building data is highly detailed for every room and floor, this limit may be exceeded. However, for the scope of our project, we believe that this is not an issue.
+
+2. Cost Model
+Pricing is based on number of reads, writes, and deleted rather than total bandwidth.
+Some features such as Getting Directions may fetch large list of buildings, which may become very expensive. Instead, we use a different approach by using Mappedin and Google Maps API.
+
+## Firestore VS. Mappedin
+Both Firestore and Mappedin allows us to store and manage Points of Interest.
+- Mappedin allows us the manage location details directly within Mappedin's own dashboard.
+- Firestore stores the same data in a document-collection format.
+
+### Key Differences
+1. Navigation
+Mappedin automatically calculates the shortest path between POIs.
+Firestore requires that pathfinding algorithms are manually implemented.
+
+Thus, Mappedin will be optimal in navigation-related features. 
+
+2. Dynamic Data Control
+Mappedin handles static infos better. (e.g. Library hours)
+Firestore is great at handling dynamic data. Making it easier to control variables such as shuttle bus.
+
+### Hybrid Approach
+We will use both platforms together to get the best of both.
+Mappedin to store POIs and navigations between them.
+Firestore to store complex and dynamic data.
