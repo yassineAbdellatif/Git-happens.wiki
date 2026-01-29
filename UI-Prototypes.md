@@ -1,8 +1,3 @@
-Organization: Link mockups to their corresponding user stories.
-
-Annotations: Annotate every mockup to explain button, input, and output functionality.
-
-Iteration: Create a section to show updates made after receiving feedback from product owner.
 
 <img width="750" height="702" alt="US1.1, 1.2, 1.3 mockup (SWG)" src="https://github.com/user-attachments/assets/b9a47f1b-a9a2-496f-a96d-c71551ee0123" />
 
