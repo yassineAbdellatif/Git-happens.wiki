@@ -4,7 +4,7 @@
 | Keep Doing      | Weekly meetings (Monday, Thursday)|
 | Start Doing     | More detailed task description|
 | Stop Doing      | N/A|
-| Do More Of      | N/A|
+| Do More Of      | Better communication between team members, Being more active on the group server and in the tasks|
 | Do Less Of      | N/A|
 
 # Sprint 2
