@@ -130,3 +130,23 @@ Firestore is great at handling dynamic data. Making it easier to control variabl
 We will use both platforms together to get the best of both.
 Mappedin to store POIs and navigations between them.
 Firestore to store complex and dynamic data.
+
+## Firebase VS. Node.js + Express (Undecided)
+
+### Tradeoffs
+#### Firebase
+Firebase offers a serverless backend, making the authentication easier and has a noSQL database.
+This allows us for faster prototyping as well as easier Google Calendar Authentication.
+
+However, for this simplicity, Firebase does not support all of complex API calls and others we will be implementing in our project.
+
+#### Node.js + Express
+This is where **Node.js + Express** shines.
+Node.js + Express does not have any limits on logic. This allows for limitless execution time which is present in cloud functions.
+
+Given that the team will be using Jest, Node.js + Express will be easier to test over BaaS.
+
+### Hybrid Approach
+We are considering on utilizing both Firebase and Node.js + Express.
+Firebase for the simple setup and services they offer.
+Node.js + Express for other backend functions that we will need to code ourselves.
