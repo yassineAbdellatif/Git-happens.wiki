@@ -13,7 +13,7 @@
 
 ## Class Diagram
 
-<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/840a202c-75f4-4899-bd6a-c8523e4e4c92" />
+<img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
 
 # Libraries (Pros and Cons) (compare with others and explain choices for the project)
