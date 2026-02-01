@@ -11,7 +11,7 @@
 
 <img width="773" height="575" alt="Campus Navigation System" src="https://github.com/user-attachments/assets/59b25094-12b4-4a4d-8742-840477384ca4" />
 
-##Class Diagram
+## Class Diagram
 
 <img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/840a202c-75f4-4899-bd6a-c8523e4e4c92" />
 
