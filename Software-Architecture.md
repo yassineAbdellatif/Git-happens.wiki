@@ -154,8 +154,8 @@ Concordia Open Data API vs Google Calendar API
 We chose to go with the Google Calendar API because it is reliable, well-documented, and easy to integrate into applications. It allows developers to create, read, update, and delete calendar events programmatically, which is good for creating the features of our application.It works seamlessly across web, mobile, and desktop platforms.
 
 # Rejected Alternatives
-## Mapbox (vs Google Maps)
+### ## Mapbox (vs Google Maps)
 Reason for rejection: Google Maps provides more reliable routing and public transit support for our use case.
 
-## AWS/SQL (vs Firebase)
+### ## AWS/SQL (vs Firebase)
 Reason for rejection: Firebase allows faster development and simpler authentication.
