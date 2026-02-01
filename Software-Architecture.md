@@ -127,7 +127,7 @@ We will use both platforms together to get the best of both.
 Mappedin to store POIs and navigations between them.
 Firestore to store complex and dynamic data.
 
-## Firebase VS. Node.js + Express (Undecided)
+## Firebase VS. Node.js + Express
 
 ### Tradeoffs
 #### Firebase
@@ -146,3 +146,9 @@ Given that the team will be using Jest, Node.js + Express will be easier to test
 We are considering on utilizing both Firebase and Node.js + Express.
 Firebase for the simple setup and services they offer.
 Node.js + Express for other backend functions that we will need to code ourselves.
+
+# APIs
+
+Concordia Open Data API vs Google Calendar API
+
+We chose to go with the Google Calendar API because it is reliable, well-documented, and easy to integrate into applications. It allows developers to create, read, update, and delete calendar events programmatically, which is good for creating the features of our application.It works seamlessly across web, mobile, and desktop platforms.
