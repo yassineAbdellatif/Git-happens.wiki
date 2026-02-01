@@ -11,6 +11,10 @@
 
 <img width="773" height="575" alt="Campus Navigation System" src="https://github.com/user-attachments/assets/59b25094-12b4-4a4d-8742-840477384ca4" />
 
+##Class Diagram
+
+<img width="558" height="900" alt="SOEN 390 Class diagram" src="https://github.com/user-attachments/assets/92f9d3b6-57d0-473f-baa3-b40bdcd0903e" />
+
 
 # Libraries (Pros and Cons) (compare with others and explain choices for the project)
 
