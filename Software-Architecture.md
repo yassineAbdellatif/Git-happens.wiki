@@ -13,7 +13,7 @@
 
 ##Class Diagram
 
-<img width="558" height="900" alt="SOEN 390 Class diagram" src="https://github.com/user-attachments/assets/92f9d3b6-57d0-473f-baa3-b40bdcd0903e" />
+<img width="600" height="900" alt="image" src="https://github.com/user-attachments/assets/840a202c-75f4-4899-bd6a-c8523e4e4c92" />
 
 
 # Libraries (Pros and Cons) (compare with others and explain choices for the project)
