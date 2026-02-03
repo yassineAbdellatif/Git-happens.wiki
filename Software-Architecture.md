@@ -37,6 +37,8 @@ We required a solution that supports both **outdoor navigation** (campus-to-camp
 
 We will use **Google Maps** for outdoor navigation between the **SGW** and **Loyola** campuses, and **Mappedin** for all indoor navigation requirements.
 
+---
+
 ## Backend & Data Persistence
 
 The backend must handle **semi-structured campus data** (points of interest, building hours) and **real-time updates** for the shuttle bus location.
@@ -50,4 +52,29 @@ The backend must handle **semi-structured campus data** (points of interest, bui
 ### Decision: Firestore (Firebase)
 
 Firestore was selected due to its **real-time listeners**, which are essential for the *Live Shuttle* feature.  
-Its document-collection m
+Its document-collection model also maps naturally to the **building → floor → room** hierarchy used across the campus.
+
+---
+
+## Authentication
+
+Secure user access is required for **personalized schedules**.
+
+| Library | Pros | Cons |
+|-------|------|------|
+| **Firebase Auth** | Quick to implement; automatic password hashing and token management | Limited control over underlying authentication logic |
+| **Auth0** | Highly extensible; professional-grade security and analytics | Overkill for a student project; limited free-tier active users |
+| **AWS Cognito** | Highly scalable; native AWS integration | Time-consuming configuration; error-prone for beginners |
+
+### Decision: Firebase Authentication
+
+Firebase Authentication provides the **fastest path to a secure MVP**, allowing the team to focus on core features such as the **Campus Guide** rather than building authentication logic from scratch.
+
+---
+
+## External APIs
+
+| API | Purpose | Rationale |
+|---|---|---|
+| **Google Calendar API** | Schedule Integration | Selected over Concordia’s Open Data API due to superior documentation and support for full CRUD operations on user calendars |
+| **Concordia Open Data API** | Static Campus Information | Used as a supplementary data source for building codes and official campus coordinates |
