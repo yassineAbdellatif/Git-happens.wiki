@@ -10,8 +10,8 @@
 # Sprint 2
 | Category        | Action Item                                           |
 |-----------------|-------------------------------------------------------|
-| Keep Doing      | temp                     |
-| Start Doing     | temp |
-| Stop Doing      | temp|
-| Do More Of      | temp                                  |
-| Do Less Of      | temp                                  |
+| Keep Doing      | PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings      |
+| Start Doing     | Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members |
+| Stop Doing      | Working on the project before task assignment|
+| Do More Of      | Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues   |
+| Do Less Of      |       |
