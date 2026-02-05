@@ -16,6 +16,8 @@
 | US-2.6 | Shuttle Service Integration | 13 | Planned |
 
 ## Burndown Chart
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/273202cd-4d6f-4528-8936-7a53eedc799b" />
+
 
 # Sprint 3
 ## Summary
