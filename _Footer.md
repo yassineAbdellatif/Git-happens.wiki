@@ -35,6 +35,7 @@ npm test                    # Unit tests
 npm run test:integration    # Integration tests
 npm run test:e2e            # End-to-end tests
 npm run test:all            # Full test suite
+```
 
 ---
 
