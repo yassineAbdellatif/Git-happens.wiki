@@ -126,7 +126,7 @@ Frontend utility functions are tested independently of the UI layer.
 
 ## 7. Expanded results
 
-# Unit Testing Coverage
+### Unit Testing Coverage
 
 | File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
 |--------------------------|---------|----------|---------|---------|------------------|
@@ -145,7 +145,7 @@ Frontend utility functions are tested independently of the UI layer.
 | ├─ geofencing.ts         | 100     | 100      | 100     | 100     |                  |
 | └─ polylineDecoder.ts    | 100     | 100      | 100     | 100     |                  |
 
-# Integration Testing Coverage
+### Integration Testing Coverage
 
 | File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
 |-------------------|---------|----------|---------|---------|------------------|
