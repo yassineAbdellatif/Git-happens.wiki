@@ -126,38 +126,36 @@ Frontend utility functions are tested independently of the UI layer.
 
 ## 7. Expanded results
 
-Unit testing coverage:
--------------------------|---------|----------|---------|---------|-------------------
-File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
--------------------------|---------|----------|---------|---------|-------------------
-All files                |      90 |       80 |   66.66 |   90.19 |                   
- backend/src/config      |     100 |      100 |     100 |     100 |                   
-  config.ts              |     100 |      100 |     100 |     100 |                   
- backend/src/controllers |     100 |      100 |     100 |     100 |                   
-  mapController.ts       |     100 |      100 |     100 |     100 |                   
- backend/src/routes      |     100 |      100 |     100 |     100 | 
-  mapRoutes.ts           |     100 |      100 |     100 |     100 | 
- backend/src/services    |      40 |        0 |       0 |    37.5 | 
-  mapService.ts          |      40 |        0 |       0 |    37.5 | 7-14
- frontend/src/constants  |     100 |      100 |     100 |     100 | 
-  buildings.ts           |     100 |      100 |     100 |     100 | 
- frontend/src/utils      |     100 |      100 |     100 |     100 | 
-  geofencing.ts          |     100 |      100 |     100 |     100 | 
-  polylineDecoder.ts     |     100 |      100 |     100 |     100 | 
--------------------------|---------|----------|---------|---------|-------------------
+# Unit Testing Coverage
 
-Integration testing coverage:
--------------------|---------|----------|---------|---------|-------------------
-File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
--------------------|---------|----------|---------|---------|-------------------
-All files          |   79.31 |    33.33 |      50 |      80 |
- config            |     100 |       50 |     100 |     100 |
-  config.ts        |     100 |       50 |     100 |     100 | 5-10
- controllers       |     100 |      100 |     100 |     100 |
-  mapController.ts |     100 |      100 |     100 |     100 |
- routes            |     100 |      100 |     100 |     100 |
-  mapRoutes.ts     |     100 |      100 |     100 |     100 |
- services          |      40 |        0 |       0 |    37.5 |
-  mapService.ts    |      40 |        0 |       0 |    37.5 | 7-14
--------------------|---------|----------|---------|---------|-------------------
+| File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
+|--------------------------|---------|----------|---------|---------|------------------|
+| All files                | 90      | 80       | 66.66   | 90.19   |                  |
+| backend/src/config       | 100     | 100      | 100     | 100     |                  |
+| └─ config.ts             | 100     | 100      | 100     | 100     |                  |
+| backend/src/controllers  | 100     | 100      | 100     | 100     |                  |
+| └─ mapController.ts      | 100     | 100      | 100     | 100     |                  |
+| backend/src/routes       | 100     | 100      | 100     | 100     |                  |
+| └─ mapRoutes.ts          | 100     | 100      | 100     | 100     |                  |
+| backend/src/services     | 40      | 0        | 0       | 37.5    |                  |
+| └─ mapService.ts         | 40      | 0        | 0       | 37.5    | 7-14             |
+| frontend/src/constants   | 100     | 100      | 100     | 100     |                  |
+| └─ buildings.ts          | 100     | 100      | 100     | 100     |                  |
+| frontend/src/utils       | 100     | 100      | 100     | 100     |                  |
+| ├─ geofencing.ts         | 100     | 100      | 100     | 100     |                  |
+| └─ polylineDecoder.ts    | 100     | 100      | 100     | 100     |                  |
+
+# Integration Testing Coverage
+
+| File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
+|-------------------|---------|----------|---------|---------|------------------|
+| All files          | 79.31   | 33.33    | 50      | 80      |                  |
+| config             | 100     | 50       | 100     | 100     |                  |
+| └─ config.ts       | 100     | 50       | 100     | 100     | 5-10             |
+| controllers        | 100     | 100      | 100     | 100     |                  |
+| └─ mapController.ts| 100     | 100      | 100     | 100     |                  |
+| routes             | 100     | 100      | 100     | 100     |                  |
+| └─ mapRoutes.ts    | 100     | 100      | 100     | 100     |                  |
+| services           | 40      | 0        | 0       | 37.5    |                  |
+| └─ mapService.ts   | 40      | 0        | 0       | 37.5    | 7-14             |
 
