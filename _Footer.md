@@ -1,16 +1,22 @@
 ## 1. Testing Scope
 
 ### Included
-- Backend unit tests only
+- Backend unit tests
+- Frontend utility unit tests
+- Integration tests (API and full-stack)
+- End-to-end (E2E) tests using Maestro
 - Service layer logic (Google Maps API interaction)
 - Controller layer request handling
+- Frontend utility logic (polyline decoding, geofencing, campus data)
 - Configuration and environment variable handling
+- Frontend → Backend communication validation
 - External dependencies mocked using Jest
 
 ### Excluded
-- Frontend unit tests (not implemented yet)
-- Integration and end-to-end tests
-- Real external API calls
+- React Native UI component unit tests
+- Map rendering validation (Google Maps / MapView)
+- Real external API calls (Google Maps API)
+- Third-party library internal logic (Expo, Google Maps SDK)
 
 ---
 
@@ -18,12 +24,19 @@
 
 - **Testing framework:** Jest  
 - **Language:** TypeScript  
+- **E2E framework:** Maestro  
 - **HTTP client mocking:** Axios (Jest manual mock)  
-- **Test execution command:**
+- **Mobile platform:** Android Emulator (Expo Go)  
+
+**Test execution commands:**
 
 ```bash
-npm test
-```
+npm test                    # Unit tests
+npm run test:integration    # Integration tests
+npm run test:e2e            # End-to-end tests
+npm run test:all            # Full test suite
+
+---
 
 ## 3. Mocking Strategy
 
@@ -33,8 +46,10 @@ npm test
 - **Configuration values** are mocked to:
   - Avoid exposing real API keys
   - Ensure deterministic and repeatable test execution
+- **Backend availability checks** are used in integration tests to:
+  - Gracefully skip tests when the backend is not running (CI/CD friendly)
 
-This strategy isolates backend logic from external dependencies and improves test reliability.
+This strategy isolates application logic from external dependencies and improves overall test reliability.
 
 ---
 
@@ -76,18 +91,32 @@ Configuration logic is tested to ensure environment variables are handled correc
 
 ---
 
+### 4.4 Frontend Utilities
+
+Frontend utility functions are tested independently of the UI layer.
+
+**Tested behaviors:**
+- Google Maps polyline decoding
+- Geofencing and building polygon detection
+- Campus building dataset validation
+- Handling of invalid or malformed input data
+
+---
+
 ## 5. Test Results
 
-- All backend unit tests pass successfully
-- No failing tests
-- Test coverage is currently limited to backend logic only
+- **Unit Tests:** 32 tests passing  
+- **Integration Tests:** 15 tests passing  
+- **E2E Tests:** 4 user flows passing  
+- No failing tests  
+- Test coverage spans backend logic, frontend utilities, and full-stack flows
 
 ---
 
 ## 6. Limitations & Future Work
 
-- Add unit tests for React Native frontend components
-- Introduce integration tests between controllers and services
-- Add automated code coverage reporting
-- Expand test cases for invalid and edge-case inputs
-
+- Add unit tests for React Native UI components
+- Introduce visual regression testing for map rendering
+- Expand E2E test coverage for edge-case user flows
+- Improve testID support by migrating from Expo Go to a development client
+- Enforce coverage thresholds in the CI/CD pipeline
