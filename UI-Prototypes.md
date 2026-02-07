@@ -25,4 +25,8 @@
 
 <div><img width="422" height="527" alt="Menu page mockup" src="https://github.com/user-attachments/assets/32cc554e-7b72-4569-a2a0-0d5b421387eb" /></div>
 
-<div><img width="455" height="523" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6
+<div><img width="455" height="523" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6727-7a41-495b-98ee-360c9c46b346" /></div>
+
+<div><img width="382" height="500" alt="US3.2 mockup" src="https://github.com/user-attachments/assets/c0f56502-9543-42da-8247-fa1fb84707e7" /></div>
+
+<div><img width="515" height="534" alt="US3.3" src="https://github.com/user-attachments/assets/48ba7938-9f9b-4940-a641-fba3e3e2a448" /></div>
