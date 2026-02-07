@@ -1,31 +1,28 @@
 # To be implemented in Sprint 2
 ## Before the PO meeting
-<img width="550" height="600" alt="image" src="https://github.com/user-attachments/assets/5f170341-07a6-4b8f-b96c-f6d4e39b38fe" />
+<div><img width="605" height="660" alt="image" src="https://github.com/user-attachments/assets/5f170341-07a6-4b8f-b96c-f6d4e39b38fe" /></div>
 
 ## After getting feedback from the PO
-<img width="324" height="427" alt="Opening page mockup" src="https://github.com/user-attachments/assets/f69e8414-1d8a-4462-b868-2f15a8461fa2" />
+<div><img width="356" height="470" alt="Opening page mockup" src="https://github.com/user-attachments/assets/f69e8414-1d8a-4462-b868-2f15a8461fa2" /></div>
 
-<img width="500" height="468" alt="US1.1, 1.2, 1.3 mockup (SWG)" src="https://github.com/user-attachments/assets/b9a47f1b-a9a2-496f-a96d-c71551ee0123" />
+<div><img width="550" height="515" alt="US1.1, 1.2, 1.3 mockup (SWG)" src="https://github.com/user-attachments/assets/b9a47f1b-a9a2-496f-a96d-c71551ee0123" /></div>
 
-<img width="511" height="478" alt="US1.1, 1.2, 1.3 mockup (Loyola)" src="https://github.com/user-attachments/assets/303bb66e-11af-4033-b455-236dd4d92593" />
+<div><img width="562" height="526" alt="US1.1, 1.2, 1.3 mockup (Loyola)" src="https://github.com/user-attachments/assets/303bb66e-11af-4033-b455-236dd4d92593" /></div>
 
-<img width="520" height="458" alt="US1.4 mockup" src="https://github.com/user-attachments/assets/59f41e94-e906-4c2e-92b8-dbe0612c9d7c" />
+<div><img width="572" height="504" alt="US1.4 mockup" src="https://github.com/user-attachments/assets/59f41e94-e906-4c2e-92b8-dbe0612c9d7c" /></div>
 
-<img width="536" height="465" alt="US1.5, 2.1 mockup" src="https://github.com/user-attachments/assets/f7b10c92-96bc-48c8-9b8b-242e2af6f1a8" />
+<div><img width="590" height="512" alt="US1.5, 2.1 mockup" src="https://github.com/user-attachments/assets/f7b10c92-96bc-48c8-9b8b-242e2af6f1a8" /></div>
 
-<img width="511" height="494" alt="US2.1 mockup" src="https://github.com/user-attachments/assets/522c4ae8-e926-4b7d-a94f-03fe6049cc14" />
+<div><img width="562" height="543" alt="US2.1 mockup" src="https://github.com/user-attachments/assets/522c4ae8-e926-4b7d-a94f-03fe6049cc14" /></div>
 
-<img width="455" height="475" alt="US2.2, 2.5 mockup" src="https://github.com/user-attachments/assets/0e49feea-cf8e-41d2-be5b-c59853f54fbd" />
+<div><img width="500" height="523" alt="US2.2, 2.5 mockup" src="https://github.com/user-attachments/assets/0e49feea-cf8e-41d2-be5b-c59853f54fbd" /></div>
 
-<img width="393" height="483" alt="US2.3 mockup" src="https://github.com/user-attachments/assets/8b30f1a3-0973-4f01-b5cf-f8dcb286ef21" />
+<div><img width="432" height="530" alt="US2.3 mockup" src="https://github.com/user-attachments/assets/8b30f1a3-0973-4f01-b5cf-f8dcb286ef21" /></div>
 
-<img width="342" height="474" alt="US2.4 mockup" src="https://github.com/user-attachments/assets/d49eafdb-c049-49c9-803d-a05240331699" />
+<div><img width="376" height="521" alt="US2.4 mockup" src="https://github.com/user-attachments/assets/d49eafdb-c049-49c9-803d-a05240331699" /></div>
 
-<img width="545" height="495" alt="US2.6 mockup" src="https://github.com/user-attachments/assets/5133b0b0-d4d3-4eca-91cb-329192174f9c" />
+<div><img width="600" height="545" alt="US2.6 mockup" src="https://github.com/user-attachments/assets/5133b0b0-d4d3-4eca-91cb-329192174f9c" /></div>
 
-<img width="384" height="479" alt="Menu page mockup" src="https://github.com/user-attachments/assets/32cc554e-7b72-4569-a2a0-0d5b421387eb" />
+<div><img width="422" height="527" alt="Menu page mockup" src="https://github.com/user-attachments/assets/32cc554e-7b72-4569-a2a0-0d5b421387eb" /></div>
 
-<img width="414" height="476" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6727-7a41-495b-98ee-360c9c46b346" />
-
-<img width="347" height="456" alt="US3.2 mockup" src="https://github.com/user-attachments/assets/c0f56502-9543-42da-8247-fa1fb84707e7" />
-
+<div><img width="455" height="523" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6
