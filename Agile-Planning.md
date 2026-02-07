@@ -32,16 +32,10 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
-| US-1.1 | Dual Campus Map Visualization | 5 | Planned |
-| US-1.2 | Campus Building Overlays| 8 | Planned |
-| US-1.3 | Campus Toggle Switch| 8 | Planned |
-| US-1.4 | Live location & Geofencing | 14 | Planned |
-| US-1.5 | Building Details Modal| 5 | Planned |
-| US-2.1 | Route Input Selection | 13 | Planned |
-| US-2.2 | “Current Location” Quick-Select | 8 | Planned |
-| US-2.3 | Route Visualization | 11 | Planned |
-| US-2.4 | Inter-Campus Routing | 6 | Planned |
-| US-2.5 | Transport Mode Selector | 9 | Planned |
-| US-2.6 | Shuttle Service Integration | 13 | Planned |
+| US-3.0 | Google Calendar API Setup | 2 | Planned |
+| US-3.1 | Google Calendar Auth| 11 | Planned |
+| US-3.2 | Calendar Selection| 12 | Planned |
+| US-3.3 | Next Class Parser | 16 | Planned |
+| US-3.4 | Generate Directions to Next Class| 10 | Planned |
 
 
