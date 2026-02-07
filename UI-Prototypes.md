@@ -7,6 +7,10 @@
 
 <img width="511" height="478" alt="US1.1, 1.2, 1.3 mockup (Loyola)" src="https://github.com/user-attachments/assets/303bb66e-11af-4033-b455-236dd4d92593" />
 
-<img width="520" height="458" alt="US1.4 mockup" src="https://github.com/user-attachments/assets/d713c9ba-1f3e-4695-8393-96ea427378f2" />
+<img width="520" height="458" alt="US1.4 mockup" src="https://github.com/user-attachments/assets/59f41e94-e906-4c2e-92b8-dbe0612c9d7c" />
 
-<img width="536" height="465" alt="US1.5 mockup" src="https://github.com/user-attachments/assets/9e65ba58-3ebc-4dda-8048-9e252391af9d" />
+<img width="536" height="465" alt="US1.5, 2.1 mockup" src="https://github.com/user-attachments/assets/f7b10c92-96bc-48c8-9b8b-242e2af6f1a8" />
+
+<img width="511" height="494" alt="US2.1 mockup" src="https://github.com/user-attachments/assets/522c4ae8-e926-4b7d-a94f-03fe6049cc14" />
+
+<img width="511" height="494" alt="US2.3 mockup" src="https://github.com/user-attachments/assets/90bb02c0-f581-43f8-bc49-cbd3de88a9be" />
