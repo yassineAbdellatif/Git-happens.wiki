@@ -13,4 +13,8 @@
 
 <img width="511" height="494" alt="US2.1 mockup" src="https://github.com/user-attachments/assets/522c4ae8-e926-4b7d-a94f-03fe6049cc14" />
 
-<img width="511" height="494" alt="US2.3 mockup" src="https://github.com/user-attachments/assets/90bb02c0-f581-43f8-bc49-cbd3de88a9be" />
+<img width="455" height="475" alt="US2.2, 2.5 mockup" src="https://github.com/user-attachments/assets/0e49feea-cf8e-41d2-be5b-c59853f54fbd" />
+
+<img width="393" height="483" alt="US2.3 mockup" src="https://github.com/user-attachments/assets/8b30f1a3-0973-4f01-b5cf-f8dcb286ef21" />
+
+<img width="342" height="474" alt="US2.4" src="https://github.com/user-attachments/assets/d49eafdb-c049-49c9-803d-a05240331699" />
