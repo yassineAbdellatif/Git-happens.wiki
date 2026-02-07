@@ -25,7 +25,7 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 
 **Project Velocity after Sprint 2:** 103 (103 of 114 USPs were completed, 11 USPs pushed to the next sprint)
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/91f73a1f-a883-40ec-969c-01a706de411d" />
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/91f73a1f-a883-40ec-969c-01a706de411d" />
 
 
 # Sprint 3 Summary
