@@ -3,9 +3,9 @@
 <div><img width="605" height="660" alt="image" src="https://github.com/user-attachments/assets/5f170341-07a6-4b8f-b96c-f6d4e39b38fe" /></div>
 
 ## After getting feedback from the PO
-<div><img width="356" height="470" alt="Opening page mockup" src="https://github.com/user-attachments/assets/f69e8414-1d8a-4462-b868-2f15a8461fa2" /></div>
+<div><img width="376" height="470" alt="Opening page mockup" src="https://github.com/user-attachments/assets/f69e8414-1d8a-4462-b868-2f15a8461fa2" /></div>
 
-<div><img width="550" height="515" alt="US1.1, 1.2, 1.3 mockup (SWG)" src="https://github.com/user-attachments/assets/b9a47f1b-a9a2-496f-a96d-c71551ee0123" /></div>
+<div><img width="570" height="515" alt="US1.1, 1.2, 1.3 mockup (SWG)" src="https://github.com/user-attachments/assets/bbc21113-63c7-4ae9-a458-ad6ebd430e99" /></div>
 
 <div><img width="562" height="526" alt="US1.1, 1.2, 1.3 mockup (Loyola)" src="https://github.com/user-attachments/assets/303bb66e-11af-4033-b455-236dd4d92593" /></div>
 
@@ -23,7 +23,7 @@
 
 <div><img width="600" height="545" alt="US2.6 mockup" src="https://github.com/user-attachments/assets/5133b0b0-d4d3-4eca-91cb-329192174f9c" /></div>
 
-<div><img width="422" height="527" alt="Menu page mockup" src="https://github.com/user-attachments/assets/32cc554e-7b72-4569-a2a0-0d5b421387eb" /></div>
+<div><img width="490" height="527" alt="Menu page mockup" src="https://github.com/user-attachments/assets/7c6e322c-ef3f-4089-84ed-8a02177ce401" /></div>
 
 <div><img width="455" height="523" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6727-7a41-495b-98ee-360c9c46b346" /></div>
 
