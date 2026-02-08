@@ -13,5 +13,5 @@
 | Keep Doing      | PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings      |
 | Start Doing     | Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones so it's easier to review |
 | Stop Doing      | Working on the project before task assignment, Working in silos for too long without syncing with the team|
-| Do More Of      | Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally   |
+| Do More Of      | Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github   |
 | Do Less Of      | Long meetings without clear outcomes     |
