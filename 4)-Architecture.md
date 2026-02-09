@@ -1,22 +1,26 @@
-(to do: Design Patterns: Document the patterns used (e.g., Singleton, Observer) and how they evolved.)
+# 4.1 Overview of the Architecture
+fill this
 
-# Diagrams
-
-## Basic Domain Model
+# 4.2 Domain Model
 
 <img width="558" height="900" alt="SOEN 390 Domain Model" src="https://github.com/user-attachments/assets/c28ae3fb-e654-4272-b725-5b20d5494eea" />
 
 
-## Component Diagram
+# 4.3 Component Diagram
 
 <img width="773" height="575" alt="Campus Navigation System" src="https://github.com/user-attachments/assets/59b25094-12b4-4a4d-8742-840477384ca4" />
 
-## Class Diagram
+# 4.4 ER Diagram
+N/A
+
+# 4.5 Class Diagram
 
 <img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
+# 4.6 Design Patterns
+will add in sprint 3
 
-# External Libraries Analysis
+# 4.7 External Libraries
 
 The selection of external libraries and frameworks was driven by the project’s core requirements: **real-time campus navigation**, **cross-platform accessibility**, and **rapid development within a 2-week sprint cycle**.  
 Below is an analysis of the libraries considered, their trade-offs, and the rationale behind our final choices.
