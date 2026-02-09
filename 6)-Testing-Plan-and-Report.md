@@ -176,7 +176,7 @@ https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%
 ### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
 ![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
 
-# 6.5 Usability Testing
+# 6.5 Usability Testing (sprint 3&4)
 ## 6.5.1 Metrics
 List the metrics that you will use along with a description/definition.
 ## 6.5.2 Tools
