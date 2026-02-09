@@ -11,4 +11,6 @@ Finally, create a chart showing the evolution of each metric over the Sprints.
 No features implemented in Sprint 1
 
 # Sprint 2
-<img width="950" height="400" alt="image" src="https://github.com/user-attachments/assets/a9452085-fcaa-46ce-ac00-1db9ab86610c" />
+<img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/a9452085-fcaa-46ce-ac00-1db9ab86610c" />
+<img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/9cdd802a-4b22-4085-8bdd-d90775fe2b44" />
+
