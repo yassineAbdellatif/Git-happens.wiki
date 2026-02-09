@@ -10,7 +10,5 @@ the file and the modified lines involved in the refactoring.
 
 |**Refactoring type**| **Commit**|
 |----------------|------------|
-|Extract Method| https://github.com/spring-projects/spring-boot/commit/becce#diff-
-181e25db0419c2507d3e3ff6a24969388d5ab9e2c43aa6aaf27753418a801eb0R172|
-|Extract Variable| https://github.com/spring-projects/spring-boot/commit/becce#diff-
-f6cc88b09865ca5605bc9ee8cce9b5cba3f839602157876c779dadf7499bc17fR137|
+|Extract Method| https://github.com/spring-projects/spring-boot/commit/becce#diff181e25db0419c2507d3e3ff6a24969388d5ab9e2c43aa6aaf27753418a801eb0R172|
+|Extract Variable| https://github.com/spring-projects/spring-boot/commit/becce#difff6cc88b09865ca5605bc9ee8cce9b5cba3f839602157876c779dadf7499bc17fR137|
