@@ -184,6 +184,8 @@ To ensure our campus guide is inclusive to all users, the following features wil
 
 <div><img width="600" height="545" alt="US2.6 mockup" src="https://github.com/user-attachments/assets/5133b0b0-d4d3-4eca-91cb-329192174f9c" /></div>
 
+## To be implemented in Sprint 4
+
 <div><img width="490" height="527" alt="Menu page mockup" src="https://github.com/user-attachments/assets/7c6e322c-ef3f-4089-84ed-8a02177ce401" /></div>
 
 <div><img width="455" height="523" alt="US3.1 mockup" src="https://github.com/user-attachments/assets/1e4a6727-7a41-495b-98ee-360c9c46b346" /></div>
