@@ -4,6 +4,15 @@ During the sprint, we faced challenges related to defining the right tech stack 
 no major functional features were implemented during this sprint, and feature development stories were intentionally pushed back to Sprint 2 to ensure a stronger technical and design foundation. We were also starting classes so we needed time to adapt to our new schedules as most of us have a busy semester. However, design-related tasks such as mockups, persona definitions, and architecture exploration were achieved.
 Overall, this sprint helped the team better understand the project requirements and set up the necessary infrastructure for efficient development in upcoming sprints. 
 
+## Retrospective
+| Category        | Action Item                                           |
+|-----------------|-------------------------------------------------------|
+| Keep Doing      | Weekly meetings (Monday, Thursday)|
+| Start Doing     | More detailed task descriptions, More efficient weekly meetings|
+| Stop Doing      | N/A|
+| Do More Of      | Better communication between team members, Being more active on the group server and in the tasks|
+| Do Less Of      | N/A|
+
 
 # Sprint 2 Summary
 This sprint focused on implementing epics 1 and 2. While progress was made on core development tasks, the sprint was significantly impacted by communication and coordination challenges with the team. Tasks were assigned later than planned, which led to uneven workload distribution and limited opportunities for early feedback. In one instance, a large portion of an epic was implemented independently and shared with the rest of the team only after completion, which created integration and alignment issues. As a result, the implemented application diverged notably from the previously designed UI mockups. Additonally, early sprint meetings lacked structure and efficiency, which further slowed coordination and decision-making. In response to these challenges, some planned stories were pushed back to future sprints to allow time for refactoring, better task breakdown, and realignment with the intended design. Despite these difficulties, the sprint highlighted the need for clearer communication, earlier task assignment, and more structured meetings, which will be addressed in subsequent sprints. 
@@ -27,6 +36,14 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/91f73a1f-a883-40ec-969c-01a706de411d" />
 
+## Retrospective
+| Category        | Action Item                                           |
+|-----------------|-------------------------------------------------------|
+| Keep Doing      | PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings      |
+| Start Doing     | Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones (~300 lines) so it's easier to review |
+| Stop Doing      | Working on the project before task assignment, Working in silos for too long without syncing with the team|
+| Do More Of      | Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github   |
+| Do Less Of      | Long meetings without clear outcomes     |
 
 # Sprint 3 Summary
 
