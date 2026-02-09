@@ -1,4 +1,4 @@
-## Personas: Potential Users (Students, Faculty, Staff, Visitors, People with Disabilities)
+# 5.1 Personas
 
 ### Persona 1: Alex Martin 
 > "I need to find my next lecture fast so I'm not the person walking in late and interrupting everyone."
@@ -143,7 +143,7 @@ Daniel uses screen readers and relies on accessible navigation tools. He frequen
 - Interface Adjustment: Modify display settings for high contrast or screen reader optimization.
 
 
-## Equity Research and Accessibility: How we plan to support users with different disabilities using our app.
+# 5.2 Equity
 To ensure our campus guide is inclusive to all users, the following features will be integrated in our system:
 
 ### Accessibility Implementation Matrix
