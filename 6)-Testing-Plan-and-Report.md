@@ -1,16 +1,5 @@
-### US-1.1: [Dual Campus Map Visualization](https://github.com/yassineAbdellatif/Git-happens/issues/2)
-
-### US-1.2: [Campus Building Overlays](https://github.com/yassineAbdellatif/Git-happens/issues/3)
-
-### US-1.3: [Campus Toggle Switch](https://github.com/yassineAbdellatif/Git-happens/issues/4)
-![campus_toggle](https://github.com/user-attachments/assets/2478fb63-95cb-4542-8c23-4aa79343ae78)
-
-### US-1.4: [Live location $ Geofencing](https://github.com/yassineAbdellatif/Git-happens/issues/5)
-
-### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
-![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
-
-## 1. Testing Scope
+# 6.1 Unit Testing
+## Testing Scope
 
 ### Included
 - Backend unit tests
@@ -32,7 +21,7 @@
 
 ---
 
-## 2. Testing Tools & Setup
+## Testing Tools & Setup
 
 - **Testing framework:** Jest  
 - **Language:** TypeScript  
@@ -53,7 +42,7 @@ npm run maestro:test        # E2E tests (must have emulator running)
 
 ---
 
-## 3. Mocking Strategy
+## Mocking Strategy
 
 - **Axios** is fully mocked using Jest to:
   - Prevent real calls to the Google Maps API
@@ -68,7 +57,7 @@ This strategy isolates application logic from external dependencies and improves
 
 ---
 
-## 4. Unit Tests Description
+## Unit Tests Description
 
 ### 4.1 Map Service – `getDirections`
 
@@ -118,7 +107,7 @@ Frontend utility functions are tested independently of the UI layer.
 
 ---
 
-## 5. Test Results
+## Test Results
 
 - **Unit Tests:** 32 tests passing  
 - **Integration Tests:** 15 tests passing  
@@ -128,7 +117,7 @@ Frontend utility functions are tested independently of the UI layer.
 
 ---
 
-## 6. Limitations & Future Work
+## Limitations & Future Work
 
 - Add unit tests for React Native UI components
 - Introduce visual regression testing for map rendering
@@ -136,9 +125,8 @@ Frontend utility functions are tested independently of the UI layer.
 - Improve testID support by migrating from Expo Go to a development client
 - Enforce coverage thresholds in the CI/CD pipeline
 
-## 7. Expanded results
-
-### Unit Testing Coverage
+# 6.2 Test Code Coverage
+## Unit Testing Coverage
 
 | File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
 |--------------------------|---------|----------|---------|---------|------------------|
@@ -157,7 +145,7 @@ Frontend utility functions are tested independently of the UI layer.
 | ├─ geofencing.ts         | 100     | 100      | 100     | 100     |                  |
 | └─ polylineDecoder.ts    | 100     | 100      | 100     | 100     |                  |
 
-### Integration Testing Coverage
+## Integration Testing Coverage
 
 | File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
 |-------------------|---------|----------|---------|---------|------------------|
@@ -171,3 +159,36 @@ Frontend utility functions are tested independently of the UI layer.
 | services           | 40      | 0        | 0       | 37.5    |                  |
 | └─ mapService.ts   | 40      | 0        | 0       | 37.5    | 7-14             |
 
+# 6.3 Acceptance Testing
+## Sprint 2 AT issues
+https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%3A%22acceptance+test%22+is%3Aopen+iteration%3A%22Sprint+2%22
+
+# 6.4 System/E2E Tests
+### US-1.1: [Dual Campus Map Visualization](https://github.com/yassineAbdellatif/Git-happens/issues/2)
+
+### US-1.2: [Campus Building Overlays](https://github.com/yassineAbdellatif/Git-happens/issues/3)
+
+### US-1.3: [Campus Toggle Switch](https://github.com/yassineAbdellatif/Git-happens/issues/4)
+![campus_toggle](https://github.com/user-attachments/assets/2478fb63-95cb-4542-8c23-4aa79343ae78)
+
+### US-1.4: [Live location $ Geofencing](https://github.com/yassineAbdellatif/Git-happens/issues/5)
+
+### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
+![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
+
+# 6.5 Usability Testing
+## 6.5.1 Metrics
+List the metrics that you will use along with a description/definition.
+## 6.5.2 Tools
+Discuss the research you did on tools and justify the selection of the tool(s) you will use.
+## 6.5.3 User group characteristics/Load characteristics
+For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user
+group. If the test users are not the actual end-users, show that the characteristics of the test users are
+similar to those of the intended end-users.
+## 6.5.4 Test results
+Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-
+clicks, engagement time, time to complete a task, user errors).
+In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
+6.5.5 Analysis and actions
+Analyze the reports and explain the actions you will take for UI improvements.
+In Release #3, include pull requests implementing the actions for UI improvements.
