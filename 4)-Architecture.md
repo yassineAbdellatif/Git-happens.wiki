@@ -1,8 +1,12 @@
 # 4.1 Overview of the Architecture
-The Campus Navigation System follows a layered architecture composed of three main layers: the presentation layer, the business logic layer, and the data/integration layer. This structure separates user interaction, navigation decision-making, and data access responsibilities, improving maintainability and extensibility.  
-The presentation layer contains the mobile user interface, which allows users to view maps, request routes, and manage accessibility preferences. The interface does not perform navigation computations and instead forwards requests to the underlying logic layer.  
-The business logic layer implements the core functionality of the system. It generates routes by combining user location, accessibility constraints, campus spatial information, and available transportation modes. This layer determines how indoor paths, outdoor navigation, and shuttle transportation are merged into a single route. By isolating system rules from the interface and external data sources, routing algorithms can evolve without affecting other parts of the application.  
-The data and integration layer provides persistent storage and external information. Firestore stores campus structures and real-time updates, while external mapping and transit services supply specialized routing and scheduling data. This layer abstracts third-party dependencies from the rest of the system.  
+The Campus Navigation System follows a layered architecture composed of three main layers: the presentation layer, the business logic layer, and the data/integration layer. This structure separates user interaction, navigation decision-making, and data access responsibilities, improving maintainability and extensibility.
+
+The presentation layer contains the mobile user interface, which allows users to view maps, request routes, and manage accessibility preferences. The interface does not perform navigation computations and instead forwards requests to the underlying logic layer.
+
+The business logic layer implements the core functionality of the system. It generates routes by combining user location, accessibility constraints, campus spatial information, and available transportation modes. This layer determines how indoor paths, outdoor navigation, and shuttle transportation are merged into a single route. By isolating system rules from the interface and external data sources, routing algorithms can evolve without affecting other parts of the application.
+
+The data and integration layer provides persistent storage and external information. Firestore stores campus structures and real-time updates, while external mapping and transit services supply specialized routing and scheduling data. This layer abstracts third-party dependencies from the rest of the system.
+
 A layered architecture was chosen because the system integrates multiple independent concerns: user interaction, navigation computation, and real-time external data. Separating these responsibilities reduces coupling and allows new transportation providers or navigation features to be added without modifying the user interface or core logic.
 
 # 4.2 Domain Model
