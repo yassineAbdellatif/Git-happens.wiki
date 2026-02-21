@@ -51,17 +51,17 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
-|US-2.6| Shuttle Service Integration | 24 | Done |
+|US-2.6| Shuttle Service Integration | 11 | Done |
 | US-3.0 | Google Calendar API Setup | 2 | Done |
 | US-3.1 | Google Calendar Auth| 11 | Done |
 | US-3.2 | Calendar Selection| 11 | pushed to next sprint |
 | US-3.3 | Next Class Parser | 18 | pushed to next sprint|
 |UI/Enhancement| Refactoring and bug fix tasks | 21| 3 usp pushed to next Sprint|
-|**Total**|            | 87| ???|
+|**Total**|            | 74| 37|
 
-**Project Velocity after Sprint 3:** ?? (?? of 87 USPs were completed, ?? USPs pushed to the next sprint)
+**Project Velocity after Sprint 3: 37 (37 of 74 USPs were completed, 37 USPs pushed to the next sprint)
 
-<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/580c7492-a8e1-4150-84ec-1b00cec4fac5" />
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/c820455f-898e-4fc1-a5df-1db904906017" />
 
 
 ## Retrospective
