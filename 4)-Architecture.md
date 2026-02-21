@@ -39,6 +39,26 @@ N/A
 > * Mappedin Indoor Maps: possibility to create `indoorMapService.ts` that abstracts Mappedin API calls so there is a seamless swap from outdoor to indoor mapping.
 > * Multi-Provider Support: switch between Google Maps <-> Mappedin without UI knowing.
 
+## Adapter Pattern
+* **What:** Transorming third-party API responses into standardized internal format.
+* **Where:** `processedRoute` object from Google Maps response.
+* **Why:** 
+> *  Different providers (Google Maps, Mappedin) have different features and adapter fills the gaps.
+> * If Google Maps API changes, only the adapter breaks, not the entire app.
+> * Components expect the same properties regardless of the source (`polyline, steps, distance, duration`) which makes up a consistent interface.
+* **Extension:**
+> * With adapter, adding Mappedin only requires creating `indoorMapAdapter.ts` and updating route selection logic to choose adapter based on destination. We won't need component changes.
+
+## Custom Hooks Pattern
+* **What:** creating reusable logic that can utilize built-in hooks.
+* **Where:** `useMapLogic.ts`, which encapsulates all map-related state and logic.
+* **Why:** 
+> *  Reusability: multiple components can use same hook (list view, map view, AR view).
+> * Testability: `useMapLogic` is pure logic that's easy to test.
+> * It's easy to add indoor map logic without touching existing code.
+* **Extension:**
+> * We can add useIndoorMap and useAuth for future implementation without modifying the already existing code for outdoor directions, which follows the open/closed principle.
+
 # 4.7 External Libraries
 
 The selection of external libraries and frameworks was driven by the project’s core requirements: **real-time campus navigation**, **cross-platform accessibility**, and **rapid development within a 2-week sprint cycle**.  
