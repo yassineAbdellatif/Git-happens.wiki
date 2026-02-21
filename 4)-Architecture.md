@@ -26,7 +26,18 @@ N/A
 <img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
 # 4.6 Design Patterns
-will add in sprint 3
+## Service Layer Pattern
+* **What:** Abstraction layer between UI and backend APIs.
+* **Where:** `mapApiService.ts` (frontend) and `mapService.ts` (backend) are our service layers so far.
+* **Why:** 
+> Used for testability, services can be mocked easily.
+> UI components don't know about API details (routes, authentication, response formats), which keeps separation of concerns.
+> Timeouts, retries and error messages are centralized in one place.
+> This patterns allows to change backend endpoints without touching UI code.
+* **Extension:**
+> Google Auth Integration: possibility to add `authService.ts` that handles Google OAuth token refresh and caching so UI never touches auth logic.
+> Mappedin Indoor Maps: possibility to create `indoorMapService.ts` that abstracts Mappedin API calls so there is a seamless swap from outdoor to indoor mapping.
+> Multi-Provider Support: switch between Google Maps <-> Mappedin without UI knowing.
 
 # 4.7 External Libraries
 
