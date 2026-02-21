@@ -61,6 +61,9 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 
 **Project Velocity after Sprint 3:** ?? (?? of 87 USPs were completed, ?? USPs pushed to the next sprint)
 
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/580c7492-a8e1-4150-84ec-1b00cec4fac5" />
+
+
 ## Retrospective
 | Category        | Action Item                                           |
 |-----------------|-------------------------------------------------------|
