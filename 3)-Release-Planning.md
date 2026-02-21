@@ -47,16 +47,16 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 
 # Sprint 3 Summary
 This sprint was dedicated to completing the remaining shuttle service integration from Sprint 2, refactoring the UI implemented so far to better match the mockups, and implementing Epic 3 (Calendar & Schedule Integration). Following the "silo" issues encountered in the previous sprint, our primary focus was on collaborative integration and UI consistency.
-We successfully implemented the shuttle feature and schedule data. To avoid the divergence from mockups seen in previous sprints, we spent most of this one refactoring the campus guide app. We also adopted the "Small PR" rule by implementing a new convention for branch creation: creating the branch from the subtask not the user story. This significantly improved our code review quality and allowed us to catch integration bugs before they merged into the release_two branch. However, this sprint, most of us had projects due and midterms so we faced some minor delays in completing Epic 3 features. But overall, the team has improved communication and we are doing better on following the mockups. 
+We successfully implemented the shuttle feature and schedule data. To avoid the divergence from mockups seen in previous sprints, we spent most of this one refactoring the campus guide app. We also adopted the "Small PR" rule by implementing a new convention for branch creation: creating the branch from the subtask not the user story. This significantly improved our code review quality and allowed us to catch integration bugs before they merged into the release_two branch. However, this sprint, most of us had projects due and midterms so we faced some minor delays in completing planned tasks and features. But overall, the team has improved communication and we are doing better on following the mockups. 
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
 |US-2.6| Shuttle Service Integration | 24 | Done |
 | US-3.0 | Google Calendar API Setup | 2 | Done |
 | US-3.1 | Google Calendar Auth| 11 | Done |
-| US-3.2 | Calendar Selection| 11 | In progress |
-| US-3.3 | Next Class Parser | 18 | In progress|
-|UI/Enhancement| Refactoring and bug fix tasks | 21| Done|
+| US-3.2 | Calendar Selection| 11 | pushed to next sprint |
+| US-3.3 | Next Class Parser | 18 | pushed to next sprint|
+|UI/Enhancement| Refactoring and bug fix tasks | 21| 3 usp pushed to next Sprint|
 |**Total**|            | 87| ???|
 
 **Project Velocity after Sprint 3:** ?? (?? of 87 USPs were completed, ?? USPs pushed to the next sprint)
