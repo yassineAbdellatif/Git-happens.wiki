@@ -67,7 +67,8 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 ## Retrospective
 | Category        | Action Item                                           |
 |-----------------|-------------------------------------------------------|
-| Keep Doing      | Continuing to give everyone a specific date to finish their work so we don't have a rush at the end of the sprint, small PRs (<300 lines) for faster reviews, mid-sprint UI syncs to ensure code matches mockups, using the GitHub Project Board to track "In Progress" blockers in real-time.|
+| Keep Doing      | * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
+* GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.|
 | Start Doing     | Briefly showing our screens during weekly meetings before merging to make sure they actually match the mockups. |
 | Stop Doing      | No more working on major features for days without pushing any code or updating the group on Discord, not giving any updates concerning your task progression, waiting until the deadline to work on your tasks, not reviewing PRs assigned to you|
 | Do More Of      | Breaking down big features into smaller chunks (under 300 lines) so the rest of the team can actually understand what was changed, tagging specific team members in GitHub comments for urgent blockers.|
