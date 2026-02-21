@@ -30,14 +30,14 @@ N/A
 * **What:** Abstraction layer between UI and backend APIs.
 * **Where:** `mapApiService.ts` (frontend) and `mapService.ts` (backend) are our service layers so far.
 * **Why:** 
-> Used for testability, services can be mocked easily.
-> UI components don't know about API details (routes, authentication, response formats), which keeps separation of concerns.
-> Timeouts, retries and error messages are centralized in one place.
-> This patterns allows to change backend endpoints without touching UI code.
+> *  Used for testability, services can be mocked easily.
+> * UI components don't know about API details (routes, authentication, response formats), which keeps separation of concerns.
+> * Timeouts, retries and error messages are centralized in one place.
+> * This patterns allows to change backend endpoints without touching UI code.
 * **Extension:**
-> Google Auth Integration: possibility to add `authService.ts` that handles Google OAuth token refresh and caching so UI never touches auth logic.
-> Mappedin Indoor Maps: possibility to create `indoorMapService.ts` that abstracts Mappedin API calls so there is a seamless swap from outdoor to indoor mapping.
-> Multi-Provider Support: switch between Google Maps <-> Mappedin without UI knowing.
+> * Google Auth Integration: possibility to add `authService.ts` that handles Google OAuth token refresh and caching so UI never touches auth logic.
+> * Mappedin Indoor Maps: possibility to create `indoorMapService.ts` that abstracts Mappedin API calls so there is a seamless swap from outdoor to indoor mapping.
+> * Multi-Provider Support: switch between Google Maps <-> Mappedin without UI knowing.
 
 # 4.7 External Libraries
 
