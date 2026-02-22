@@ -5,13 +5,11 @@ no major functional features were implemented during this sprint, and feature de
 Overall, this sprint helped the team better understand the project requirements and set up the necessary infrastructure for efficient development in upcoming sprints. 
 
 ## Retrospective
-| Category        | Action Item                                           |
-|-----------------|-------------------------------------------------------|
-| Keep Doing      | Weekly meetings (Monday, Thursday)|
-| Start Doing     | More detailed task descriptions, More efficient weekly meetings|
-| Stop Doing      | N/A|
-| Do More Of      | Better communication between team members, Being more active on the group server and in the tasks|
-| Do Less Of      | N/A|
+**Keep Doing:** Weekly meetings (Monday, Thursday).
+**Start Doing:** More detailed task descriptions, More efficient weekly meetings.
+**Stop Doing:** N/A
+**Do More Of:** Better communication between team members, Being more active on the group server and in the tasks.
+**Do Less Of:** N/A
 
 
 # Sprint 2 Summary
@@ -37,13 +35,11 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/91f73a1f-a883-40ec-969c-01a706de411d" />
 
 ## Retrospective
-| Category        | Action Item                                           |
-|-----------------|-------------------------------------------------------|
-| Keep Doing      | PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings      |
-| Start Doing     | Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones (~300 lines) so it's easier to review |
-| Stop Doing      | Working on the project before task assignment, Working in silos for too long without syncing with the team|
-| Do More Of      | Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github   |
-| Do Less Of      | Long meetings without clear outcomes     |
+**Keep Doing:** PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings.
+**Start Doing:** Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones (~300 lines) so it's easier to review.
+**Stop Doing:** Working on the project before task assignment, Working in silos for too long without syncing with the team.
+**Do More Of:** Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github.
+**Do Less Of:** Long meetings without clear outcomes.
 
 # Sprint 3 Summary
 This sprint was dedicated to completing the remaining shuttle service integration from Sprint 2, refactoring the UI implemented so far to better match the mockups, and implementing Epic 3 (Calendar & Schedule Integration). Following the "silo" issues encountered in the previous sprint, our primary focus was on collaborative integration and UI consistency.
@@ -65,12 +61,18 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 
 
 ## Retrospective
-| Category        | Action Item                                           |
-|-----------------|-------------------------------------------------------|
-| Keep Doing      | * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
-* GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.|
-| Start Doing     | Briefly showing our screens during weekly meetings before merging to make sure they actually match the mockups. |
-| Stop Doing      | No more working on major features for days without pushing any code or updating the group on Discord, not giving any updates concerning your task progression, waiting until the deadline to work on your tasks, not reviewing PRs assigned to you|
-| Do More Of      | Breaking down big features into smaller chunks (under 300 lines) so the rest of the team can actually understand what was changed, tagging specific team members in GitHub comments for urgent blockers.|
-| Do Less Of      | Big merges at the very end of the sprint that lead to merge conflicts and UI bugs.|
-
+**Keep Doing:** 
+> * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
+> * GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.
+> * Small PRs (<300 lines): Huge PRs are difficult to review and are where bugs usually hide. Smaller, frequent PRs make it easier for the team to provide meaningful feedback.
+**Start Doing:** 
+> * 3-Day "Code Freeze" Grace Period: To address the issue of missed internal deadlines, we are implementing a "3-day grace period" before the sprint ends. All feature code must be pushed by this date. The final 3 days are strictly reserved for PR reviews, fixing UI bugs, and documentation.
+> * Pre-Merge UI Verification Demos: To prevent a repeat of Sprint 1 (where an entire EPIC was implemented without mockup alignment), assigned devs must now demo their screens during the weekly meeting or post a screenshot in the PR description before their PR can be merged.
+**Stop Doing:**
+> * "Siloed" Development: We are stopping the practice of working on major features for days without pushing code. Even if a feature isn't finished, code should be pushed to a branch or "Draft PR" so the team can see the logic and ensure it aligns with the architectural standards.
+> * Skipping Peer Reviews: We must stop merging code without at least two team members reviewing it. This will prevent "big pushes" of code from entering the main branch without being scrutinized for potential refactoring needs.
+**Do More Of:**
+> * Collaborative Status Updates: We want to move away from "one-way" meetings. During the weekly PPT, task owners should briefly explain their progress or blockers themselves. This increases accountability and ensures everyone is "mentally present" rather than just listening.
+**Do Less Of:**
+> * Task Carry-Over: We need to reduce the number of tasks being pushed to the next sprint. By setting more realistic sub-deadlines and using the grace period, we aim to finish 100% of our committed tasks within the sprint window.
+> * Last-Minute Merges: We will reduce the volume of PRs created in the final 24 hours of a sprint.
