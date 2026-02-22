@@ -31,6 +31,8 @@ N/A
 * **Where:** `mapService.ts`, `mapController.ts`, `mapRoutes.ts`.
 * **Why:** 
 > * Separation of concerns makes testing and expansion much easier
+> * Testing can be done independently on `mapService.getDirections()`
+* **Extension:**
 > * Making modifications is much easier as well. If we need to switch from Google Maps to Mapbox, all we need to modify is `mapService.ts`
 
 ## Service Layer Pattern
