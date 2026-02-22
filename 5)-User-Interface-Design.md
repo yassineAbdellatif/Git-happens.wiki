@@ -202,3 +202,6 @@ To ensure our campus guide is inclusive to all users, the following features wil
 
 <div><img width="817" height="865" alt="US4.3" src="https://github.com/user-attachments/assets/d3a1642d-0e91-4265-8d06-0f40e87bb765" /></div>
 
+<div><img width="968" height="798" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/ca739cc2-2cbb-4630-80dd-84da807a8e23" /></div>
+
+<div><img width="851" height="821" alt="US4.4" src="https://github.com/user-attachments/assets/8ec56404-1529-4953-9786-dfd7cd328083" /></div>
