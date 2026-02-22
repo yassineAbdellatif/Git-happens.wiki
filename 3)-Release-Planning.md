@@ -63,16 +63,16 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 ## Retrospective
 > * **Keep Doing:** 
 >> * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
-> * GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.
-> * Small PRs (<300 lines): Huge PRs are difficult to review and are where bugs usually hide. Smaller, frequent PRs make it easier for the team to provide meaningful feedback.
-**Start Doing:** 
-> * 3-Day "Code Freeze" Grace Period: To address the issue of missed internal deadlines, we are implementing a "3-day grace period" before the sprint ends. All feature code must be pushed by this date. The final 3 days are strictly reserved for PR reviews, fixing UI bugs, and documentation.
-> * Pre-Merge UI Verification Demos: To prevent a repeat of Sprint 1 (where an entire EPIC was implemented without mockup alignment), assigned devs must now demo their screens during the weekly meeting or post a screenshot in the PR description before their PR can be merged.
-**Stop Doing:**
-> * "Siloed" Development: We are stopping the practice of working on major features for days without pushing code. Even if a feature isn't finished, code should be pushed to a branch or "Draft PR" so the team can see the logic and ensure it aligns with the architectural standards.
-> * Skipping Peer Reviews: We must stop merging code without at least two team members reviewing it. This will prevent "big pushes" of code from entering the main branch without being scrutinized for potential refactoring needs.
-**Do More Of:**
-> * Collaborative Status Updates: We want to move away from "one-way" meetings. During the weekly PPT, task owners should briefly explain their progress or blockers themselves. This increases accountability and ensures everyone is "mentally present" rather than just listening.
-**Do Less Of:**
-> * Task Carry-Over: We need to reduce the number of tasks being pushed to the next sprint. By setting more realistic sub-deadlines and using the grace period, we aim to finish 100% of our committed tasks within the sprint window.
-> * Last-Minute Merges: We will reduce the volume of PRs created in the final 24 hours of a sprint.
+>> * GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.
+>> * Small PRs (<300 lines): Huge PRs are difficult to review and are where bugs usually hide. Smaller, frequent PRs make it easier for the team to provide meaningful feedback.
+> * **Start Doing:** 
+>> * 3-Day "Code Freeze" Grace Period: To address the issue of missed internal deadlines, we are implementing a "3-day grace period" before the sprint ends. All feature code must be pushed by this date. The final 3 days are strictly reserved for PR reviews, fixing UI bugs, and documentation.
+>> * Pre-Merge UI Verification Demos: To prevent a repeat of Sprint 1 (where an entire EPIC was implemented without mockup alignment), assigned devs must now demo their screens during the weekly meeting or post a screenshot in the PR description before their PR can be merged.
+> * **Stop Doing:**
+>> * "Siloed" Development: We are stopping the practice of working on major features for days without pushing code. Even if a feature isn't finished, code should be pushed to a branch or "Draft PR" so the team can see the logic and ensure it aligns with the architectural standards.
+>> * Skipping Peer Reviews: We must stop merging code without at least two team members reviewing it. This will prevent "big pushes" of code from entering the main branch without being scrutinized for potential refactoring needs.
+> * **Do More Of:**
+>> * Collaborative Status Updates: We want to move away from "one-way" meetings. During the weekly PPT, task owners should briefly explain their progress or blockers themselves. This increases accountability and ensures everyone is "mentally present" rather than just listening.
+> * **Do Less Of:**
+>> * Task Carry-Over: We need to reduce the number of tasks being pushed to the next sprint. By setting more realistic sub-deadlines and using the grace period, we aim to finish 100% of our committed tasks within the sprint window.
+>> * Last-Minute Merges: We will reduce the volume of PRs created in the final 24 hours of a sprint.
