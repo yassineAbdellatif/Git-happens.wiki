@@ -26,6 +26,13 @@ N/A
 <img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
 # 4.6 Design Patterns
+## MVC Pattern
+* **What:** We have model, view, and controller classes
+* **Where:** `mapService.ts`, `mapController.ts`, `mapRoutes.ts`.
+* **Why:** 
+> * Separation of concerns makes testing and expansion much easier
+> * Making modifications is much easier as well. If we need to switch from Google Maps to Mapbox, all we need to modify is `mapService.ts`
+
 ## Service Layer Pattern
 * **What:** Abstraction layer between UI and backend APIs.
 * **Where:** `mapApiService.ts` (frontend) and `mapService.ts` (backend) are our service layers so far.
