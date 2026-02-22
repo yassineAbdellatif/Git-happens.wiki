@@ -5,11 +5,11 @@ no major functional features were implemented during this sprint, and feature de
 Overall, this sprint helped the team better understand the project requirements and set up the necessary infrastructure for efficient development in upcoming sprints. 
 
 ## Retrospective
-**Keep Doing:** Weekly meetings (Monday, Thursday).
-**Start Doing:** More detailed task descriptions, More efficient weekly meetings.
-**Stop Doing:** N/A
-**Do More Of:** Better communication between team members, Being more active on the group server and in the tasks.
-**Do Less Of:** N/A
+> * **Keep Doing:** Weekly meetings (Monday, Thursday).
+> * **Start Doing:** More detailed task descriptions, More efficient weekly meetings.
+> * **Stop Doing:** N/A
+> * **Do More Of:** Better communication between team members, Being more active on the group server and in the tasks.
+> * **Do Less Of:** N/A
 
 
 # Sprint 2 Summary
@@ -35,11 +35,11 @@ This sprint focused on implementing epics 1 and 2. While progress was made on co
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/91f73a1f-a883-40ec-969c-01a706de411d" />
 
 ## Retrospective
-**Keep Doing:** PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings.
-**Start Doing:** Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones (~300 lines) so it's easier to review.
-**Stop Doing:** Working on the project before task assignment, Working in silos for too long without syncing with the team.
-**Do More Of:** Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github.
-**Do Less Of:** Long meetings without clear outcomes.
+> * **Keep Doing:** PPT presentations for weekly meetings, Directly assigning work to team members, Setting deadlines for tasks, Participation and engagement during meetings.
+> * **Start Doing:** Starting tasks earlier, Going through UI prototypes during weekly meetings, Equal division of the work by USP among team members, Split PRs into smaller ones (~300 lines) so it's easier to review.
+> * **Stop Doing:** Working on the project before task assignment, Working in silos for too long without syncing with the team.
+> * **Do More Of:** Better communication concerning tasks progression, Following naming conventions for branches, Following the Github project board and tracking progress for issues, Testing features incrementally, Adding reviews and comments in the PR discussion on Github.
+> * **Do Less Of:** Long meetings without clear outcomes.
 
 # Sprint 3 Summary
 This sprint was dedicated to completing the remaining shuttle service integration from Sprint 2, refactoring the UI implemented so far to better match the mockups, and implementing Epic 3 (Calendar & Schedule Integration). Following the "silo" issues encountered in the previous sprint, our primary focus was on collaborative integration and UI consistency.
