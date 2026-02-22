@@ -61,8 +61,8 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 
 
 ## Retrospective
-**Keep Doing:** 
-> * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
+> * **Keep Doing:** 
+>> * Project Lead Slide Decks (PPT): Using visual presentations during weekly meetings has significantly improved engagement. It provides a clear source of truth for the status of the project and ensures everyone is on the same page regarding the remaining tasks for the sprint.
 > * GitHub Project Board Tracking: Continuing to use "In Progress" and "Blocker" labels. This is essential for a team of our size to visualize bottlenecks without needing to ping individuals constantly on Discord.
 > * Small PRs (<300 lines): Huge PRs are difficult to review and are where bugs usually hide. Smaller, frequent PRs make it easier for the team to provide meaningful feedback.
 **Start Doing:** 
