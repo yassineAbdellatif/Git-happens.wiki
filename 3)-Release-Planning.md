@@ -86,8 +86,8 @@ Due to a decrease in adherence to the "Small PR" and "Subtask Branching" convent
 | US-3.2 | Calendar Selection| 11 | Done |
 | US-3.3 | Next Class Parser | 18 | Done|
 | US-4.1 | Indoor floor plans | 27 | 10 usp pushed to next sprint|
-|| Menu integration | 3| pushed to next Sprint|
-|| Bug fix for shuttle integration | 1| Done|
+|UI| Menu integration | 3| pushed to next Sprint|
+|Bug Fix| Bug fix for shuttle integration | 1| Done|
 |**Total**|            | 60| 47|
 
 **Project Velocity after Sprint 4: 47 (47 of 60 USPs were completed, 13 USPs pushed to the next sprint)
