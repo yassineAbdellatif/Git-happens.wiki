@@ -76,3 +76,40 @@ We successfully implemented the shuttle feature and schedule data. To avoid the 
 > * **Do Less Of:**
 >> * Task Carry-Over: We need to reduce the number of tasks being pushed to the next sprint. By setting more realistic sub-deadlines and using the grace period, we aim to finish 100% of our committed tasks within the sprint window.
 >> * Last-Minute Merges: We will reduce the volume of PRs created in the final 24 hours of a sprint.
+
+# Sprint 4 Summary
+This sprint was intended to finalize Epic 3 (Calendar & Schedule Integration) and begin Epic 4 (Campus Navigation & POIs). While we successfully closed out the Google Calendar integration and parsing logic, we encountered significant friction in our development workflow.
+Due to a decrease in adherence to the "Small PR" and "Subtask Branching" conventions established in Sprint 3, several PRs exceeded the 300-line threshold, leading to slower review cycles and integration challenges. Additionally, while US-3.1, 3.2, and 3.3 are complete, a lack of synchronized communication resulted in US-4.1 (Campus POI) being only partially implemented. The remaining features for Epic 4 have been moved to the next sprint to ensure smoother and non rushed integration.
+
+| Story ID | Description | Planned USP | Status |
+|:---------|-------------|-------------|--------|
+| US-3.2 | Calendar Selection| 11 | Done |
+| US-3.3 | Next Class Parser | 18 | Done|
+| US-4.1 | Indoor floor plans | 35 | 18 usp pushed to next sprint|
+|Menu integration | 3| pushed to next Sprint|
+|**Total**|            | 67| 46|
+
+**Project Velocity after Sprint 4: 46 (46 of 67 USPs were completed, 21 USPs pushed to the next sprint)
+
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/6eb929ad-26be-4da8-af71-b9252b313de7" />
+
+
+## Retrospective
+> * **Keep Doing:** 
+>> * Visual Slide Decks: Even with fluctuating attendance, the PPTs remains our "Single Source of Truth" for those who need to catch up on sprint goals.
+>> * Automated Labels: GitHub Project Board labels ("Blocker", "In Progress") continue to be the most reliable way to track task status.
+>> * Automated PR templates for more details.
+> * **Start Doing:** 
+>> * Strict Convention Enforcement: We will re-implement the rule that PRs need to follow the one branch per subtask convention.
+>> * Mandatory Design Pattern Documentation: To improve code maintainability, developers must explicitly mention the design patterns used in the PR description and commit messages.
+>> * Meeting Accountability: If a team member cannot attend the weekly meeting, they must post a status update in the Discord channel prior to the meeting time.
+> * **Stop Doing:**
+>> * Consolidated "Mega-PRs": We must stop merging code that combines multiple features into one branch. This bypasses our "Small PR" rule and makes it hard to isolate bugs.
+>> * Last-Minute Development: Starting tasks within 48 hours of the sprint deadline is causing a bottleneck in the review process and preventing us from reaching 100% velocity.
+> * **Do More Of:**
+>> * Proactive Communication: We need to increase responsiveness on Discord. Waiting 2+ hours for a reply on a blocking issue is stalling the project's progress.
+>> * Peer-Review Diligence: Taking the time to actually test the code in the PR rather than just "looks good to me" to ensure the logic is sound.
+> * **Do Less Of:**
+>> * Convention Drift: We need to stop straying from the architectural standards we agreed upon in Sprint 3.
+>> * Unplanned Task Pushing: We must reduce the habit of pushing core features to the next sprint by starting work earlier in the cycle.
+
