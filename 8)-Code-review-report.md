@@ -1,16 +1,16 @@
 # Release 1 Top PRs
-* [PR 1](https://github.com/yassineAbdellatif/Git-happens/pull/123)
-* [PR 2](https://github.com/yassineAbdellatif/Git-happens/pull/138)
-* [PR 3](https://github.com/yassineAbdellatif/Git-happens/pull/128)
-* [PR 4](https://github.com/yassineAbdellatif/Git-happens/pull/126)
-* [PR 5](https://github.com/yassineAbdellatif/Git-happens/pull/94)
+* [Release 1 final fixes](https://github.com/yassineAbdellatif/Git-happens/pull/123)
+* [CI pipeline fix](https://github.com/yassineAbdellatif/Git-happens/pull/138)
+* [Building unselection fix](https://github.com/yassineAbdellatif/Git-happens/pull/128)
+* [Building indicator feature](https://github.com/yassineAbdellatif/Git-happens/pull/126)
+* [Step by step instructions feature](https://github.com/yassineAbdellatif/Git-happens/pull/94)
 
 # Release 2 Top PRs
-* [PR 1](https://github.com/yassineAbdellatif/Git-happens/pull/155)
-* [PR 2](https://github.com/yassineAbdellatif/Git-happens/pull/139)
-* [PR 3](https://github.com/yassineAbdellatif/Git-happens/pull/170)
-* [PR 4](https://github.com/yassineAbdellatif/Git-happens/pull/198)
-* [PR 5](https://github.com/yassineAbdellatif/Git-happens/pull/169)
+* [Routing logic modification](https://github.com/yassineAbdellatif/Git-happens/pull/155)
+* [Shuttle logic implementation](https://github.com/yassineAbdellatif/Git-happens/pull/139)
+* [Calendar selection implementation](https://github.com/yassineAbdellatif/Git-happens/pull/170)
+* [US 4.1 setup implementation](https://github.com/yassineAbdellatif/Git-happens/pull/198)
+* [Next class parser implementation](https://github.com/yassineAbdellatif/Git-happens/pull/169)
 
 # Release 3 Top PRs
 
