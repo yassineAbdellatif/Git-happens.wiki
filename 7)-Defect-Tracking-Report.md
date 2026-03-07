@@ -4,3 +4,13 @@ issues?q=label%3Abug+is%3Aclosed+milestone%3A"Sprint+3"
 where label indicates the label you use for bug-related issues (typically bug)
 is indicates the status of the bug (open or closed)
 milestone indicates the Sprint
+
+# Release 1
+No bug reports created in Release 1.
+
+# Release 2
+https://github.com/yassineAbdellatif/Git-happens/issues/134
+https://github.com/yassineAbdellatif/Git-happens/issues/187
+https://github.com/yassineAbdellatif/Git-happens/issues/147
+
+# Release 3
