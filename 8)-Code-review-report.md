@@ -6,18 +6,14 @@
 * [PR 5](https://github.com/yassineAbdellatif/Git-happens/pull/94)
 
 # Release 2 Top PRs
-* [PR 1](url)
-* [PR 2](url)
-* [PR 3](url)
-* [PR 4](url)
-* [PR 5](url)
+* [PR 1](https://github.com/yassineAbdellatif/Git-happens/pull/155)
+* [PR 2](https://github.com/yassineAbdellatif/Git-happens/pull/139)
+* [PR 3](https://github.com/yassineAbdellatif/Git-happens/pull/170)
+* [PR 4](https://github.com/yassineAbdellatif/Git-happens/pull/198)
+* [PR 5](https://github.com/yassineAbdellatif/Git-happens/pull/169)
 
 # Release 3 Top PRs
-* [PR 1](url)
-* [PR 2](url)
-* [PR 3](url)
-* [PR 4](url)
-* [PR 5](url)
+
 
 For each release, include the links to your top-5 pull requests with the most extensive and in-depth
 code reviews. Such pull requests should include discussions about code quality issues (potential bugs,
