@@ -196,12 +196,12 @@ To ensure our campus guide is inclusive to all users, the following features wil
 
 <div><img width="377" height="534" alt="US3.3, 3.4" src="https://github.com/user-attachments/assets/1ea3a792-7e55-4266-9739-f503517406bc" /></div>
 
-<div><img width="995" height="754" alt="US4.1" src="https://github.com/user-attachments/assets/8172e2a7-fb86-405e-bf99-b7b2f1aa08a2" /></div>
+<div><img width="515" height="534" alt="US4.1" src="https://github.com/user-attachments/assets/8172e2a7-fb86-405e-bf99-b7b2f1aa08a2" /></div>
 
-<div><img width="711" height="787" alt="US4.2, 4.5" src="https://github.com/user-attachments/assets/4fba2a28-c4cb-4119-94b9-1f703174ffb6" /></div>
+<div><img width="515" height="534" alt="US4.2, 4.5" src="https://github.com/user-attachments/assets/4fba2a28-c4cb-4119-94b9-1f703174ffb6" /></div>
 
-<div><img width="731" height="773" alt="US4.3, 4.5" src="https://github.com/user-attachments/assets/0af0b564-9d2e-4653-a2d8-f91cdb70abab" /></div>
+<div><img width="515" height="534" alt="US4.3, 4.5" src="https://github.com/user-attachments/assets/0af0b564-9d2e-4653-a2d8-f91cdb70abab" /></div>
 
-<div><img width="968" height="798" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/ca739cc2-2cbb-4630-80dd-84da807a8e23" /></div>
+<div><img width="515" height="534" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/ca739cc2-2cbb-4630-80dd-84da807a8e23" /></div>
 
-<div><img width="851" height="821" alt="US4.4" src="https://github.com/user-attachments/assets/8ec56404-1529-4953-9786-dfd7cd328083" /></div>
+<div><img width="515" height="534" alt="US4.4" src="https://github.com/user-attachments/assets/8ec56404-1529-4953-9786-dfd7cd328083" /></div>
