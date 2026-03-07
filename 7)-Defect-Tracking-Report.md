@@ -9,7 +9,7 @@ milestone indicates the Sprint
 No bug reports created in Release 1.
 
 # Release 2
-https://github.com/yassineAbdellatif/Git-happens/issues/134
+https://github.com/yassineAbdellatif/Git-happens/issues?q=label%3Abug+is%3Aclosed+iteration%3A"Sprint+3"
 https://github.com/yassineAbdellatif/Git-happens/issues/187
 https://github.com/yassineAbdellatif/Git-happens/issues/147
 
