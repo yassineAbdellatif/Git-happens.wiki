@@ -1,18 +1,18 @@
-# Release 1 PRs
+# Release 1 Top PRs
 * [PR 1](https://github.com/yassineAbdellatif/Git-happens/pull/123)
 * [PR 2](https://github.com/yassineAbdellatif/Git-happens/pull/138)
 * [PR 3](https://github.com/yassineAbdellatif/Git-happens/pull/128)
 * [PR 4](https://github.com/yassineAbdellatif/Git-happens/pull/126)
 * [PR 5](https://github.com/yassineAbdellatif/Git-happens/pull/94)
 
-# Release 2 PRs
+# Release 2 Top PRs
 * [PR 1](url)
 * [PR 2](url)
 * [PR 3](url)
 * [PR 4](url)
 * [PR 5](url)
 
-# Release 3 PRs
+# Release 3 Top PRs
 * [PR 1](url)
 * [PR 2](url)
 * [PR 3](url)
