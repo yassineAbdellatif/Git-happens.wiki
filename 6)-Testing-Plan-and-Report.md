@@ -172,9 +172,36 @@ https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%
 ![campus_toggle](https://github.com/user-attachments/assets/2478fb63-95cb-4542-8c23-4aa79343ae78)
 
 ### US-1.4: [Live location $ Geofencing](https://github.com/yassineAbdellatif/Git-happens/issues/5)
+![geofencing](https://github.com/user-attachments/assets/27c078ec-5c79-4c73-b67c-48cf3e81eba3)
 
 ### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
 ![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
+
+### US-3.4: Generate Directions to Next Class  
+### US-3.3: Next Class Parser  
+### US-3.2: Calendar Selection  
+### US-3.1: Google Calendar Auth
+![google calendar](https://github.com/user-attachments/assets/b4cadccf-b7f3-467f-a76e-6258d65af209)
+
+  
+### US-2.6: Shuttle Service Integration  
+### US-2.5: Transport Mode Selector  
+### US-2.4: Inter-Campus Routing  
+### US-2.3: Route Visualization  
+### US-2.2: "Current Location" Quick-Select  
+### US-2.1: Route Input Selection 
+![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2) 
+
+### US-5.2: POI Directions  
+### US-5.1: Nearby POI Search
+
+### US-4.6: Seamless In/Out Routing  
+### US-4.5: Multi-Floor Navigation  
+### US-4.4: Indoor POI Icons  
+### US-4.3: Accessibility Toggle  
+### US-4.2: Indoor Pathfinding  
+### US-4.1: Indoor Floor Plans  
+
 
 # 6.5 Usability Testing
 
