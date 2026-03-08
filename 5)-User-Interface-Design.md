@@ -202,7 +202,7 @@ To ensure our campus guide is inclusive to all users, the following features wil
 
 <div><img width="600" height="550" alt="US4.2, 4.5 destination floor" src="https://github.com/user-attachments/assets/f7ff3f5a-bbb0-42f8-8edd-239284ac4ad5" /></div>
 
-<div><img width="600" height="534" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/ca739cc2-2cbb-4630-80dd-84da807a8e23" /></div>
+<div><img width="1948" height="700" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/8b5cfb0e-35e9-4847-a2f6-c7e99f6c99f4"/></div>
 
 <div><img width="515" height="534" alt="US4.4" src="https://github.com/user-attachments/assets/8ec56404-1529-4953-9786-dfd7cd328083" /></div>
 
