@@ -177,18 +177,133 @@ https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%
 ![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
 
 # 6.5 Usability Testing
+
 ## 6.5.1 Metrics
-List the metrics that you will use along with a description/definition.
+
+The following metrics will be used to evaluate the usability of the application during testing.
+
+**Task Completion Rate (TCR)**  
+Definition: Percentage of tasks successfully completed without assistance.  
+Formula: (Tasks completed / Total tasks) × 100  
+Target: ≥ 80%
+
+**Time on Task (ToT)**  
+Definition: Average time required for a user to complete a task.  
+Target: ≤ 60 seconds for main tasks.
+
+**Error Rate (ER)**  
+Definition: Number of incorrect actions divided by the total number of actions performed during a task.  
+Formula: (Errors / Total actions) × 100  
+Target: ≤ 15%
+
+**System Usability Scale (SUS)**  
+Definition: Standard 10 question usability survey that produces a score from 0 to 100 and measures overall usability perception.  
+Target: ≥ 68 (industry average), goal ≥ 75.
+
+**Navigation Depth**  
+Definition: Average number of taps required to complete a task within the application.  
+Target: ≤ 3 taps.
+
+**User Satisfaction Rating**  
+Definition: Post task rating on a scale from 1 to 5 where 1 represents very difficult and 5 represents very easy.  
+Target: ≥ 4.0 average.
+
+---
+
 ## 6.5.2 Tools
-Discuss the research you did on tools and justify the selection of the tool(s) you will use.
+
+Several usability testing tools were researched before selecting the final approach. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior. These tools can generate insights such as mis-clicks, heatmaps, task completion time, and user engagement metrics.
+
+However, many of these tools require paid subscriptions or complex setup processes that are not suitable for a small academic project.
+
+### Selected Tools
+
+**Android Screen Recorder**  
+The built-in Android screen recorder will be used to capture user interactions during testing sessions. Recording the screen allows the team to review how participants navigate the application, identify usability issues, and analyze task completion behavior.
+
+**Google Forms**  
+Google Forms will be used to collect feedback from participants after completing the testing session. The form will include the System Usability Scale (SUS) questionnaire as well as additional questions about the overall user experience.
+
+**Google Sheets**  
+Google Sheets will be used to store and analyze the collected data. Metrics such as task completion rate, time on task, and survey responses will be recorded and summarized for analysis.
+
+### Justification
+
+Since this is a student project with a limited number of participants, a manual usability testing approach is sufficient. This method allows the team to observe user interactions directly while collecting both quantitative metrics and qualitative feedback without additional cost.
+
+---
+
 ## 6.5.3 User group characteristics/Load characteristics
-For usability testing, present the characteristics (gender, age, technical expertise, etc.) of the test user
-group. If the test users are not the actual end-users, show that the characteristics of the test users are
-similar to those of the intended end-users.
+
+The usability testing will involve participants who closely represent the intended users of the application.
+
+### Target Users
+
+The application is designed for Concordia University students who need to navigate campus buildings and transportation services.
+
+Typical characteristics of the target users include:
+
+- Age range between 18 and 35  
+- Smartphone users  
+- Students from both SGW and Loyola campuses  
+- Individuals with different levels of technical experience
+
+### Planned Test Group
+
+The usability test is expected to include approximately 5 to 8 participants.
+
+Participants will ideally include:
+
+- Undergraduate and graduate students  
+- Students from different academic programs such as Engineering, Business, Arts, and Computer Science  
+- Individuals with varying levels of technical expertise (high, medium, and low)  
+- Both new and experienced Concordia students
+
+### Justification
+
+These participants represent the primary audience of the application. Since Concordia students are the intended users, selecting participants from this group ensures that the testing environment reflects realistic usage scenarios.
+
+---
+
 ## 6.5.4 Test results
-Depending on the tool(s) you selected, there are different kinds of generated reports (hot spots, mis-
-clicks, engagement time, time to complete a task, user errors).
-In Release #3 you will add the reports after your UI improvements and compare with the previous ones.
-6.5.5 Analysis and actions
-Analyze the reports and explain the actions you will take for UI improvements.
+
+The usability testing sessions will be conducted during the next development phase. Participants will be asked to complete a set of predefined tasks using the application while their interactions are recorded.
+
+The following tasks will be used during testing:
+
+1. Find walking directions between two campus buildings  
+2. Check the departure time of the Concordia shuttle  
+3. Search for a specific building  
+4. Switch between SGW and Loyola campuses  
+5. Get transit directions to a campus location
+
+During these tasks, the following metrics will be collected:
+
+- Task completion success
+- Time required to complete each task
+- Navigation depth
+- User errors or incorrect actions
+- User satisfaction ratings
+
+Screen recordings will allow the team to observe navigation patterns and identify usability issues such as confusion, mis-clicks, or inefficient navigation paths.
+
+In **Release #3**, the results of these tests will be included in this section along with generated reports and observations. These results will be compared with the improved version of the interface after UI changes have been implemented.
+
+---
+
+## 6.5.5 Analysis and actions
+
+After completing the usability testing sessions, the collected data and recordings will be analyzed to identify usability issues within the application.
+
+The analysis will focus on identifying:
+
+- Tasks that take longer than the expected completion time  
+- High error rates during specific interactions  
+- Navigation paths that require too many steps  
+- Features that users find difficult to locate or understand
+
+Based on this analysis, several UI improvements may be implemented. These improvements could include simplifying navigation, improving visual indicators for important features, adding clearer labels to icons, and reducing the number of steps required to complete common tasks.
+
+After implementing these improvements, a second round of usability testing will be conducted in **Release #3**. The new results will be compared with the initial testing data to evaluate whether the usability of the application has improved.
+
 In Release #3, include pull requests implementing the actions for UI improvements.
