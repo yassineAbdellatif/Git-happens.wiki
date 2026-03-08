@@ -1,4 +1,4 @@
-# Refactoring Report
+
 
 | Refactoring Type | What Changed | Why | Commit |
 |---|---|---|---|
