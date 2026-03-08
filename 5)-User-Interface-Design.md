@@ -205,3 +205,11 @@ To ensure our campus guide is inclusive to all users, the following features wil
 <div><img width="515" height="534" alt="Menu page refined mockup" src="https://github.com/user-attachments/assets/ca739cc2-2cbb-4630-80dd-84da807a8e23" /></div>
 
 <div><img width="515" height="534" alt="US4.4" src="https://github.com/user-attachments/assets/8ec56404-1529-4953-9786-dfd7cd328083" /></div>
+
+## To be implemented in Sprints 5, 6
+
+<div><img width="416" height="500" alt="image" src="https://github.com/user-attachments/assets/b0a16af8-a5ba-4947-b79c-59661c657d5c" /></div>
+
+<div><img width="666" height="500" alt="image" src="https://github.com/user-attachments/assets/61eb0928-0f5a-43c8-ad01-acac208e6d71" /></div>
+
+<div><img width="371" height="500" alt="US6.2" src="https://github.com/user-attachments/assets/e71ce166-64f7-49bc-843e-216ddb2e8004" /></div>
