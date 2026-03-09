@@ -25,7 +25,7 @@ N/A
 
 <img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
-# 4.6 Design Patterns
+# 4.6.1 Design Patterns
 ## MVC Pattern
 * **What:** We have model, view, and controller classes
 * **Where:** `mapService.ts`, `mapController.ts`, `mapRoutes.ts`.
@@ -67,6 +67,23 @@ N/A
 > * It's easy to add indoor map logic without touching existing code.
 * **Extension:**
 > * We can add useIndoorMap and useAuth for future implementation without modifying the already existing code for outdoor directions, which follows the open/closed principle.
+
+# 4.6.2 Design Patterns over time in the project
+| Design Pattern | Description (Modification/Addition) | Commit Link |
+|---|---|---|
+| **MVC Pattern** | Enhanced Express backend server initialization with proper routing structure (mapRoutes.ts mounted on /api) and health endpoint, improving separation between routes, controllers, and services | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
+| **MVC Pattern** | Added comprehensive backend route tests (mapRoutes.test.ts) validating Express Router configuration and HTTP method verification, enabling independent testing of controller layer | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Service Layer Pattern** | Implemented `mapApiService.ts` as frontend abstraction layer with centralized axios configuration, timeout handling (10s), and error logging for all backend API communication | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
+| **Service Layer Pattern** | Enhanced service layer with environment-based configuration by removing hardcoded branch names from SonarCloud config, enabling flexible deployment across environments | https://github.com/yassineAbdellatif/Git-happens/commit/7f0bd804ee12868f199b60e0475761a4e2bc8bce |
+| **Service Layer Pattern** | Enabled SonarCloud and Codecov PR comments infrastructure, extending service layer integration capabilities for CI/CD pipeline monitoring | https://github.com/yassineAbdellatif/Git-happens/commit/e2b9d486b41cfe9fff76ecdacea9c0805656b127 |
+| **Service Layer Pattern** | Added comprehensive API service tests (mapApiService.test.ts) with axios mocking, validating error handling, timeout configuration, and request parameter construction | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Adapter Pattern** | Implemented `locationParser.ts` as adapter that transforms raw calendar location strings (from Google Calendar API) into standardized internal `ParsedLocation` format with building ID and room number | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
+| **Adapter Pattern** | Extended adapter pattern with comprehensive location parsing tests (locationParser.test.ts) supporting multiple input formats (building IDs, full names, embedded locations) and transforming them to consistent internal format | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
+| **Custom Hooks Pattern** | Refactored `useMapLogic.ts` hook to encapsulate shuttle routing logic using `buildShuttleRoute()` with strategy-based segment composition (WALKING/SHUTTLE modes) | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Custom Hooks Pattern** | Extended Custom Hooks Pattern with comprehensive shuttle logic tests (shuttleLogic.test.ts) validating reusable hook logic for campus detection, schedule calculations, and next shuttle info retrieval | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Service Layer Pattern + Error Handling** | Enhanced error handling strategy in calendar service using `Promise.allSettled` pattern to gracefully handle rejected calendar fetches with proper error logging instead of failing the entire operation | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Service Layer Pattern + Strategy Pattern** | Refactored NextClassCard component status checking to use `supportedKinds` array strategy instead of multiple !== conditionals, moving status logic into data-driven approach within the service layer abstraction | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Custom Hooks Pattern + Service Layer** | Reorganized component styles into dedicated folder structure (NextClassCard/styles/), improving separation of concerns and allowing styles to be reusable across hook-based components | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
 
 # 4.7 External Libraries
 
