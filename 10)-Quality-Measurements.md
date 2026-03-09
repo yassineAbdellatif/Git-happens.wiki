@@ -23,6 +23,8 @@ https://github.com/yassineAbdellatif/Git-happens/commit/eb11f4d64ce74e4d02f8025a
 <img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/9cdd802a-4b22-4085-8bdd-d90775fe2b44" />
 
 
+
+
 #Release 2 (Sprint 3 & Sprint 4)
 
 Coverage & CI Configuration — Summary of Work Done
