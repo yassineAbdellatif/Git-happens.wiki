@@ -22,6 +22,9 @@ https://github.com/yassineAbdellatif/Git-happens/commit/eb11f4d64ce74e4d02f8025a
 <img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/a9452085-fcaa-46ce-ac00-1db9ab86610c" />
 <img width="950" height="450" alt="image" src="https://github.com/user-attachments/assets/9cdd802a-4b22-4085-8bdd-d90775fe2b44" />
 
+
+#Release 2 (Sprint 3 & Sprint 4)
+
 Coverage & CI Configuration — Summary of Work Done
 1. CI Pipeline Expansion (ci.yml)
 The GitHub Actions CI workflow was significantly enhanced to support broader branch coverage and deeper quality checks:
