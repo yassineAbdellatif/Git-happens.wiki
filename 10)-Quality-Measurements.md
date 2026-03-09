@@ -66,3 +66,6 @@ Coverage now explicitly collects from app/**/*.{ts,tsx,js,jsx}, ensuring all sou
 Excluded from collection: test files, node_modules, dist, build, coverage, and __mocks__ directories.
 This was applied to both the backend unit test config and the integration test config, ensuring consistent coverage collection across all test suites.
 
+<img width="1845" height="858" alt="image" src="https://github.com/user-attachments/assets/e3ed0784-9073-4500-beba-11712b6a2b10" />
+<img width="1637" height="893" alt="image" src="https://github.com/user-attachments/assets/b981d987-7b26-4331-a6f1-db1c370f0bc0" />
+
