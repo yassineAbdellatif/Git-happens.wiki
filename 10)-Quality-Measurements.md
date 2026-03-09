@@ -25,7 +25,7 @@ https://github.com/yassineAbdellatif/Git-happens/commit/eb11f4d64ce74e4d02f8025a
 
 
 
-#Release 2 (Sprint 3 & Sprint 4)
+## Release 2 (Sprint 3 & Sprint 4)
 
 Coverage & CI Configuration — Summary of Work Done
 1. CI Pipeline Expansion (ci.yml)
