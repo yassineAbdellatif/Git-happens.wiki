@@ -45,18 +45,17 @@ N/A
 > * This patterns allows to change backend endpoints without touching UI code.
 * **Extension:**
 > * Google Auth Integration: possibility to add `authService.ts` that handles Google OAuth token refresh and caching so UI never touches auth logic.
-> * Mappedin Indoor Maps: possibility to create `indoorMapService.ts` that abstracts Mappedin API calls so there is a seamless swap from outdoor to indoor mapping.
-> * Multi-Provider Support: switch between Google Maps <-> Mappedin without UI knowing.
+> * Indoor Maps: possibility to create `floorPlanService.ts` to handle registry management and data normalization.
 
 ## Adapter Pattern
 * **What:** Transorming third-party API responses into standardized internal format.
 * **Where:** `processedRoute` object from Google Maps response.
 * **Why:** 
-> *  Different providers (Google Maps, Mappedin) have different features and adapter fills the gaps.
+> *  Different providers have different features and adapter fills the gaps.
 > * If Google Maps API changes, only the adapter breaks, not the entire app.
 > * Components expect the same properties regardless of the source (`polyline, steps, distance, duration`) which makes up a consistent interface.
 * **Extension:**
-> * With adapter, adding Mappedin only requires creating `indoorMapAdapter.ts` and updating route selection logic to choose adapter based on destination. We won't need component changes.
+> * By using this pattern, if we later add indoor-to-outdoor navigation, we can create a HybridRouteAdapter that stitches Google’s outdoor polylines and our local indoor coordinates into a single seamless array for the UI.
 
 ## Custom Hooks Pattern
 * **What:** creating reusable logic that can utilize built-in hooks.
