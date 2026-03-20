@@ -90,7 +90,7 @@ Due to a decrease in adherence to the "Small PR" and "Subtask Branching" convent
 |Bug Fix| Bug fix for shuttle integration | 1| Done|
 |**Total**|            | 60| 47|
 
-**Project Velocity after Sprint 4: 47 (47 of 60 USPs were completed, 13 USPs pushed to the next sprint)
+**Project Velocity after Sprint 4:** 47 (47 of 60 USPs were completed, 13 USPs pushed to the next sprint)
 
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/2f38152f-7980-470d-b1f4-76274f5190c4" />
 
@@ -114,3 +114,36 @@ Due to a decrease in adherence to the "Small PR" and "Subtask Branching" convent
 >> * Convention Drift: We need to stop straying from the architectural standards we agreed upon in Sprint 3.
 >> * Unplanned Task Pushing: We must reduce the habit of pushing core features to the next sprint by starting work earlier in the cycle.
 
+# Sprint 5 Summary
+This sprint focused on the implementation of half of Epic 4 and the initial setup for Epic 5 (Nearby Search). After the "convention drift" experienced in Sprint 4, the team made a concerted effort to return to our core architectural standards.
+We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, which were major technical hurdles. Communication reached an all-time high this sprint; team members were significantly more responsive on Discord and proactive in aligning their work with the mockups. However, the "3-Day Code Freeze" remains a challenge to respect due to the complexity of integrating the new Map API services and unexpected UI bugs. While we achieved a higher volume of completed tasks compared to previous sprints, the accessibility toggle and the full suite of POI directions have been carried over to ensure they are polished rather than rushed.
+
+
+| Story ID | Description | Planned USP | Status |
+|:---------|-------------|-------------|--------|
+| US-4.1 | Indoor Floor Plans| 15 | Done |
+| US-4.2 | Indoor Pathfinding | 11 | Done|
+| US-4.3 | Add the global accessibility preference toggle | 6 | 6 usp pushed to next sprint|
+| US-4.4 | Indoor POI Icons | 13 | 6 usp pushed to next sprint|
+|US-5.1| Nearby POI Search | 11| in progress|
+|US-5.2| POI Directions | 3| in progress|
+|Epic 4 various tasks| setup, refactoring, bug fix, ui | 21| Done|
+|**Total**|            | 80| 21 remaining|
+
+**Project Velocity after Sprint 5:** 59 (59 of 80 USPs were completed, 21 USPs pushed to the next sprint)
+
+## Retrospective
+> * **Keep Doing:** 
+>> * Proactive Discord Syncing: The increased responsiveness has drastically reduced the time tasks spend being blocked.
+>> * Mockup Alignment: Consistently checking the UI against the mockups before pushing has resulted in much higher quality PRs and less visual debt.
+> * **Start Doing:** 
+>> * "Internal Demo" Deadline: Instead of a hard code freeze, we’ll aim to have a "functional demo" ready 2 days before the deadline. It doesn't have to be bug-free, but the core logic should be visible so we can spot integration issues early.
+>> * Mandatory Design Pattern Documentation: To improve code maintainability, developers must explicitly mention the design patterns used in the PR description and commit messages.
+> * **Stop Doing:**
+>> * We need to stop staying silent when we're stuck. If a bug takes more than 2 hours to fix, just ask for help! Maybe someone else has already seen that error.
+> * **Do More Of:**
+>> * Modular Commits: Keeping commits small and specific to a single subtask for easier rollbacks.
+>> * Documentation during Dev: Updating the design pattern + refactoring documentation as logic changes, rather than waiting until the end of the sprint.
+> * **Do Less Of:**
+>> * Ambiguous Status Updates: stop "I'm almost done"—provide specific details on what is left (e.g., "Logic is done, just need to fix the marker styling").
+>> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
