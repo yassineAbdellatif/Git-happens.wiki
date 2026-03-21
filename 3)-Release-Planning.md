@@ -121,6 +121,7 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
+| US-3.4 | Generate Directions to next class| 5 | Done |
 | US-4.1 | Indoor Floor Plans| 15 | Done |
 | US-4.2 | Indoor Pathfinding | 11 | Done|
 | US-4.3 | Add the global accessibility preference toggle | 6 | 6 usp pushed to next sprint|
@@ -128,9 +129,9 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 |US-5.1| Nearby POI Search | 11| in progress|
 |US-5.2| POI Directions | 3| in progress|
 |Epic 4 various tasks| setup, refactoring, bug fix, ui | 21| Done|
-|**Total**|            | 80| 21 remaining|
+|**Total**|            | 85| 21 remaining|
 
-**Project Velocity after Sprint 5:** 59 (59 of 80 USPs were completed, 21 USPs pushed to the next sprint)
+**Project Velocity after Sprint 5:** 64 (64 of 85 USPs were completed, 21 USPs pushed to the next sprint)
 
 ## Retrospective
 > * **Keep Doing:** 
