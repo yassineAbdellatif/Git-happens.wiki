@@ -133,6 +133,9 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 
 **Project Velocity after Sprint 5:** 64 (64 of 85 USPs were completed, 21 USPs pushed to the next sprint)
 
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/800f7284-66a7-4b42-a412-528a6ccb8f4e" />
+
+
 ## Retrospective
 > * **Keep Doing:** 
 >> * Proactive Discord Syncing: The increased responsiveness has drastically reduced the time tasks spend being blocked.
