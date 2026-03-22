@@ -128,12 +128,12 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 | US-4.4 | Indoor POI Icons | 13 | 6 usp pushed to next sprint|
 |US-5.1| Nearby POI Search | 11| in progress|
 |US-5.2| POI Directions | 3| in progress|
-|Epic 4 various tasks| setup, refactoring, bug fix, ui | 21| Done|
-|**Total**|            | 85| 21 remaining|
+|Epic 4 various tasks| setup, refactoring, bug fix, ui | 29| Done|
+|**Total**|            | 93| 21 remaining|
 
-**Project Velocity after Sprint 5:** 64 (64 of 85 USPs were completed, 21 USPs pushed to the next sprint)
+**Project Velocity after Sprint 5:** 72 (72 of 93 USPs were completed, 21 USPs pushed to the next sprint)
 
-<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/800f7284-66a7-4b42-a412-528a6ccb8f4e" />
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/17b3ec34-81b9-4c4c-9ee6-692e8db7f3fa" />
 
 
 ## Retrospective
