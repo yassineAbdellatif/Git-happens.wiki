@@ -239,24 +239,27 @@ Target: ≥ 4.0 average.
 
 ## 6.5.2 Tools
 
-Several usability testing tools were researched before selecting the final approach. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior. These tools can generate insights such as mis-clicks, heatmaps, task completion time, and user engagement metrics.
-
-However, many of these tools require paid subscriptions or complex setup processes that are not suitable for a small academic project.
+Several usability testing tools were researched before selecting the final approach. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior, including mis-clicks, heatmaps, task completion time, and engagement metrics.
 
 ### Selected Tools
 
-**Android Screen Recorder**  
-The built-in Android screen recorder will be used to capture user interactions during testing sessions. Recording the screen allows the team to review how participants navigate the application, identify usability issues, and analyze task completion behavior.
+**Maze**  
+Maze was selected as the primary usability testing tool. It allows the team to create structured usability tests using interactive prototypes and automatically collects quantitative metrics such as task success rate, mis-clicks, heatmaps, and time on task.
+
+**Figma (Prototype Mode)**  
+Figma was used to design high-fidelity mockups of the application. Its prototype functionality was used to simulate user flows, which were then integrated into Maze for usability testing.
 
 **Google Forms**  
-Google Forms will be used to collect feedback from participants after completing the testing session. The form will include the System Usability Scale (SUS) questionnaire as well as additional questions about the overall user experience.
+Google Forms will be used to collect additional qualitative feedback from participants after completing the Maze tests. The form includes the System Usability Scale (SUS) questionnaire and other user experience questions.
 
 **Google Sheets**  
-Google Sheets will be used to store and analyze the collected data. Metrics such as task completion rate, time on task, and survey responses will be recorded and summarized for analysis.
+Google Sheets will be used to store and analyze exported data from Maze and survey responses. Metrics such as task completion rate, time on task, and SUS scores will be summarized for reporting.
 
 ### Justification
 
-Since this is a student project with a limited number of participants, a manual usability testing approach is sufficient. This method allows the team to observe user interactions directly while collecting both quantitative metrics and qualitative feedback without additional cost.
+Maze was chosen because it provides automated usability testing capabilities while remaining accessible for academic use. By combining Maze with Figma prototypes, the team can simulate realistic user interactions without developing a fully functional application.
+
+This approach allows for efficient collection of both quantitative and qualitative data, including heatmaps and mis-click analysis, while reducing the need for manual observation and recording.
 
 ---
 
@@ -273,7 +276,7 @@ Typical characteristics of the target users include:
 - Age range between 18 and 35  
 - Smartphone users  
 - Students from both SGW and Loyola campuses  
-- Individuals with different levels of technical experience
+- Individuals with different levels of technical experience  
 
 ### Planned Test Group
 
@@ -284,7 +287,7 @@ Participants will ideally include:
 - Undergraduate and graduate students  
 - Students from different academic programs such as Engineering, Business, Arts, and Computer Science  
 - Individuals with varying levels of technical expertise (high, medium, and low)  
-- Both new and experienced Concordia students
+- Both new and experienced Concordia students  
 
 ### Justification
 
@@ -294,7 +297,7 @@ These participants represent the primary audience of the application. Since Conc
 
 ## 6.5.4 Test results
 
-The usability testing sessions will be conducted during the next development phase. Participants will be asked to complete a set of predefined tasks using the application while their interactions are recorded.
+The usability testing sessions will be conducted using Maze with interactive prototypes created in Figma. Participants will complete predefined tasks directly within the Maze platform.
 
 The following tasks will be used during testing:
 
@@ -302,35 +305,38 @@ The following tasks will be used during testing:
 2. Check the departure time of the Concordia shuttle  
 3. Search for a specific building  
 4. Switch between SGW and Loyola campuses  
-5. Get transit directions to a campus location
+5. Get transit directions to a campus location  
 
-During these tasks, the following metrics will be collected:
+During these tasks, the following metrics will be automatically collected by Maze:
 
-- Task completion success
-- Time required to complete each task
-- Navigation depth
-- User errors or incorrect actions
-- User satisfaction ratings
+- Task completion success  
+- Time required to complete each task  
+- Navigation paths and depth  
+- Mis-clicks and error rates  
+- Heatmaps showing user interaction patterns  
 
-Screen recordings will allow the team to observe navigation patterns and identify usability issues such as confusion, mis-clicks, or inefficient navigation paths.
+In addition, user satisfaction ratings and SUS responses will be collected through Google Forms after the test session.
 
-In **Release #3**, the results of these tests will be included in this section along with generated reports and observations. These results will be compared with the improved version of the interface after UI changes have been implemented.
+Maze analytics will allow the team to identify usability issues such as confusion points, inefficient navigation paths, and frequently mis-clicked elements.
+
+In **Release #3**, the results of these tests will be included in this section along with generated reports, heatmaps, and observations. These results will be compared with the improved version of the interface after UI changes have been implemented.
 
 ---
 
 ## 6.5.5 Analysis and actions
 
-After completing the usability testing sessions, the collected data and recordings will be analyzed to identify usability issues within the application.
+After completing the usability testing sessions, the collected data from Maze and survey responses will be analyzed to identify usability issues within the application.
 
 The analysis will focus on identifying:
 
 - Tasks that take longer than the expected completion time  
-- High error rates during specific interactions  
+- High error or mis-click rates during specific interactions  
 - Navigation paths that require too many steps  
-- Features that users find difficult to locate or understand
+- Features that users find difficult to locate or understand  
+
+Maze heatmaps and user flow analytics will be used to visually identify problem areas in the interface.
 
 Based on this analysis, several UI improvements may be implemented. These improvements could include simplifying navigation, improving visual indicators for important features, adding clearer labels to icons, and reducing the number of steps required to complete common tasks.
 
 After implementing these improvements, a second round of usability testing will be conducted in **Release #3**. The new results will be compared with the initial testing data to evaluate whether the usability of the application has improved.
-
 In Release #3, include pull requests implementing the actions for UI improvements.
