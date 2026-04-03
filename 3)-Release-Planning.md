@@ -153,9 +153,7 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 >> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
 
 # Sprint 6 Summary
-This sprint focused on the implementation of half of Epic 4 and the initial setup for Epic 5 (Nearby Search). After the "convention drift" experienced in Sprint 4, the team made a concerted effort to return to our core architectural standards.
-We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, which were major technical hurdles. Communication reached an all-time high this sprint; team members were significantly more responsive on Discord and proactive in aligning their work with the mockups. However, the "3-Day Code Freeze" remains a challenge to respect due to the complexity of integrating the new Map API services and unexpected UI bugs. While we achieved a higher volume of completed tasks compared to previous sprints, the accessibility toggle and the full suite of POI directions have been carried over to ensure they are polished rather than rushed.
-
+Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospective from Sprint 5, the team successfully implemented a functional demo 2 days before the deadline. Although it is not bug free, it already demonstrates the core functionalities. We successfully integrated the Accessibility Toggle, ensuring the Indoor Pathfinding logic now respects wheelchair-accessible routes. The team also finalized the Nearby POI Search, allowing users to filter for cafes, washrooms, and study spots near their current location. In this sprint, the team showed an effort to start implementation earlier and try to keep the burndown chart steady. Although, at the end of the sprint, due to high volume of work and submission deadlines in other classes, there was less PR reviewing done. 
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
