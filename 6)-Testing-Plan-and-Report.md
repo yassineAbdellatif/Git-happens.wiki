@@ -10,7 +10,7 @@
 - Controller layer request handling
 - Frontend utility logic (polyline decoding, geofencing, campus data)
 - Configuration and environment variable handling
-- Frontend → Backend communication validation
+- Frontend -> Backend communication validation
 - External dependencies mocked using Jest
 
 ### Excluded
@@ -27,7 +27,7 @@
 - **Language:** TypeScript  
 - **E2E framework:** Maestro  
 - **HTTP client mocking:** Axios (Jest manual mock)  
-- **Mobile platform:** Android Emulator (Expo Go)  
+- **Mobile platform:** Android Emulator (Development Build)  
 
 **Test execution commands:**
 
@@ -37,7 +37,7 @@ npm run test:integration    # Integration tests
 npm run test:all            # Full test suite
 
 npm run maestro:test        # E2E tests (must have emulator running)
-
+npm run maestro:test:google # One-time Google sign-in flow
 ```
 
 ---
@@ -45,13 +45,13 @@ npm run maestro:test        # E2E tests (must have emulator running)
 ## Mocking Strategy
 
 - **Axios** is fully mocked using Jest to:
-  - Prevent real calls to the Google Maps API
-  - Simulate successful API responses and network failures
+	- Prevent real calls to the Google Maps API
+	- Simulate successful API responses and network failures
 - **Configuration values** are mocked to:
-  - Avoid exposing real API keys
-  - Ensure deterministic and repeatable test execution
+	- Avoid exposing real API keys
+	- Ensure deterministic and repeatable test execution
 - **Backend availability checks** are used in integration tests to:
-  - Gracefully skip tests when the backend is not running (CI/CD friendly)
+	- Gracefully skip tests when the backend is not running (CI/CD friendly)
 
 This strategy isolates application logic from external dependencies and improves overall test reliability.
 
@@ -59,7 +59,7 @@ This strategy isolates application logic from external dependencies and improves
 
 ## Unit Tests Description
 
-### 4.1 Map Service – `getDirections`
+### 4.1 Map Service - `getDirections`
 
 The service layer is tested to validate the construction of Google Maps API requests and response handling.
 
@@ -72,7 +72,7 @@ The service layer is tested to validate the construction of Google Maps API requ
 
 ---
 
-### 4.2 Map Controller – `getRoute`
+### 4.2 Map Controller - `getRoute`
 
 The controller layer is tested to verify correct interaction with the service layer and proper HTTP responses.
 
@@ -84,7 +84,7 @@ The controller layer is tested to verify correct interaction with the service la
 
 ---
 
-### 4.3 Configuration – `config`
+### 4.3 Configuration - `config`
 
 Configuration logic is tested to ensure environment variables are handled correctly.
 
@@ -109,11 +109,11 @@ Frontend utility functions are tested independently of the UI layer.
 
 ## Test Results
 
-- **Unit Tests:** 32 tests passing  
-- **Integration Tests:** 15 tests passing  
-- **E2E Tests:** 4 user flows passing  
-- No failing tests  
-- Test coverage spans backend logic, frontend utilities, and full-stack flows
+- **Unit Tests:** 218 tests passing  
+- **Integration Tests:** 49 tests passing  
+- **E2E Tests:** 6 user flows configured (Google, navigation, search-building, toggle, indoor, nearby)  
+- Unit and integration suites are passing  
+- Coverage spans backend logic, frontend utilities, and full-stack flows
 
 ---
 
@@ -128,36 +128,46 @@ Frontend utility functions are tested independently of the UI layer.
 # 6.2 Test Code Coverage
 ## Unit Testing Coverage
 
+| File                             | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
+|----------------------------------|---------|----------|---------|---------|------------------|
+| All files                        | 86.53   | 65.63    | 72.22   | 85.76   |                  |
+| backend/src                      | 100     | 100      | 100     | 100     |                  |
+| backend/src/config               | 100     | 100      | 100     | 100     |                  |
+| └─ config.ts                     | 100     | 100      | 100     | 100     |                  |
+| backend/src/controllers          | 100     | 100      | 100     | 100     |                  |
+| └─ mapController.ts              | 100     | 100      | 100     | 100     |                  |
+| backend/src/routes               | 100     | 100      | 100     | 100     |                  |
+| └─ mapRoutes.ts                  | 100     | 100      | 100     | 100     |                  |
+| backend/src/services             | 22.22   | 0        | 0       | 17.39   |                  |
+| └─ mapService.ts                 | 22.22   | 0        | 0       | 17.39   | 12-24,43-116     |
+| frontend/src/constants           | 100     | 100      | 100     | 100     |                  |
+| └─ buildings.ts                  | 100     | 100      | 100     | 100     |                  |
+| frontend/src/features/map/utils  | 100     | 93.7     | 100     | 100     |                  |
+| └─ shuttleLogic.ts               | 100     | 93.7     | 100     | 100     | 51,167-169,211-213 |
+| frontend/src/services            | 42.22   | 9.23     | 18.18   | 35.89   |                  |
+| └─ mapApiService.ts              | 42.22   | 9.23     | 18.18   | 35.89   | 8,15,19,39-46,78-95,109-159 |
+| frontend/src/utils               | 100     | 97.67    | 100     | 100     |                  |
+| ├─ geofencing.ts                 | 100     | 100      | 100     | 100     |                  |
+| └─ polylineDecoder.ts            | 100     | 100      | 100     | 100     |                  |
+
+## Integration Testing Coverage
+
 | File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
 |--------------------------|---------|----------|---------|---------|------------------|
-| All files                | 90      | 80       | 66.66   | 90.19   |                  |
+| All files                | 99.15   | 83.18    | 95.65   | 99.04   |                  |
+| backend/src              | 100     | 100      | 100     | 100     |                  |
+| └─ index.ts              | 100     | 100      | 100     | 100     |                  |
 | backend/src/config       | 100     | 100      | 100     | 100     |                  |
 | └─ config.ts             | 100     | 100      | 100     | 100     |                  |
 | backend/src/controllers  | 100     | 100      | 100     | 100     |                  |
 | └─ mapController.ts      | 100     | 100      | 100     | 100     |                  |
 | backend/src/routes       | 100     | 100      | 100     | 100     |                  |
 | └─ mapRoutes.ts          | 100     | 100      | 100     | 100     |                  |
-| backend/src/services     | 40      | 0        | 0       | 37.5    |                  |
-| └─ mapService.ts         | 40      | 0        | 0       | 37.5    | 7-14             |
-| frontend/src/constants   | 100     | 100      | 100     | 100     |                  |
-| └─ buildings.ts          | 100     | 100      | 100     | 100     |                  |
-| frontend/src/utils       | 100     | 100      | 100     | 100     |                  |
-| ├─ geofencing.ts         | 100     | 100      | 100     | 100     |                  |
-| └─ polylineDecoder.ts    | 100     | 100      | 100     | 100     |                  |
+| backend/src/services     | 100     | 84.37    | 100     | 100     |                  |
+| └─ mapService.ts         | 100     | 84.37    | 100     | 100     | 28-35            |
+| frontend/src/services    | 97.77   | 78.46    | 90.9    | 97.43   |                  |
+| └─ mapApiService.ts      | 97.77   | 78.46    | 90.9    | 97.43   | 19               |
 
-## Integration Testing Coverage
-
-| File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
-|-------------------|---------|----------|---------|---------|------------------|
-| All files          | 79.31   | 33.33    | 50      | 80      |                  |
-| config             | 100     | 50       | 100     | 100     |                  |
-| └─ config.ts       | 100     | 50       | 100     | 100     | 5-10             |
-| controllers        | 100     | 100      | 100     | 100     |                  |
-| └─ mapController.ts| 100     | 100      | 100     | 100     |                  |
-| routes             | 100     | 100      | 100     | 100     |                  |
-| └─ mapRoutes.ts    | 100     | 100      | 100     | 100     |                  |
-| services           | 40      | 0        | 0       | 37.5    |                  |
-| └─ mapService.ts   | 40      | 0        | 0       | 37.5    | 7-14             |
 
 # 6.3 Acceptance Testing
 ## Sprint 2 AT issues
