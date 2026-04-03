@@ -179,28 +179,32 @@ https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%
 ### US-1.2: [Campus Building Overlays](https://github.com/yassineAbdellatif/Git-happens/issues/3)
 
 ### US-1.3: [Campus Toggle Switch](https://github.com/yassineAbdellatif/Git-happens/issues/4)
-![campus_toggle](https://github.com/user-attachments/assets/2478fb63-95cb-4542-8c23-4aa79343ae78)
 
 ### US-1.4: [Live location $ Geofencing](https://github.com/yassineAbdellatif/Git-happens/issues/5)
 ![geofencing](https://github.com/user-attachments/assets/27c078ec-5c79-4c73-b67c-48cf3e81eba3)
 
+https://github.com/user-attachments/assets/28e3c161-53bd-47e4-9c7a-7df2154275cb
+
+
 ### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
-![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2)
+### US-2.5: Transport Mode Selector
+### US-2.3: Route Visualization
+### US-2.2: "Current Location" Quick-Select
+### US-2.1: Route Input Selection
+### US-2.4: Inter-Campus Routing 
+https://github.com/user-attachments/assets/c7e4c168-6ed6-486c-a311-be5e599bacad
+
 
 ### US-3.4: Generate Directions to Next Class  
 ### US-3.3: Next Class Parser  
 ### US-3.2: Calendar Selection  
-### US-3.1: Google Calendar Auth
-![google calendar](https://github.com/user-attachments/assets/b4cadccf-b7f3-467f-a76e-6258d65af209)
+![calendar](https://github.com/user-attachments/assets/f7757e19-71b7-4f3a-9f4a-a2684acd03e6)
 
-  
-### US-2.6: Shuttle Service Integration  
-### US-2.5: Transport Mode Selector  
-### US-2.4: Inter-Campus Routing  
-### US-2.3: Route Visualization  
-### US-2.2: "Current Location" Quick-Select  
-### US-2.1: Route Input Selection 
-![directions](https://github.com/user-attachments/assets/f2ef84e6-6751-464e-8bbe-091a484c90c2) 
+### US-3.1: Google Calendar Auth
+![googleauth](https://github.com/user-attachments/assets/7986475a-571e-4ca6-b2a2-c68ae0254278)
+
+### US-2.6: Shuttle Service Integration
+<img width="360" height="801" alt="image" src="https://github.com/user-attachments/assets/14f8545d-9ef9-4570-9c69-b79191d9a0b5" />
 
 ### US-5.2: POI Directions  
 ### US-5.1: Nearby POI Search
@@ -210,7 +214,10 @@ https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%
 ### US-4.4: Indoor POI Icons  
 ### US-4.3: Accessibility Toggle  
 ### US-4.2: Indoor Pathfinding  
-### US-4.1: Indoor Floor Plans  
+### US-4.1: Indoor Floor Plans
+https://github.com/user-attachments/assets/ae8b0a6e-56fd-4ff0-b94b-3a69ab248a72
+
+
 
 
 # 6.5 Usability Testing
