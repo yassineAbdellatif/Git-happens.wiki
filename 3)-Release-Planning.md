@@ -153,7 +153,7 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 >> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
 
 # Sprint 6 Summary
-Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospective from Sprint 5, the team successfully implemented a functional demo 2 days before the deadline. Although it is not bug free, it already demonstrates the core functionalities. We successfully integrated the Accessibility Toggle, ensuring the Indoor Pathfinding logic now respects wheelchair-accessible routes. The team also finalized the Nearby POI Search, allowing users to filter for cafes, washrooms, and study spots near their current location. In this sprint, the team showed an effort to start implementation earlier and try to keep the burndown chart steady. Although, at the end of the sprint, due to high volume of work and submission deadlines in other classes, there was less PR reviewing done. 
+Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospective from Sprint 5, the team successfully implemented a functional demo 2 days before the deadline. Although it is not bug free, it already demonstrates the core functionalities. We successfully integrated the Accessibility Toggle, ensuring the Indoor Pathfinding logic now respects wheelchair-accessible routes. The team also finalized the Nearby POI Search, allowing users to filter for cafes, washrooms, and study spots near their current location. The team made significant efforts in starting implementation earlier in the sprint cycle to maintain a healthier burndown chart. However, the final 72 hours of the sprint saw a bottleneck in PR reviews. This was due to external academic pressures and overlapping project deadlines, which slowed down our pipeline despite the code being functionally complete.
 
 | Story ID | Description | Planned USP | Status |
 |:---------|-------------|-------------|--------|
@@ -172,19 +172,12 @@ Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospecti
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/17b3ec34-81b9-4c4c-9ee6-692e8db7f3fa" />
 
 
-## Retrospective
-> * **Keep Doing:** 
->> * Proactive Discord Syncing: The increased responsiveness has drastically reduced the time tasks spend being blocked.
->> * Mockup Alignment: Consistently checking the UI against the mockups before pushing has resulted in much higher quality PRs and less visual debt.
-> * **Start Doing:** 
->> * "Internal Demo" Deadline: Instead of a hard code freeze, we’ll aim to have a "functional demo" ready 2 days before the deadline. It doesn't have to be bug-free, but the core logic should be visible so we can spot integration issues early.
->> * Mandatory Design Pattern Documentation: To improve code maintainability, developers must explicitly mention the design patterns used in the PR description and commit messages.
-> * **Stop Doing:**
->> * We need to stop staying silent when we're stuck. If a bug takes more than 2 hours to fix, just ask for help! Maybe someone else has already seen that error.
-> * **Do More Of:**
->> * Modular Commits: Keeping commits small and specific to a single subtask for easier rollbacks.
->> * Documentation during Dev: Updating the design pattern + refactoring documentation as logic changes, rather than waiting until the end of the sprint.
-> * **Do Less Of:**
->> * Ambiguous Status Updates: stop "I'm almost done"—provide specific details on what is left (e.g., "Logic is done, just need to fix the marker styling").
->> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
-
+## Final Project Retrospective
+### Key Successes
+* **From Silos to Sync:** We successfully transitioned from the "siloed" development issues of Sprint 2 to a highly collaborative workflow. The adoption of Small PRs and Subtask Branching significantly improved our code quality.
+* **Evolution of team communication:** The increased responsiveness on Discord and proactive syncing reduced the time tasks spent being blocked.
+* **UI/UX Alignment:** After the divergence in early sprints, the team successfully realigned the application with the original prototypes. Every major screen—from the Building Details Modal to the Indoor Navigation—now reflects a professional and consistent user interface.
+### Lessons Learned
+* **Documentation as a Requirement:** We learned that leaving documentation for the end creates a bottleneck. In future projects, we should treat Design Pattern Documentation as a prerequisite for any PR merger.
+* **Early Integration is Vital:** Integrating complex third-party APIs (Google Maps/Firebase) earlier in the project would have reduced the "integration stress" experienced in the middle sprints.
+* **Communication is the Best Debugger:** Our "Stop Staying Silent" rule from Sprint 5 drastically reduced the time spent on blockers. Asking for help after 2 hours of being stuck became a core team strength.
