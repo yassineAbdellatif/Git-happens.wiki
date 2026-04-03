@@ -151,3 +151,42 @@ We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, w
 > * **Do Less Of:**
 >> * Ambiguous Status Updates: stop "I'm almost done"—provide specific details on what is left (e.g., "Logic is done, just need to fix the marker styling").
 >> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
+
+# Sprint 6 Summary
+This sprint focused on the implementation of half of Epic 4 and the initial setup for Epic 5 (Nearby Search). After the "convention drift" experienced in Sprint 4, the team made a concerted effort to return to our core architectural standards.
+We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, which were major technical hurdles. Communication reached an all-time high this sprint; team members were significantly more responsive on Discord and proactive in aligning their work with the mockups. However, the "3-Day Code Freeze" remains a challenge to respect due to the complexity of integrating the new Map API services and unexpected UI bugs. While we achieved a higher volume of completed tasks compared to previous sprints, the accessibility toggle and the full suite of POI directions have been carried over to ensure they are polished rather than rushed.
+
+
+| Story ID | Description | Planned USP | Status |
+|:---------|-------------|-------------|--------|
+| US-3.4 | Generate Directions to next class| 12 | Done |
+| US-4.3 | Add the global accessibility preference toggle | 6 | Done |
+| US-4.4 | Indoor POI Icons | 24 | Done|
+|  US-4.5 | Multi-Floor Navigation | 10 | Done|
+|  US-4.6 | Seamless In/Out Routing | 16 | Done|
+|US-5.1| Nearby POI Search | 11| Done|
+|US-5.2| POI Directions | 3|Done|
+|Various tasks| setup, refactoring, bug fix, ui | 14| Done|
+|**Total**|            | 96| 0 remaining|
+
+**Project Velocity after Sprint 5:** 96 (96 of 96 USPs were completed)
+
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/17b3ec34-81b9-4c4c-9ee6-692e8db7f3fa" />
+
+
+## Retrospective
+> * **Keep Doing:** 
+>> * Proactive Discord Syncing: The increased responsiveness has drastically reduced the time tasks spend being blocked.
+>> * Mockup Alignment: Consistently checking the UI against the mockups before pushing has resulted in much higher quality PRs and less visual debt.
+> * **Start Doing:** 
+>> * "Internal Demo" Deadline: Instead of a hard code freeze, we’ll aim to have a "functional demo" ready 2 days before the deadline. It doesn't have to be bug-free, but the core logic should be visible so we can spot integration issues early.
+>> * Mandatory Design Pattern Documentation: To improve code maintainability, developers must explicitly mention the design patterns used in the PR description and commit messages.
+> * **Stop Doing:**
+>> * We need to stop staying silent when we're stuck. If a bug takes more than 2 hours to fix, just ask for help! Maybe someone else has already seen that error.
+> * **Do More Of:**
+>> * Modular Commits: Keeping commits small and specific to a single subtask for easier rollbacks.
+>> * Documentation during Dev: Updating the design pattern + refactoring documentation as logic changes, rather than waiting until the end of the sprint.
+> * **Do Less Of:**
+>> * Ambiguous Status Updates: stop "I'm almost done"—provide specific details on what is left (e.g., "Logic is done, just need to fix the marker styling").
+>> * Manual Testing: We should stop manually clicking through the entire app to test one small change. If we can use a quick console.log or a focused test-id, it saves us a lot of time.
+
