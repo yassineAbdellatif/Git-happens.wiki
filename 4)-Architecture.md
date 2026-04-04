@@ -26,69 +26,136 @@ N/A
 <img width="670" height="752" alt="Screenshot 2026-02-01 at 6 10 11 PM" src="https://github.com/user-attachments/assets/70152793-7395-4795-9d7e-ae6704ce6bf6" />
 
 # 4.6.1 Design Patterns
-## MVC Pattern
+## 4.6.1 Design Patterns
+
+### MVC Pattern
 * **What:** We have model, view, and controller classes
-* **Where:** `mapService.ts`, `mapController.ts`, `mapRoutes.ts`.
+* **Where:** `mapService.ts`, `mapController.ts`, `mapRoutes.ts` for outdoor routing; extended with `getNearbyPlaces` controller for places discovery
 * **Why:** 
-> * Separation of concerns makes testing and expansion much easier
-> * Testing can be done independently on `mapService.getDirections()`
+  * Separation of concerns makes testing and expansion much easier
+  * Testing can be done independently on `mapService.getDirections()`
+  * Easy to swap API providers (Google Maps → Mapbox, Google Places → other providers)
 * **Extension:**
-> * Making modifications is much easier as well. If we need to switch from Google Maps to Mapbox, all we need to modify is `mapService.ts`
+  * Making modifications is much easier. If we need to switch from Google Maps to Mapbox, all we need to modify is `mapService.ts`
+  * Nearby places logic is isolated in dedicated controller/service for easy updates
 
-## Service Layer Pattern
-* **What:** Abstraction layer between UI and backend APIs.
-* **Where:** `mapApiService.ts` (frontend) and `mapService.ts` (backend) are our service layers so far.
+### Service Layer Pattern
+* **What:** Abstraction layer between UI and backend APIs, plus internal service abstractions
+* **Where:** 
+  * Frontend: `mapApiService.ts` (routes, directions, places)
+  * Backend: `mapService.ts`, `placesService.ts` (outdoor/indoor navigation)
 * **Why:** 
-> *  Used for testability, services can be mocked easily.
-> * UI components don't know about API details (routes, authentication, response formats), which keeps separation of concerns.
-> * Timeouts, retries and error messages are centralized in one place.
-> * This patterns allows to change backend endpoints without touching UI code.
+  * Used for testability, services can be mocked easily
+  * UI components don't know about API details (routes, authentication, response formats)
+  * Timeouts, retries and error messages are centralized in one place
+  * Enables API endpoint changes without touching UI code
 * **Extension:**
-> * Google Auth Integration: possibility to add `authService.ts` that handles Google OAuth token refresh and caching so UI never touches auth logic.
-> * Indoor Maps: possibility to create `floorPlanService.ts` to handle registry management and data normalization.
+  * Google Auth Integration: `authService.ts` handles Google OAuth token refresh and caching
+  * Indoor Maps: `floorPlanService.ts` manages floor plan registry and graph data normalization
+  * Places Service: `placesService.ts` abstracts location-based discovery with configurable radius/limits
 
-## Adapter Pattern
-* **What:** Transorming third-party API responses into standardized internal format.
-* **Where:** `processedRoute` object from Google Maps response.
-* **Why:** 
-> *  Different providers have different features and adapter fills the gaps.
-> * If Google Maps API changes, only the adapter breaks, not the entire app.
-> * Components expect the same properties regardless of the source (`polyline, steps, distance, duration`) which makes up a consistent interface.
+### Facade Pattern
+* **What:** Simplified interface to complex third-party APIs
+* **Where:** `getNearbyPlaces` endpoint provides clean abstraction over Google Places Nearby Search API
+* **Why:**
+  * Hides API complexity from consumers (parameter validation, response normalization)
+  * Easy to add caching, rate limiting, or fallback strategies
+  * If Google Places changes, only this facade needs updates
 * **Extension:**
-> * By using this pattern, if we later add indoor-to-outdoor navigation, we can create a HybridRouteAdapter that stitches Google’s outdoor polylines and our local indoor coordinates into a single seamless array for the UI.
+  * Can add venue rating filters, accessible place indicators
+  * Future: hybrid facade combining multiple provider APIs
 
-## Custom Hooks Pattern
-* **What:** creating reusable logic that can utilize built-in hooks.
-* **Where:** `useMapLogic.ts`, which encapsulates all map-related state and logic.
+### Adapter Pattern
+* **What:** Transforming third-party API responses into standardized internal format
+* **Where:** 
+  * `processedRoute` object from Google Maps response
+  * `ParsedLocation` adapter for calendar location strings
+  * Floor plan node/edge structures for consistent internal representation
 * **Why:** 
-> *  Reusability: multiple components can use same hook (list view, map view, AR view).
-> * Testability: `useMapLogic` is pure logic that's easy to test.
-> * It's easy to add indoor map logic without touching existing code.
+  * Different providers have different features; adapter fills the gaps
+  * If Google Maps API changes, only the adapter breaks, not the entire app
+  * Components expect the same properties regardless of source
 * **Extension:**
-> * We can add useIndoorMap and useAuth for future implementation without modifying the already existing code for outdoor directions, which follows the open/closed principle.
+  * By using this pattern, if we later add hybrid navigation, we can create `HybridRouteAdapter` that stitches Google's outdoor polylines and our local indoor coordinates
+  * Place data normalization adapter handles varied Google Places response formats
+
+### Custom Hooks Pattern
+* **What:** Reusable logic that can utilize built-in hooks
+* **Where:** 
+  * `useMapLogic.ts` - encapsulates shuttle routing logic
+  * `useIndoorNavigation.ts` - manages indoor floor plan state and navigation
+* **Why:** 
+  * Reusability: multiple components can use same hook (list view, map view, AR view)
+  * Testability: hooks are pure logic that's easy to test
+  * Open/closed principle: easy to add new features without modifying existing hooks
+* **Extension:**
+  * `useIndoorNavigation` encapsulates floor selection, room search, and pathfinding state
+  * Can add `useNearbyPlaces` hook for place discovery and filtering
+  * `useAccessibility` hook for accessible route/place filtering
+
+### Module Pattern
+* **What:** Encapsulating related functionality into dedicated modules
+* **Where:** 
+  * Style modules: `NextClassCard/styles/`, `IndoorMapScreen/styles/`
+  * Service modules: isolated business logic by concern
+* **Why:** 
+  * Improves file organization and reusability
+  * Makes styles reusable across components
+  * Reduces component file complexity
+* **Extension:**
+  * Continue extracting styles into modules by feature
+  * Create utility modules for common algorithms (pathfinding, distance calculation)
+
+### Graph Data Structure Pattern
+* **What:** Node-edge graph representation for indoor navigation
+* **Where:** Floor plan JSON files (cc1.json, hall.json) with nodes (rooms, doorways, stairs, etc.) and weighted edges
+* **Why:**
+  * Enables A* pathfinding for optimal indoor routes
+  * Flexible: supports different node types (accessible washrooms, elevators, etc.)
+  * Scalable: easy to add new buildings by following the same structure
+* **Extension:**
+  * Add temporal data (opening hours for doors/areas)
+  * Add cost functions (prefer accessible routes, avoid stairs if needed)
+  * Multi-floor pathfinding with elevator/stair connections
+
+### E2E Testing with Environment Configuration
+* **What:** Maestro automation framework for testing critical user journeys
+* **Where:** `.maestro/` test flows + `EXPO_PUBLIC_E2E_BYPASS_AUTH` environment variable
+* **Why:**
+  * Validates full user workflows without manual testing
+  * Auth bypass allows testing app features without UI-based sign-in delays
+  * Secure: bypass only active in E2E test mode, not production
+* **Extension:**
+  * Add test flows for error scenarios (no network, invalid searches)
+  * Performance testing with network throttling
+  * Accessibility testing for navigation flows
 
 # 4.6.2 Design Patterns over time in the project
-| Design Pattern | Description (Modification/Addition) | Commit Link |
-|---|---|---|
-| **MVC Pattern** | Enhanced Express backend server initialization with proper routing structure (mapRoutes.ts mounted on /api) and health endpoint, improving separation between routes, controllers, and services | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
-| **MVC Pattern** | Added comprehensive backend route tests (mapRoutes.test.ts) validating Express Router configuration and HTTP method verification, enabling independent testing of controller layer | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
-| **Service Layer Pattern** | Implemented `mapApiService.ts` as frontend abstraction layer with centralized axios configuration, timeout handling (10s), and error logging for all backend API communication | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
-| **Service Layer Pattern** | Enhanced service layer with environment-based configuration by removing hardcoded branch names from SonarCloud config, enabling flexible deployment across environments | https://github.com/yassineAbdellatif/Git-happens/commit/7f0bd804ee12868f199b60e0475761a4e2bc8bce |
-| **Service Layer Pattern** | Enabled SonarCloud and Codecov PR comments infrastructure, extending service layer integration capabilities for CI/CD pipeline monitoring | https://github.com/yassineAbdellatif/Git-happens/commit/e2b9d486b41cfe9fff76ecdacea9c0805656b127 |
-| **Service Layer Pattern** | Added comprehensive API service tests (mapApiService.test.ts) with axios mocking, validating error handling, timeout configuration, and request parameter construction | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
-| **Adapter Pattern** | Implemented `locationParser.ts` as adapter that transforms raw calendar location strings (from Google Calendar API) into standardized internal `ParsedLocation` format with building ID and room number | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
-| **Adapter Pattern** | Extended adapter pattern with comprehensive location parsing tests (locationParser.test.ts) supporting multiple input formats (building IDs, full names, embedded locations) and transforming them to consistent internal format | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
-| **Custom Hooks Pattern** | Refactored `useMapLogic.ts` hook to encapsulate shuttle routing logic using `buildShuttleRoute()` with strategy-based segment composition (WALKING/SHUTTLE modes) | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
-| **Custom Hooks Pattern** | Extended Custom Hooks Pattern with comprehensive shuttle logic tests (shuttleLogic.test.ts) validating reusable hook logic for campus detection, schedule calculations, and next shuttle info retrieval | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
-| **Service Layer Pattern + Error Handling** | Enhanced error handling strategy in calendar service using `Promise.allSettled` pattern to gracefully handle rejected calendar fetches with proper error logging instead of failing the entire operation | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
-| **Service Layer Pattern + Strategy Pattern** | Refactored NextClassCard component status checking to use `supportedKinds` array strategy instead of multiple !== conditionals, moving status logic into data-driven approach within the service layer abstraction | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
-| **Custom Hooks Pattern + Service Layer** | Reorganized component styles into dedicated folder structure (NextClassCard/styles/), improving separation of concerns and allowing styles to be reusable across hook-based components | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
-| **Template Method Pattern** | Implemented the generic `handleSearch` function as a shared template for the search logic, that is used by the specific handlers `handleStartSearch` and `handleDestinationSearch` with their own arguments. | https://github.com/yassineAbdellatif/Git-happens/pull/236/changes/a3921e1870c944439995a02fa84da39b0b483ac3 |
-| **Composite Pattern** | Extracted the duplicated search results rendering block into a separate `SearchResults` React functional component with a clean props interface. | https://github.com/yassineAbdellatif/Git-happens/commit/1830b196584a76faa6ce0dfb2816ef467b38d793 |
-| **Module Pattern** | The StyleSheet part was moved out of the `IndoorMapScreen.tsx` component file into a dedicated `styles/IndoorMapScreenStyle.ts` module. | https://github.com/yassineAbdellatif/Git-happens/commit/c12ea321632d909117514ddd66849e41f680a985 |
-| **Strategy Pattern** | The `heuristic()` function encapsulates the distance estimation strategy used by A* (and could be swapped for weighted Euclidean later). The pathfinding engine `findPath()` delegates the cost estimation to this separate, swappable function rather than hardcoding the logic inline. | https://github.com/yassineAbdellatif/Git-happens/commit/3c4334189bbdcd2a23a2d3c2ab0205431b0bdad7 |
-| **Custom Hook Pattern** | Expanded the `useIndoorNavigation` React hook to encapsulate reusable states (`startResults`, `selectedStartNode`, etc.) and functions (`filterNodes`, `selectStartNode`, etc), separating their logic from the UI rendering. | https://github.com/yassineAbdellatif/Git-happens/commit/bc96704bafef19e845d4a7183bfab0e678f873f7 |
-
+| Design Pattern | Description (Modification/Addition) | Sprint | Commit Link |
+|---|---|---|---|
+| **MVC Pattern** | Enhanced Express backend server initialization with proper routing structure (mapRoutes.ts mounted on /api) and health endpoint, improving separation between routes, controllers, and services | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
+| **MVC Pattern** | Added comprehensive backend route tests (mapRoutes.test.ts) validating Express Router configuration and HTTP method verification, enabling independent testing of controller layer | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Service Layer Pattern** | Implemented `mapApiService.ts` as frontend abstraction layer with centralized axios configuration, timeout handling (10s), and error logging for all backend API communication | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/e6015bce84134ce1ef1497a257042db12cceea83 |
+| **Service Layer Pattern** | Enhanced service layer with environment-based configuration by removing hardcoded branch names from SonarCloud config, enabling flexible deployment across environments | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/7f0bd804ee12868f199b60e0475761a4e2bc8bce |
+| **Service Layer Pattern** | Enabled SonarCloud and Codecov PR comments infrastructure, extending service layer integration capabilities for CI/CD pipeline monitoring | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/e2b9d486b41cfe9fff76ecdacea9c0805656b127 |
+| **Service Layer Pattern** | Added comprehensive API service tests (mapApiService.test.ts) with axios mocking, validating error handling, timeout configuration, and request parameter construction | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Adapter Pattern** | Implemented `locationParser.ts` as adapter that transforms raw calendar location strings (from Google Calendar API) into standardized internal `ParsedLocation` format with building ID and room number | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
+| **Adapter Pattern** | Extended adapter pattern with comprehensive location parsing tests (locationParser.test.ts) supporting multiple input formats (building IDs, full names, embedded locations) and transforming them to consistent internal format | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/828e6eb9e2bcb2a072ea22681f9479642abdc24b |
+| **Custom Hooks Pattern** | Refactored `useMapLogic.ts` hook to encapsulate shuttle routing logic using `buildShuttleRoute()` with strategy-based segment composition (WALKING/SHUTTLE modes) | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Custom Hooks Pattern** | Extended Custom Hooks Pattern with comprehensive shuttle logic tests (shuttleLogic.test.ts) validating reusable hook logic for campus detection, schedule calculations, and next shuttle info retrieval | Sprint 1 | https://github.com/yassineAbdellatif/Git-happens/commit/41c57e1fd8494ba2473c92cb70785478bfcbfc7b |
+| **Service Layer Pattern + Error Handling** | Enhanced error handling strategy in calendar service using `Promise.allSettled` pattern to gracefully handle rejected calendar fetches with proper error logging instead of failing the entire operation | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Service Layer Pattern + Strategy Pattern** | Refactored NextClassCard component status checking to use `supportedKinds` array strategy instead of multiple !== conditionals, moving status logic into data-driven approach within the service layer abstraction | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Custom Hooks Pattern + Service Layer** | Reorganized component styles into dedicated folder structure (NextClassCard/styles/), improving separation of concerns and allowing styles to be reusable across hook-based components | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0 |
+| **Template Method Pattern** | Implemented the generic `handleSearch` function as a shared template for the search logic, that is used by the specific handlers `handleStartSearch` and `handleDestinationSearch` with their own arguments | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/pull/236/changes/a3921e1870c944439995a02fa84da39b0b483ac3 |
+| **Composite Pattern** | Extracted the duplicated search results rendering block into a separate `SearchResults` React functional component with a clean props interface | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/1830b196584a76faa6ce0dfb2816ef467b38d793 |
+| **Module Pattern** | The StyleSheet part was moved out of the `IndoorMapScreen.tsx` component file into a dedicated `styles/IndoorMapScreenStyle.ts` module | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/c12ea321632d909117514ddd66849e41f680a985 |
+| **Strategy Pattern** | The `heuristic()` function encapsulates the distance estimation strategy used by A* (and could be swapped for weighted Euclidean later). The pathfinding engine `findPath()` delegates the cost estimation to this separate, swappable function rather than hardcoding the logic inline | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/3c4334189bbdcd2a23a2d3c2ab0205431b0bdad7 |
+| **Custom Hook Pattern** | Expanded the `useIndoorNavigation` React hook to encapsulate reusable states (`startResults`, `selectedStartNode`, etc.) and functions (`filterNodes`, `selectStartNode`, etc), separating their logic from the UI rendering | Sprint 2 | https://github.com/yassineAbdellatif/Git-happens/commit/bc96704bafef19e845d4a7183bfab0e678f873f7 |
+| **Facade Pattern** | Implemented `getNearbyPlaces` controller and service methods providing a simplified interface to the Google Places Nearby Search API, abstracting the complexity of location-based place discovery | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
+| **Data Validation & Transformation** | Added comprehensive nearby places API integration with parameter validation (location, type, radius, maxResults) and response data normalization returning structured place objects with ratings and accessibility info | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
+| **Floor Plan Graph Data Structure** | Implemented node-edge based graph representation for indoor navigation (CC and Hall buildings) with support for different node types (rooms, doorways, washrooms, elevators, stairs, hallway waypoints) and weighted edges for pathfinding | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
+| **E2E Testing Framework** | Added Maestro automation test flows for critical user journeys including authentication, building search, indoor navigation, campus toggle, calendar integration, and nearby POI discovery | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
+| **Environment Configuration Pattern** | Integrated E2E test bypass flag (EXPO_PUBLIC_E2E_BYPASS_AUTH) to skip authentication during automated testing while maintaining security in production | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
 
 # 4.7 External Libraries
 
