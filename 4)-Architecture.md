@@ -118,18 +118,6 @@ N/A
   * Add cost functions (prefer accessible routes, avoid stairs if needed)
   * Multi-floor pathfinding with elevator/stair connections
 
-### E2E Testing with Environment Configuration
-* **What:** Maestro automation framework for testing critical user journeys
-* **Where:** `.maestro/` test flows + `EXPO_PUBLIC_E2E_BYPASS_AUTH` environment variable
-* **Why:**
-  * Validates full user workflows without manual testing
-  * Auth bypass allows testing app features without UI-based sign-in delays
-  * Secure: bypass only active in E2E test mode, not production
-* **Extension:**
-  * Add test flows for error scenarios (no network, invalid searches)
-  * Performance testing with network throttling
-  * Accessibility testing for navigation flows
-
 # 4.6.2 Design Patterns over time in the project
 | Design Pattern | Description (Modification/Addition) | Sprint | Commit Link |
 |---|---|---|---|
@@ -154,8 +142,7 @@ N/A
 | **Facade Pattern** | Implemented `getNearbyPlaces` controller and service methods providing a simplified interface to the Google Places Nearby Search API, abstracting the complexity of location-based place discovery | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
 | **Data Validation & Transformation** | Added comprehensive nearby places API integration with parameter validation (location, type, radius, maxResults) and response data normalization returning structured place objects with ratings and accessibility info | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
 | **Floor Plan Graph Data Structure** | Implemented node-edge based graph representation for indoor navigation (CC and Hall buildings) with support for different node types (rooms, doorways, washrooms, elevators, stairs, hallway waypoints) and weighted edges for pathfinding | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
-| **E2E Testing Framework** | Added Maestro automation test flows for critical user journeys including authentication, building search, indoor navigation, campus toggle, calendar integration, and nearby POI discovery | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
-| **Environment Configuration Pattern** | Integrated E2E test bypass flag (EXPO_PUBLIC_E2E_BYPASS_AUTH) to skip authentication during automated testing while maintaining security in production | Sprint 3 | https://github.com/yassineAbdellatif/Git-happens/commits/release_three |
+
 
 # 4.7 External Libraries
 
