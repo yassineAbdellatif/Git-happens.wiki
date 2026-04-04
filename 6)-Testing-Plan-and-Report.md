@@ -346,6 +346,10 @@ During these tasks, the following metrics were collected by Maze:
 
 Post-test interviews indicated strong overall usability and a positive user experience.
 
+<img width="1758" height="762" alt="image" src="https://github.com/user-attachments/assets/8c9b9a43-a683-4dc8-a11a-37f5080eb36a" />
+<img width="1760" height="805" alt="image" src="https://github.com/user-attachments/assets/d270933f-9e7a-4ab0-895c-d04093958cfe" />
+
+
 ---
 
 ## 6.5.5 Analysis and actions
