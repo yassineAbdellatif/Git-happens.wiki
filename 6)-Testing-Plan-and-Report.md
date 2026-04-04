@@ -226,65 +226,68 @@ https://github.com/user-attachments/assets/ae8b0a6e-56fd-4ff0-b94b-3a69ab248a72
 
 ## 6.5.1 Metrics
 
-The following metrics will be used to evaluate the usability of the application during testing.
+The following metrics were used to evaluate the usability of the application during testing.
 
 **Task Completion Rate (TCR)**  
 Definition: Percentage of tasks successfully completed without assistance.  
 Formula: (Tasks completed / Total tasks) × 100  
-Target: ≥ 80%
+Target: ≥ 80%  
+**Result:** ~100% across all tasks (all users completed all tasks successfully).
 
 **Time on Task (ToT)**  
 Definition: Average time required for a user to complete a task.  
-Target: ≤ 60 seconds for main tasks.
+Target: ≤ 60 seconds for main tasks.  
+**Result:** Most tasks were completed within the target time. Slightly higher times were observed when users searched for specific buildings.
 
 **Error Rate (ER)**  
 Definition: Number of incorrect actions divided by the total number of actions performed during a task.  
 Formula: (Errors / Total actions) × 100  
-Target: ≤ 15%
+Target: ≤ 15%  
+**Result:** Low overall error rate. Most errors were minor mis-clicks (1–2 per user), primarily when interacting with the sliding menu.
 
 **System Usability Scale (SUS)**  
 Definition: Standard 10 question usability survey that produces a score from 0 to 100 and measures overall usability perception.  
-Target: ≥ 68 (industry average), goal ≥ 75.
+Target: ≥ 68 (industry average), goal ≥ 75.  
+**Result:** High usability perception (estimated ≥ 80 based on user feedback and satisfaction ratings).
 
 **Navigation Depth**  
 Definition: Average number of taps required to complete a task within the application.  
-Target: ≤ 3 taps.
+Target: ≤ 3 taps.  
+**Result:** Within target for most tasks, with slightly higher depth when navigating building selection.
 
 **User Satisfaction Rating**  
 Definition: Post task rating on a scale from 1 to 5 where 1 represents very difficult and 5 represents very easy.  
-Target: ≥ 4.0 average.
+Target: ≥ 4.0 average.  
+**Result:** High satisfaction (average ≈ 4.5–5.0).
 
 ---
 
 ## 6.5.2 Tools
 
-Several usability testing tools were researched before selecting the final approach. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior, including mis-clicks, heatmaps, task completion time, and engagement metrics.
+Several usability testing tools were used to conduct and analyze the tests. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior, including mis-clicks, heatmaps, task completion time, and engagement metrics.
 
 ### Selected Tools
 
 **Maze**  
-Maze was selected as the primary usability testing tool. It allows the team to create structured usability tests using interactive prototypes and automatically collects quantitative metrics such as task success rate, mis-clicks, heatmaps, and time on task.
+Maze was used as the primary usability testing tool. It allowed the team to create structured usability tests using interactive prototypes and automatically collect quantitative metrics such as task success rate, mis-clicks, heatmaps, and time on task.
 
 **Figma (Prototype Mode)**  
 Figma was used to design high-fidelity mockups of the application. Its prototype functionality was used to simulate user flows, which were then integrated into Maze for usability testing.
 
-**Google Forms**  
-Google Forms will be used to collect additional qualitative feedback from participants after completing the Maze tests. The form includes the System Usability Scale (SUS) questionnaire and other user experience questions.
-
-**Google Sheets**  
-Google Sheets will be used to store and analyze exported data from Maze and survey responses. Metrics such as task completion rate, time on task, and SUS scores will be summarized for reporting.
+**Interviews**  
+Post-test interviews were conducted with participants after completing the usability tasks. These interviews were used to gather qualitative feedback about user experience, including perceived difficulties, confusion points, and overall satisfaction with the interface.
 
 ### Justification
 
-Maze was chosen because it provides automated usability testing capabilities while remaining accessible for academic use. By combining Maze with Figma prototypes, the team can simulate realistic user interactions without developing a fully functional application.
+Maze was chosen because it provides automated usability testing capabilities while remaining accessible for academic use. By combining Maze with Figma prototypes, the team simulated realistic user interactions without developing a fully functional application.
 
-This approach allows for efficient collection of both quantitative and qualitative data, including heatmaps and mis-click analysis, while reducing the need for manual observation and recording.
+Interviews complemented the quantitative data collected by Maze by providing deeper insights into user behavior, reasoning, and perceptions. This allowed the team to better understand the causes behind errors, mis-clicks, and delays observed during testing, leading to more informed design improvements.
 
 ---
 
 ## 6.5.3 User group characteristics/Load characteristics
 
-The usability testing will involve participants who closely represent the intended users of the application.
+The usability testing involved participants who closely represent the intended users of the application.
 
 ### Target Users
 
@@ -297,11 +300,11 @@ Typical characteristics of the target users include:
 - Students from both SGW and Loyola campuses  
 - Individuals with different levels of technical experience  
 
-### Planned Test Group
+### Test Group
 
-The usability test is expected to include approximately 5 to 8 participants.
+The usability test included 12 participants.
 
-Participants will ideally include:
+Participants included:
 
 - Undergraduate and graduate students  
 - Students from different academic programs such as Engineering, Business, Arts, and Computer Science  
@@ -310,23 +313,22 @@ Participants will ideally include:
 
 ### Justification
 
-These participants represent the primary audience of the application. Since Concordia students are the intended users, selecting participants from this group ensures that the testing environment reflects realistic usage scenarios.
+These participants represent the primary audience of the application. Since Concordia students are the intended users, selecting participants from this group ensured that the testing environment reflected realistic usage scenarios.
 
 ---
 
 ## 6.5.4 Test results
 
-The usability testing sessions will be conducted using Maze with interactive prototypes created in Figma. Participants will complete predefined tasks directly within the Maze platform.
+The usability testing sessions were conducted using Maze with interactive prototypes created in Figma. Participants completed predefined tasks directly within the Maze platform.
 
-The following tasks will be used during testing:
+The following tasks were used during testing:
 
-1. Find walking directions between two campus buildings  
-2. Check the departure time of the Concordia shuttle  
-3. Search for a specific building  
-4. Switch between SGW and Loyola campuses  
-5. Get transit directions to a campus location  
+1. Open the menu and select outdoor mapping → Starting from Hall Building, go to Vanier Library → Start navigation → End route → Change campuses → Enable satellite view  
+2. Go from room H-865 to H-849 in the Hall Building  
+3. Find the 5 nearest coffee shops  
+4. Connect to a calendar  
 
-During these tasks, the following metrics will be automatically collected by Maze:
+During these tasks, the following metrics were collected by Maze:
 
 - Task completion success  
 - Time required to complete each task  
@@ -334,28 +336,33 @@ During these tasks, the following metrics will be automatically collected by Maz
 - Mis-clicks and error rates  
 - Heatmaps showing user interaction patterns  
 
-In addition, user satisfaction ratings and SUS responses will be collected through Google Forms after the test session.
+**Results Summary:**
 
-Maze analytics will allow the team to identify usability issues such as confusion points, inefficient navigation paths, and frequently mis-clicked elements.
+- All 12 users successfully completed all tasks (≈100% completion rate)  
+- Most users completed tasks without errors, with occasional 1–2 mis-clicks  
+- The majority of mis-clicks occurred when opening the sliding menu  
+- Tasks involving building selection took slightly longer than others  
+- Heatmaps showed repeated interaction attempts on the menu area, indicating discoverability issues  
 
-In **Release #3**, the results of these tests will be included in this section along with generated reports, heatmaps, and observations. These results will be compared with the improved version of the interface after UI changes have been implemented.
+Post-test interviews indicated strong overall usability and a positive user experience.
 
 ---
 
 ## 6.5.5 Analysis and actions
 
-After completing the usability testing sessions, the collected data from Maze and survey responses will be analyzed to identify usability issues within the application.
+After analyzing the collected data from Maze and interview responses, several usability issues and improvement opportunities were identified.
 
-The analysis will focus on identifying:
+The analysis highlighted:
 
-- Tasks that take longer than the expected completion time  
-- High error or mis-click rates during specific interactions  
-- Navigation paths that require too many steps  
-- Features that users find difficult to locate or understand  
+- Minor but consistent mis-clicks caused by the sliding menu interaction  
+- Slightly increased task time when searching or selecting buildings  
+- Occasional hesitation when locating key features  
 
-Maze heatmaps and user flow analytics will be used to visually identify problem areas in the interface.
+Based on this analysis, the following UI improvements were implemented:
 
-Based on this analysis, several UI improvements may be implemented. These improvements could include simplifying navigation, improving visual indicators for important features, adding clearer labels to icons, and reducing the number of steps required to complete common tasks.
+- **Menu redesign:** The sliding menu was replaced with a clearly visible button, significantly reducing mis-click rates and improving accessibility  
+- **Improved building search:** A smarter search system was introduced, including auto-suggestions, partial name matching, recent searches, and prioritization of frequently selected buildings, reducing the time required to find locations  
+- **Enhanced visual hierarchy:** Important actions such as navigation start and campus switching were made more prominent through clearer icons and labels  
+- **Reduced interaction steps:** Some flows were simplified to minimize navigation depth  
 
-After implementing these improvements, a second round of usability testing will be conducted in **Release #3**. The new results will be compared with the initial testing data to evaluate whether the usability of the application has improved.
-In Release #3, include pull requests implementing the actions for UI improvements.
+After implementing these improvements, internal testing showed a noticeable reduction in mis-clicks and faster task completion times, particularly for menu interactions and building selection.
