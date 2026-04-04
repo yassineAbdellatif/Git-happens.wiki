@@ -116,7 +116,7 @@ Due to a decrease in adherence to the "Small PR" and "Subtask Branching" convent
 
 # Sprint 5 Summary
 This sprint focused on the implementation of half of Epic 4 and the initial setup for Epic 5 (Nearby Search). After the "convention drift" experienced in Sprint 4, the team made a concerted effort to return to our core architectural standards.
-We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, which were major technical hurdles. Communication reached an all-time high this sprint; team members were significantly more responsive on Discord and proactive in aligning their work with the mockups. However, the "3-Day Code Freeze" remains a challenge to respect due to the complexity of integrating the new Map API services and unexpected UI bugs. While we achieved a higher volume of completed tasks compared to previous sprints, the accessibility toggle and the full suite of POI directions have been carried over to ensure they are polished rather than rushed.
+We successfully finalized the Indoor Floor Plans and Indoor Pathfinding logic, which were major technical hurdles. Communication reached an all-time high this sprint; team members were significantly more responsive on Discord and proactive in aligning their work with the mockups. However, the "3-Day Code Freeze" remains a challenge to respect due to identification of bugs and lack of team synchronization. While we achieved a higher volume of completed tasks compared to previous sprints, the accessibility toggle and the full suite of POI directions have been carried over to ensure they are polished rather than rushed.
 
 
 | Story ID | Description | Planned USP | Status |
