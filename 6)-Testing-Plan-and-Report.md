@@ -269,7 +269,7 @@ Several usability testing tools were used to conduct and analyze the tests. Tool
 ### Selected Tools
 
 **Maze**  
-Maze was used as the primary usability testing tool. It allowed the team to create structured usability tests using interactive prototypes and automatically collect quantitative metrics such as task success rate, mis-clicks, heatmaps, and time on task.
+[Maze](https://t.maze.co/508773770?guerilla=true) was used as the primary usability testing tool. It allowed the team to create structured usability tests using interactive prototypes and automatically collect quantitative metrics such as task success rate, mis-clicks, heatmaps, and time on task.
 
 **Figma (Prototype Mode)**  
 Figma was used to design high-fidelity mockups of the application. Its prototype functionality was used to simulate user flows, which were then integrated into Maze for usability testing.
@@ -360,7 +360,7 @@ The analysis highlighted:
 
 Based on this analysis, the following UI improvements were implemented:
 
-- **Menu redesign:** The sliding menu was replaced with a clearly visible button, significantly reducing mis-click rates and improving accessibility  
+- **Menu redesign:** The sliding menu was replaced with a clearly visible [button](https://github.com/yassineAbdellatif/Git-happens/issues/132)  , significantly reducing mis-click rates and improving accessibility  
 - **Improved building search:** A smarter search system was introduced, including auto-suggestions, partial name matching, recent searches, and prioritization of frequently selected buildings, reducing the time required to find locations  
 - **Enhanced visual hierarchy:** Important actions such as navigation start and campus switching were made more prominent through clearer icons and labels  
 - **Reduced interaction steps:** Some flows were simplified to minimize navigation depth  
