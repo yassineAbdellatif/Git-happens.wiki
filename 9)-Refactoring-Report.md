@@ -1,5 +1,6 @@
 | Refactoring Type | What Changed | Why | Commit | Sprint |
 |---|---|---|---|---|
+| **Extract Function** | Used on declaration for `loadEvents` to eliminate code duplication | Cleaner and easier to maintain | [a67ef4d](https://github.com/yassineAbdellatif/Git-happens/pull/264/changes/a67ef4da8fe95f64e60b1a7a24b9564595085f45) | 4 |
 | **Extract Constant** | Used `supportedKinds` array instead of multiple `!==` checks | Cleaner and easier to maintain | [25be65b74](https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0) | 4 |
 | **Move Function** | Moved `nextClassCardStyle` to component folder | Better code organization | [25be65b74](https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0) | 4 |
 | **Add Logging** | Added error logs for calendar fetch failures | Better debugging and monitoring | [25be65b74](https://github.com/yassineAbdellatif/Git-happens/commit/25be65b74177c1edf21bff319a2e91026e669dc0) | 4 |
