@@ -164,20 +164,27 @@ Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospecti
 |  US-4.6 | Seamless In/Out Routing | 16 | 13 remaining|
 |US-5.1| Nearby POI Search | 11| Done|
 |US-5.2| POI Directions | 3|Done|
-|Various tasks| setup, refactoring, bug fix, ui | 16| 2 remaining|
-|**Total**|            | 98| 15 remaining|
+|Various tasks| setup, refactoring, bug fix, ui | 16| Done|
+|**Total**|            | 98| 13 remaining|
 
-**Project Velocity after Sprint 5:** 83 (83 of 98 USPs were completed)
+**Project Velocity after Sprint 5:** 85 (85 of 98 USPs were completed)
 
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/d74e623c-eb22-47ed-a729-6a65c6b6683e" />
 
 
-## Final Project Retrospective
-### Key Successes
-* **From Silos to Sync:** We successfully transitioned from the "siloed" development issues of Sprint 2 to a highly collaborative workflow. The adoption of Small PRs and Subtask Branching significantly improved our code quality.
-* **Evolution of team communication:** The increased responsiveness on Discord and proactive syncing reduced the time tasks spent being blocked.
-* **UI/UX Alignment:** After the divergence in early sprints, the team successfully realigned the application with the original prototypes. Every major screen—from the Building Details Modal to the Indoor Navigation—now reflects a professional and consistent user interface.
-### Lessons Learned
-* **Documentation as a Requirement:** We learned that leaving documentation for the end creates a bottleneck. In future projects, we should treat Design Pattern Documentation as a prerequisite for any PR merger.
-* **Early Integration is Vital:** Integrating complex third-party APIs (Google Maps/Firebase) earlier in the project would have reduced the "integration stress" experienced in the middle sprints.
-* **Communication is the Best Debugger:** Our "Stop Staying Silent" rule from Sprint 5 drastically reduced the time spent on blockers. Asking for help after 2 hours of being stuck became a core team strength.
+## Retrospective
+> * **Keep Doing:** 
+>> * Internal Demo Target: Having the core logic visible 2 days before the deadline was a game-changer. It allowed the team to prove the Indoor Pathfinding and Accessibility Toggle worked before the final rush.
+>> * Early Implementation Kickoff: Starting the heavy lifting earlier in the cycle resulted in a much healthier burndown chart for the first 10 days of the sprint compared to previous rounds.
+> * **Start Doing:** 
+>> * Review Hours: To combat the 72-hour PR bottleneck, we should schedule two 1-hour slots in the final week where the whole team hops on Discord specifically to clear the PR queue together.
+>> * Academic Calendar Sync: Everyone should flag their "dark days" (midterms, big assignments). This helps us load-balance tasks so PR reviews don't fall on the person with the most exams.
+> * **Stop Doing:**
+>> * We cannot wait until the code is 100% functionally complete to start the review process. If a sub-module is done, PR it immediately.
+>> * We should stop leaving "bridge" logic (tasks that connect two systems) for the final days.
+> * **Do More Of:**
+>> * Cross-Functional Reviews: Having members from the POI team review Pathfinding code (and vice-versa) to ensure the Nearby POI Search and Directions stay integrated.
+>> * Modular PRs: Break big tasks into even smaller PRs so it's easier to advance in the implementation.
+> * **Do Less Of:**
+>> * Passive Reviewing: Don't just wait for a notification. If you see a PR is open and you have 15 minutes between classes, take a look.
+>> * Manual Testing: We are still spending a lot of time "clicking through" to make sure our features work. We need to lean more on the unit tests we've discussed.
