@@ -169,7 +169,7 @@ Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospecti
 
 **Project Velocity after Sprint 5:** 83 (83 of 98 USPs were completed)
 
-<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/17b3ec34-81b9-4c4c-9ee6-692e8db7f3fa" />
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/d74e623c-eb22-47ed-a729-6a65c6b6683e" />
 
 
 ## Final Project Retrospective
