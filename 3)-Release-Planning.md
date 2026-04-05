@@ -164,10 +164,10 @@ Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospecti
 |  US-4.6 | Seamless In/Out Routing | 16 | 13 remaining|
 |US-5.1| Nearby POI Search | 11| Done|
 |US-5.2| POI Directions | 3|Done|
-|Various tasks| setup, refactoring, bug fix, ui | 14| 2 remaining|
-|**Total**|            | 96| 15 remaining|
+|Various tasks| setup, refactoring, bug fix, ui | 16| 2 remaining|
+|**Total**|            | 98| 15 remaining|
 
-**Project Velocity after Sprint 5:** 81 (81 of 96 USPs were completed)
+**Project Velocity after Sprint 5:** 83 (83 of 98 USPs were completed)
 
 <img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/17b3ec34-81b9-4c4c-9ee6-692e8db7f3fa" />
 
