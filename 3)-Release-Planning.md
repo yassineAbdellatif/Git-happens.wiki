@@ -161,15 +161,16 @@ Sprint 6 was dedicated to finalizing epics 3, 4 and 5. Following the retrospecti
 | US-4.3 | Add the global accessibility preference toggle | 6 | Done |
 | US-4.4 | Indoor POI Icons | 24 | Done|
 |  US-4.5 | Multi-Floor Navigation | 10 | Done|
-|  US-4.6 | Seamless In/Out Routing | 16 | 13 remaining|
+|  US-4.6 | Seamless In/Out Routing | 16 | Done|
 |US-5.1| Nearby POI Search | 11| Done|
 |US-5.2| POI Directions | 3|Done|
 |Various tasks| setup, refactoring, bug fix, ui | 16| Done|
-|**Total**|            | 98| 13 remaining|
+|**Total**|            | 98| 0 remaining|
 
 **Project Velocity after Sprint 5:** 85 (85 of 98 USPs were completed)
 
-<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/d74e623c-eb22-47ed-a729-6a65c6b6683e" />
+<img width="650" height="390" alt="image" src="https://github.com/user-attachments/assets/a5d8f04e-7133-4a4c-91f9-f188b4cd5740" />
+
 
 
 ## Retrospective
