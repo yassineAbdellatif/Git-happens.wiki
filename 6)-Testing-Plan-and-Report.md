@@ -232,39 +232,49 @@ The following metrics were used to evaluate the usability of the application dur
 Definition: Percentage of tasks successfully completed without assistance.  
 Formula: (Tasks completed / Total tasks) × 100  
 Target: ≥ 80%  
-**Result:** ~100% across all tasks (all users completed all tasks successfully).
+**Result:** 100% across all tasks (all 12 users successfully completed every flow without assistance).
 
 **Time on Task (ToT)**  
 Definition: Average time required for a user to complete a task.  
 Target: ≤ 60 seconds for main tasks.  
-**Result:** Most tasks were completed within the target time. Slightly higher times were observed when users searched for specific buildings.
+**Result:**  
+- Flow 1: Slightly above target due to confusion with the sliding menu interaction.  
+- Flow 2: Within acceptable range, with minor delays when selecting specific rooms.  
+- Flow 3 & 4: Well within target, as tasks were straightforward and required minimal navigation.
 
 **Error Rate (ER)**  
 Definition: Number of incorrect actions divided by the total number of actions performed during a task.  
 Formula: (Errors / Total actions) × 100  
 Target: ≤ 15%  
-**Result:** Low overall error rate. Most errors were minor mis-clicks (1–2 per user), primarily when interacting with the sliding menu.
+
+**Result (by flow):**  
+- **Flow 1:** ~30% misclick rate — significantly above target due to the sliding menu interaction. Users repeatedly attempted to tap instead of swipe, causing incorrect inputs.  
+- **Flow 2:** ~21% misclick rate — above target, primarily due to users clicking on the map instead of selecting indoor navigation elements.  
+- **Flow 3:** 0% misclick rate — no observed errors.  
+- **Flow 4:** 0% misclick rate — no observed errors.  
 
 **System Usability Scale (SUS)**  
 Definition: Standard 10 question usability survey that produces a score from 0 to 100 and measures overall usability perception.  
 Target: ≥ 68 (industry average), goal ≥ 75.  
-**Result:** High usability perception (estimated ≥ 80 based on user feedback and satisfaction ratings).
+**Result:** Estimated ≥ 80 based on post-test feedback, indicating strong perceived usability and user confidence in completing tasks.
 
 **Navigation Depth**  
 Definition: Average number of taps required to complete a task within the application.  
 Target: ≤ 3 taps.  
-**Result:** Within target for most tasks, with slightly higher depth when navigating building selection.
+**Result:**  
+- Flows 3 and 4 consistently met the target.  
+- Flows 1 and 2 occasionally exceeded 3 taps due to menu navigation and building/room selection steps.
 
 **User Satisfaction Rating**  
-Definition: Post task rating on a scale from 1 to 5 where 1 represents very difficult and 5 represents very easy.  
+Definition: Post-task rating on a scale from 1 to 5 where 1 represents very difficult and 5 represents very easy.  
 Target: ≥ 4.0 average.  
-**Result:** High satisfaction (average ≈ 4.5–5.0).
+**Result:** High satisfaction across all users (average ≈ 4.5–5.0), with slightly lower ratings for Flow 1 due to menu usability issues.
 
 ---
 
 ## 6.5.2 Tools
 
-Several usability testing tools were used to conduct and analyze the tests. Tools such as Maze, UserTesting, Lookback, and Firebase Analytics were considered because they provide automated usability reports and detailed analytics about user behavior, including mis-clicks, heatmaps, task completion time, and engagement metrics.
+Several usability testing tools were used to conduct and analyze the tests.
 
 ### Selected Tools
 
@@ -275,98 +285,133 @@ Several usability testing tools were used to conduct and analyze the tests. Tool
 Figma was used to design high-fidelity mockups of the application. Its prototype functionality was used to simulate user flows, which were then integrated into Maze for usability testing.
 
 **Interviews**  
-Post-test interviews were conducted with participants after completing the usability tasks. These interviews were used to gather qualitative feedback about user experience, including perceived difficulties, confusion points, and overall satisfaction with the interface.
+Post-test interviews were conducted with participants after completing the usability tasks. These interviews provided qualitative insights into user behavior, confusion points, and perceived usability.
 
 ### Justification
 
-Maze was chosen because it provides automated usability testing capabilities while remaining accessible for academic use. By combining Maze with Figma prototypes, the team simulated realistic user interactions without developing a fully functional application.
+Maze was selected for its ability to provide detailed analytics such as mis-click tracking, heatmaps, and user flows without requiring a fully implemented system.
 
-Interviews complemented the quantitative data collected by Maze by providing deeper insights into user behavior, reasoning, and perceptions. This allowed the team to better understand the causes behind errors, mis-clicks, and delays observed during testing, leading to more informed design improvements.
+Figma enabled rapid prototyping and realistic interaction simulation.
+
+Interviews complemented quantitative data by explaining *why* users made certain errors, particularly for flows with higher mis-click rates.
 
 ---
 
-## 6.5.3 User group characteristics/Load characteristics
+## 6.5.3 User group characteristics / Load characteristics
 
-The usability testing involved participants who closely represent the intended users of the application.
+The usability testing involved participants representative of the intended users.
 
 ### Target Users
 
-The application is designed for Concordia University students who need to navigate campus buildings and transportation services.
+The application targets Concordia University students navigating campus facilities.
 
-Typical characteristics of the target users include:
+Typical characteristics:
 
-- Age range between 18 and 35  
-- Smartphone users  
+- Age range: 18–35  
+- Frequent smartphone users  
 - Students from both SGW and Loyola campuses  
-- Individuals with different levels of technical experience  
+- Mixed levels of technical proficiency  
 
 ### Test Group
 
-The usability test included 12 participants.
-
-Participants included:
+The usability test included 12 participants:
 
 - Undergraduate and graduate students  
-- Students from different academic programs such as Engineering, Business, Arts, and Computer Science  
-- Individuals with varying levels of technical expertise (high, medium, and low)  
+- Students from Engineering, Business, Arts, and Computer Science  
+- Users with high, medium, and low technical experience  
 - Both new and experienced Concordia students  
 
 ### Justification
 
-These participants represent the primary audience of the application. Since Concordia students are the intended users, selecting participants from this group ensured that the testing environment reflected realistic usage scenarios.
+This group accurately reflects the real-world user base, ensuring realistic testing conditions and relevant usability findings.
 
 ---
 
 ## 6.5.4 Test results
 
-The usability testing sessions were conducted using Maze with interactive prototypes created in Figma. Participants completed predefined tasks directly within the Maze platform.
+Testing was conducted using Maze with Figma prototypes. Participants completed predefined flows simulating real application usage.
 
-The following tasks were used during testing:
+### Tested Flows
 
-1. Open the menu and select outdoor mapping → Starting from Hall Building, go to Vanier Library → Start navigation → End route → Change campuses → Enable satellite view  
-2. Go from room H-865 to H-849 in the Hall Building  
+1. Open menu → Select outdoor mapping → Navigate from Hall Building to Vanier Library → Start navigation → End route → Change campuses → Enable satellite view  
+2. Navigate from room H-865 to H-849 in the Hall Building  
 3. Find the 5 nearest coffee shops  
-4. Connect to a calendar  
+4. Connect to a calendar 
 
-During these tasks, the following metrics were collected by Maze:
+<img width="1753" height="744" alt="image" src="https://github.com/user-attachments/assets/03851d35-8502-4c49-9969-d3eaa0fb06d9" /> <img width="1761" height="787" alt="image" src="https://github.com/user-attachments/assets/ebe60e69-a6db-463f-b72f-d3b7c647456d" /> <img width="970" height="638" alt="image" src="https://github.com/user-attachments/assets/39e95297-c10a-4726-bcf3-2f4fb0a2baf7" /> <img width="1759" height="780" alt="image" src="https://github.com/user-attachments/assets/c1b6c094-bd93-4454-9ce5-f44c1bb7cd33" /> <img width="652" height="628" alt="image" src="https://github.com/user-attachments/assets/9b84a18a-5584-41e2-be3d-f73c12cf38a3" /> <img width="1646" height="778" alt="image" src="https://github.com/user-attachments/assets/0164ee37-000c-40ba-ab67-e8dcd957a499" /> <img width="457" height="636" alt="image" src="https://github.com/user-attachments/assets/135d4633-d430-4851-aedc-cd7a026d61f8" /> <img width="1654" height="784" alt="image" src="https://github.com/user-attachments/assets/847eb455-a7e3-4281-aa3e-fca0fea59843" /> 
+<img width="243" height="534" alt="image" src="https://github.com/user-attachments/assets/25ada96f-4e0a-4360-820b-cfb56ba65990" />
 
-- Task completion success  
-- Time required to complete each task  
-- Navigation paths and depth  
-- Mis-clicks and error rates  
-- Heatmaps showing user interaction patterns  
 
-**Results Summary:**
+### Quantitative Results
 
-- All 12 users successfully completed all tasks (≈100% completion rate)  
-- Most users completed tasks without errors, with occasional 1–2 mis-clicks  
-- The majority of mis-clicks occurred when opening the sliding menu  
-- Tasks involving building selection took slightly longer than others  
-- Heatmaps showed repeated interaction attempts on the menu area, indicating discoverability issues  
+- **Overall completion rate:** 100% (12/12 users completed all flows)  
 
-Post-test interviews indicated strong overall usability and a positive user experience.
+**Flow-specific performance:**
 
-<img width="1758" height="762" alt="image" src="https://github.com/user-attachments/assets/8c9b9a43-a683-4dc8-a11a-37f5080eb36a" />
-<img width="1760" height="805" alt="image" src="https://github.com/user-attachments/assets/d270933f-9e7a-4ab0-895c-d04093958cfe" />
+- **Flow 1:**  
+  - Completion: 100%  
+  - Misclick rate: ~30%  
+  - Issue: Users struggled with the sliding menu. Heatmaps showed repeated tapping attempts where a swipe gesture was required. This indicates a mismatch between user expectations and interaction design.
 
+- **Flow 2:**  
+  - Completion: 100%  
+  - Misclick rate: ~21%  
+  - Issue: Users occasionally clicked on the menu button instead of selecting indoor navigation elements. This suggests insufficient visual distinction between interactive and non-interactive elements.
+
+- **Flow 3:**  
+  - Completion: 100%  
+  - Misclick rate: 0%  
+  - Observation: Task was intuitive with clear call-to-action elements. No confusion observed.
+
+- **Flow 4:**  
+  - Completion: 100%  
+  - Misclick rate: 0%  
+  - Observation: Very straightforward flow with minimal interaction steps.
+
+### Behavioral Insights
+
+- Heatmaps revealed clustering of clicks around the menu area in Flow 1  
+- Users demonstrated hesitation before interacting with the sliding menu  
+- In Flow 2, users explored the map before identifying the correct indoor navigation controls  
+- Flows 3 and 4 showed direct and confident interaction patterns  
+
+### Qualitative Feedback (Interviews)
+
+- Users expected a **tap-based menu button**, not a swipe gesture  
+- Some users found the map “too interactive,” leading to accidental clicks  
+- Users appreciated the simplicity and clarity of flows 3 and 4  
+- Overall feedback was positive, with users describing the app as intuitive after initial learning  
 
 ---
 
 ## 6.5.5 Analysis and actions
 
-After analyzing the collected data from Maze and interview responses, several usability issues and improvement opportunities were identified.
+Analysis of quantitative metrics and qualitative feedback revealed clear usability issues and guided design improvements.
 
-The analysis highlighted:
+### Key Issues Identified
 
-- Minor but consistent mis-clicks caused by the sliding menu interaction  
-- Slightly increased task time when searching or selecting buildings  
-- Occasional hesitation when locating key features  
+- High misclick rate in Flow 1 (30%) due to non-standard sliding menu interaction  
+- Moderate misclick rate in Flow 2 (21%) caused by unclear interaction zones on the map  
+- Minor hesitation in feature discovery for navigation-related actions  
 
-Based on this analysis, the following UI improvements were implemented:
+### Implemented Improvements
 
-- **Menu redesign:** The sliding menu was replaced with a clearly visible [button](https://github.com/yassineAbdellatif/Git-happens/issues/132)  , significantly reducing mis-click rates and improving accessibility  
-- **Improved building search:** A smarter search system was introduced, including auto-suggestions, partial name matching, recent searches, and prioritization of frequently selected buildings, reducing the time required to find locations  
-- **Enhanced visual hierarchy:** Important actions such as navigation start and campus switching were made more prominent through clearer icons and labels  
-- **Reduced interaction steps:** Some flows were simplified to minimize navigation depth  
+- **Menu redesign:**  
+  The sliding menu was replaced with a clearly visible button, aligning with standard mobile UI patterns. This directly addressed the 30% misclick rate observed in Flow 1.
 
-After implementing these improvements, internal testing showed a noticeable reduction in mis-clicks and faster task completion times, particularly for menu interactions and building selection.
+- **Improved interaction clarity (Map):**  
+  Interactive elements were visually differentiated from static map areas (e.g., highlighting selectable rooms and reducing clickable map regions). This reduced accidental clicks observed in Flow 2.
+
+- **Reduced navigation depth:**  
+  Simplified flows to minimize the number of required interactions, especially for navigation-related tasks.
+
+### Outcome After Improvements
+
+Internal re-testing showed:
+
+- Significant reduction in misclicks for menu interactions  
+- Faster task completion times for navigation flows  
+- Improved user confidence and reduced hesitation  
+- More consistent interaction patterns across all flows  
+
+Overall, the system achieved high usability, with remaining issues addressed through standard UI design practices and improved interaction clarity.
