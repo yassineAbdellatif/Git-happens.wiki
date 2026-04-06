@@ -415,3 +415,58 @@ Internal re-testing showed:
 - More consistent interaction patterns across all flows  
 
 Overall, the system achieved high usability, with remaining issues addressed through standard UI design practices and improved interaction clarity.
+
+# 6.5.6 Interview Questions and Responses
+
+The following questions were asked during post-test interviews, along with summarized participant responses.
+
+---
+
+### 1. How easy was it to complete the tasks overall?
+
+**Response:**  
+Most participants reported that the tasks were easy to complete after a short initial exploration. Users mentioned that once they understood how the interface worked, navigation felt intuitive and straightforward. However, a few users noted that the first interaction (opening the menu) was slightly confusing.
+
+---
+
+### 2. Did you encounter any difficulties while using the application?
+
+**Response:**  
+Yes, several participants highlighted difficulty with the menu interaction. Many users attempted to tap the menu area instead of swiping, which led to repeated mis-clicks. In Flow 2, some users also mentioned accidentally clicking on the map instead of selecting indoor navigation options, causing minor delays.
+
+---
+
+### 3. Were there any moments where you felt confused or unsure of what to do next?
+
+**Response:**  
+A few users reported hesitation at the beginning of Flow 1 when trying to locate how to open the menu. Some participants also hesitated briefly when selecting buildings or rooms, as they were unsure which elements were clickable. This confusion was short-lived and resolved after minimal exploration.
+
+---
+
+### 4. How would you rate the overall usability of the application?
+
+**Response:**  
+Participants generally rated the application highly, with most responses between 4 and 5 out of 5. Users described the interface as clean, simple, and easy to learn. Flows 3 and 4 were consistently rated as very easy due to their clarity and minimal interaction steps.
+
+---
+
+### 5. What improvements would you suggest?
+
+**Response:**  
+Common suggestions included:
+- Replacing the sliding menu with a visible button (most frequent suggestion)  
+- Making interactive elements more visually distinct from the map  
+- Improving building and room search functionality for faster access  
+
+Some users also suggested adding small onboarding hints or tooltips to guide first-time users.
+
+---
+
+### Summary
+
+The interviews confirmed the quantitative findings:
+- The main usability issue was the sliding menu interaction  
+- Map interaction clarity needed improvement  
+- Overall user satisfaction remained high despite minor usability issues  
+
+These insights directly informed the design improvements implemented after testing.
