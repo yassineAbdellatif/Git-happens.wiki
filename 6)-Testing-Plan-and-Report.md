@@ -476,8 +476,9 @@ Some users also suggested adding small onboarding hints or tooltips to guide fir
 ### Summary
 
 The interviews confirmed the quantitative findings:
-- The main usability issue was the sliding menu interaction  
-- Map interaction clarity needed improvement  
+- The main usability issue was the sliding menu interaction [Issue Link](https://github.com/yassineAbdellatif/Git-happens/issues/132) 
+- Map POIs clarity needed improvement [Issue Link](https://github.com/yassineAbdellatif/Git-happens/issues/266) 
+- Nearby search button improvement [Issue Link](https://github.com/yassineAbdellatif/Git-happens/issues/256)
 - Overall user satisfaction remained high despite minor usability issues  
 
 These insights directly informed the design improvements implemented after testing.
