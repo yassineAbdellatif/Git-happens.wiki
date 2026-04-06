@@ -7,10 +7,10 @@ to your Refactoring report actions taken to improve complexity, duplication, rea
 design/code quality metrics.
 Finally, create a chart showing the evolution of each metric over the Sprints.
 
-# Release 1
+# Release 1 - Sprint 1
 No features implemented in Sprint 1
 
-# Rlease 2
+# Release 1 - Sprint 2
 In Sprint 2, we integrated static analysis tools (SonarQube) and coverage reporting (Codecov). Our primary focus was establishing a clean baseline, resulting in 0% code duplication and an 'A' rating in Security and Reliability. While overall coverage is 22.4%, our core logic branches are covered at 79.24%, showing a targeted testing strategy.
 
 ## Commits for maintenance
