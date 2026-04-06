@@ -174,9 +174,14 @@ The A* pathfinding implementation required passing several score maps and sets i
 
 <img width="1311" height="640" alt="image" src="https://github.com/user-attachments/assets/10951c9b-afff-499a-98e7-cc1decc1482f" />
 
+
 <img width="1836" height="897" alt="image" src="https://github.com/user-attachments/assets/1bd63773-0919-443d-b7ae-43814cde61da" />
 
+
 <img width="779" height="483" alt="image" src="https://github.com/user-attachments/assets/b00a604c-2344-4e7b-892a-8757c89a199e" />
+
+
+<img width="1612" height="849" alt="image" src="https://github.com/user-attachments/assets/c1607c25-9c4a-49c0-9cf7-228234301c65" />
 
 
 
