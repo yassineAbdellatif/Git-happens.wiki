@@ -174,50 +174,59 @@ Frontend utility functions are tested independently of the UI layer.
 https://github.com/users/yassineAbdellatif/projects/3/views/1?filterQuery=label%3A%22acceptance+test%22+is%3Aopen+iteration%3A%22Sprint+2%22
 
 # 6.4 System/E2E Tests
-### US-1.1: [Dual Campus Map Visualization](https://github.com/yassineAbdellatif/Git-happens/issues/2)
 
-### US-1.2: [Campus Building Overlays](https://github.com/yassineAbdellatif/Git-happens/issues/3)
-
-### US-1.3: [Campus Toggle Switch](https://github.com/yassineAbdellatif/Git-happens/issues/4)
-
-### US-1.4: [Live location $ Geofencing](https://github.com/yassineAbdellatif/Git-happens/issues/5)
+## Epic 1 – Campus Navigation Core
+- US-1.1: Dual Campus Map Visualization  
+- US-1.2: Campus Building Overlays  
+- US-1.3: Campus Toggle Switch  
+- US-1.4: Live Location & Geofencing  
+- US-1.5: Building Details Modal  
 ![geofencing](https://github.com/user-attachments/assets/27c078ec-5c79-4c73-b67c-48cf3e81eba3)
 
 https://github.com/user-attachments/assets/28e3c161-53bd-47e4-9c7a-7df2154275cb
 
+## Epic 2 – Routing & Navigation
+- US-2.1: Route Input Selection  
+- US-2.2: "Current Location" Quick-Select  
+- US-2.3: Route Visualization  
+- US-2.4: Inter-Campus Routing  
+- US-2.5: Transport Mode Selector  
+- US-2.6: Shuttle Service Integration  
 
-### US-1.5: [Building Details Modal](https://github.com/yassineAbdellatif/Git-happens/issues/6)
-### US-2.5: Transport Mode Selector
-### US-2.3: Route Visualization
-### US-2.2: "Current Location" Quick-Select
-### US-2.1: Route Input Selection
-### US-2.4: Inter-Campus Routing 
 https://github.com/user-attachments/assets/c7e4c168-6ed6-486c-a311-be5e599bacad
 
+https://github.com/user-attachments/assets/9d80bf78-b3a3-4b7c-9c76-a9ff9b69af06
 
-### US-3.4: Generate Directions to Next Class  
-### US-3.3: Next Class Parser  
-### US-3.2: Calendar Selection  
+
+
+## Epic 3 – Calendar Integration
+- US-3.0: Google Calendar API Setup  
+- US-3.1: Google Calendar Auth  
+- US-3.2: Calendar Selection  
+- US-3.3: Next Class Parser  
+- US-3.4: Generate Directions to Next Class  
+
 ![calendar](https://github.com/user-attachments/assets/f7757e19-71b7-4f3a-9f4a-a2684acd03e6)
 
-### US-3.1: Google Calendar Auth
 ![googleauth](https://github.com/user-attachments/assets/7986475a-571e-4ca6-b2a2-c68ae0254278)
 
-### US-2.6: Shuttle Service Integration
-<img width="360" height="801" alt="image" src="https://github.com/user-attachments/assets/14f8545d-9ef9-4570-9c69-b79191d9a0b5" />
+## Epic 4 – Indoor Navigation
+- US-4.1: Indoor Floor Plans  
+- US-4.2: Indoor Pathfinding  
+- US-4.3: Accessibility Toggle  
+- US-4.4: Indoor POI Icons  
+- US-4.5: Multi-Floor Navigation  
+- US-4.6: Seamless In/Out Routing  
 
-### US-5.2: POI Directions  
-### US-5.1: Nearby POI Search
-<img width="403" height="835" alt="image" src="https://github.com/user-attachments/assets/7ef157b3-de54-4016-aa4c-8db0938506c0" />
+https://github.com/user-attachments/assets/870267ef-a8c4-40b8-b4e1-044f674d5b4a
 
 
-### US-4.6: Seamless In/Out Routing  
-### US-4.5: Multi-Floor Navigation  
-### US-4.4: Indoor POI Icons  
-### US-4.3: Accessibility Toggle  
-### US-4.2: Indoor Pathfinding  
-### US-4.1: Indoor Floor Plans
-https://github.com/user-attachments/assets/ae8b0a6e-56fd-4ff0-b94b-3a69ab248a72
+## Epic 5 – Points of Interest (POI)
+- US-5.1: Nearby POI Search  
+- US-5.2: POI Directions  
+
+
+
 
 
 
